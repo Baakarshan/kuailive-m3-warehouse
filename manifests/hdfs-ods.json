@@ -58,5 +58,35 @@
     "rows": 6741159,
     "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
     "path": "/warehouse/kuailive_m3/ods/photo_id_set"
+  },
+  {
+    "source": "photo_interaction",
+    "rows": 55870760,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/photo_interaction"
+  },
+  {
+    "source": "photo_meta",
+    "rows": 6740415,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/photo_meta"
+  },
+  {
+    "source": "photo_play",
+    "rows": 111329814,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/photo_play"
+  },
+  {
+    "source": "photo_tag",
+    "rows": 6175147,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/photo_tag"
+  },
+  {
+    "source": "user_id_set",
+    "rows": 21938,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/user_id_set"
   }
 ]

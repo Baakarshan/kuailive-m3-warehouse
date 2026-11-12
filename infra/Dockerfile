@@ -10,4 +10,6 @@ COPY data/downloads/apache-hive-3.1.3-bin.tar.gz /tmp/hive.tar.gz
 RUN mkdir /opt/hadoop /opt/spark /opt/hive && tar xf /tmp/hadoop.tar.gz -C /opt/hadoop --strip-components=1 && tar xf /tmp/spark.tgz -C /opt/spark --strip-components=1 && tar xf /tmp/hive.tar.gz -C /opt/hive --strip-components=1 && rm /tmp/hadoop.tar.gz /tmp/spark.tgz /tmp/hive.tar.gz
 COPY data/downloads/mysql-connector-j-8.4.0.jar /opt/hive/lib/
 RUN cp /opt/spark/jars/commons-collections-3.2.2.jar /opt/hive/lib/
+COPY data/downloads/python-runtime /tmp/python-runtime
+RUN pip install --no-index --find-links=/tmp/python-runtime numpy==1.26.4 pandas==2.3.3 pyarrow==22.0.0 && rm -rf /tmp/python-runtime
 WORKDIR /opt/project

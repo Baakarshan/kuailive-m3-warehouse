@@ -1,0 +1,107 @@
+[
+  {
+    "file": "author_profile.csv",
+    "bytes": 55329136,
+    "sha256": "2bf5e9e0817bfcd80a8dc312adac1acba936bd0b2f2f83809c431bf82483756a",
+    "seconds": 0.03,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_comment.csv",
+    "bytes": 499303981,
+    "sha256": "e55912d0bbf2e7ed485d8e81479dd762d74ae766e935bbfa139ceee9483042af",
+    "seconds": 0.25,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_interaction.csv",
+    "bytes": 4565993701,
+    "sha256": "2db0daab66ec18062d453cdbbc43cbb44f75559914ef53756dfd6635812ec653",
+    "seconds": 2.15,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_like.csv",
+    "bytes": 1856151924,
+    "sha256": "40621988b2cfec6c8fd16f34cf47cadd2e12f3b29250c217325267b5cf121383",
+    "seconds": 0.92,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_questionnaire.csv",
+    "bytes": 1377357,
+    "sha256": "cd1f08a6d1879b019dc279e2ba2dacbcb6b1ae9b38b58014d913e9bffa66f650",
+    "seconds": 0.0,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_room_meta.parquet",
+    "bytes": 237756481,
+    "sha256": "130986065f8fff7cb1146a7c6508979cf0df60f39a7d923f35003e1f29f0599a",
+    "seconds": 0.13,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_room_set.csv",
+    "bytes": 51401008,
+    "sha256": "392394ee6e624ba7162701805d9d04adb0f68d5ee298e0761e031bf41842aba8",
+    "seconds": 0.03,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_share.csv",
+    "bytes": 10346116,
+    "sha256": "44e47bbcc4e167c51ea309e63bf6c400c09d23558513414a1be5d3fbcaa6be96",
+    "seconds": 0.01,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "live_show.parquet",
+    "bytes": 820915553,
+    "sha256": "94a93d314fe3dd925fc3144bce77bf3a8ecdf1532b8c7f683085f2a5c4544423",
+    "seconds": 0.41,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "photo_id_set.csv",
+    "bytes": 52818177,
+    "sha256": "3958005a859ba9326dc55d3b2bb9b48ae7b82b516ce59e0144106cfda876b588",
+    "seconds": 0.03,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "photo_interaction.csv",
+    "bytes": 3089280387,
+    "sha256": "763a127a82e5a5c2926dc393a02913ff83a6edac2f7d0c053b2e6db99d88f50c",
+    "seconds": 1.49,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "photo_meta.parquet",
+    "bytes": 95235891,
+    "sha256": "901b3fc28a3014efee8b087b3283771c0f576cadca3481af6ce57f435f262d78",
+    "seconds": 0.05,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "photo_play.parquet",
+    "bytes": 2270757457,
+    "sha256": "8607ad0cb4d429dd040a90f19105e87cbd73918ca0838dfae33024e7497b6390",
+    "seconds": 1.01,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "photo_tag.csv",
+    "bytes": 281452261,
+    "sha256": "9ebf108b967c11501cc5c37cfda994b07dd76ee3f300d3e8349354db92c2a441",
+    "seconds": 0.13,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  },
+  {
+    "file": "user_id_set.csv",
+    "bytes": 120530,
+    "sha256": "5e3fd517ba31b2efada8ec2574ff2d702eb267ad6e733fb5cdfce9a4e5e62e5f",
+    "seconds": 0.0,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  }
+]

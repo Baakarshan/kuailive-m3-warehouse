@@ -7,3 +7,6 @@ data/*
 !data/downloads/*.jar
 !infra/
 !infra/Dockerfile
+
+!data/downloads/python-runtime/
+!data/downloads/python-runtime/*.whl

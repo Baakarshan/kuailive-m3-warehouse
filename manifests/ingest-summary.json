@@ -1,48 +1,12 @@
 [
   {
-    "file": "photo_id_set.csv",
+    "file": "author_profile.csv",
     "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
-    "rows": 6741159,
+    "rows": 2184047,
     "parts": 4,
-    "schema": "photo_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "schema": "author_id: string\nis_photo_author: string\nis_live_author: string\ngender: string\nage_segment: string\nfans_user_num: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
     "parse_failures": 0,
-    "seconds": 4.07
-  },
-  {
-    "file": "live_share.csv",
-    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
-    "rows": 221334,
-    "parts": 1,
-    "schema": "user_id: string\nlive_id: string\nauthor_id: string\nshare_timestamp: string\nis_share_success: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
-    "parse_failures": 0,
-    "seconds": 0.3
-  },
-  {
-    "file": "live_room_meta.parquet",
-    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
-    "rows": 6564013,
-    "parts": 51,
-    "schema": "author_id: int64\nlive_id: int64\nlive_name: string\nstart_timestamp: timestamp[us]\nend_timestamp: timestamp[us]\nlive_duration: double\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 940",
-    "parse_failures": 0,
-    "seconds": 5.44
-  },
-  {
-    "file": "live_questionnaire.csv",
-    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
-    "rows": 25403,
-    "parts": 1,
-    "schema": "author_id: string\nlive_stream_id: string\nuser_id: string\nselect_option: string\nsecond_select_option: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
-    "parse_failures": 0,
-    "seconds": 0.15
-  },
-  {
-    "file": "live_room_set.csv",
-    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
-    "rows": 6564013,
-    "parts": 4,
-    "schema": "live_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
-    "parse_failures": 0,
-    "seconds": 3.99
+    "seconds": 2.16
   },
   {
     "file": "live_comment.csv",
@@ -54,12 +18,120 @@
     "seconds": 6.65
   },
   {
-    "file": "author_profile.csv",
+    "file": "live_interaction.csv",
     "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
-    "rows": 2184047,
-    "parts": 4,
-    "schema": "author_id: string\nis_photo_author: string\nis_live_author: string\ngender: string\nage_segment: string\nfans_user_num: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "rows": 35806596,
+    "parts": 273,
+    "schema": "user_id: string\nauthor_id: string\nlive_id: string\nlive_play_start_timestamp: string\nlive_play_end_timestamp: string\np_date: string\nlive_source_category: string\nenter_live_action: string\nis_auto_play: string\nis_follow_enter: string\nis_follow_leave: string\nplay_duration: string\nlike_cnt: string\ncomment_cnt: string\nsend_gift_cnt: string\nsend_gift_num: string\nfollow_author_cnt: string\ncancel_follow_author_cnt: string\nshare_cnt: string\nreport_live_cnt: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
     "parse_failures": 0,
-    "seconds": 2.16
+    "seconds": 45.81
+  },
+  {
+    "file": "live_like.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 49540590,
+    "parts": 111,
+    "schema": "user_id: string\nlive_id: string\nlike_timestamp: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 31.41
+  },
+  {
+    "file": "live_questionnaire.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 25403,
+    "parts": 1,
+    "schema": "author_id: string\nlive_stream_id: string\nuser_id: string\nselect_option: string\nsecond_select_option: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 0.15
+  },
+  {
+    "file": "live_room_meta.parquet",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6564013,
+    "parts": 51,
+    "schema": "author_id: int64\nlive_id: int64\nlive_name: string\nstart_timestamp: timestamp[us]\nend_timestamp: timestamp[us]\nlive_duration: double\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 940",
+    "parse_failures": 0,
+    "seconds": 5.44
+  },
+  {
+    "file": "live_room_set.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6564013,
+    "parts": 4,
+    "schema": "live_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 3.99
+  },
+  {
+    "file": "live_share.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 221334,
+    "parts": 1,
+    "schema": "user_id: string\nlive_id: string\nauthor_id: string\nshare_timestamp: string\nis_share_success: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 0.3
+  },
+  {
+    "file": "live_show.parquet",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 92530214,
+    "parts": 706,
+    "schema": "live_id: int64\nuser_id: int64\nauthor_id: int64\nshow_timestamp: timestamp[us]\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 549",
+    "parse_failures": 0,
+    "seconds": 59.27
+  },
+  {
+    "file": "photo_id_set.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6741159,
+    "parts": 4,
+    "schema": "photo_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 4.07
+  },
+  {
+    "file": "photo_interaction.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 55870760,
+    "parts": 185,
+    "schema": "user_id: string\nphoto_id: string\nauthor_id: string\nshow_cnt: string\ncomplete_play_cnt: string\nplay_progress: string\nlike_cnt: string\ncancel_like_cnt: string\ndirect_comment_cnt: string\nreply_comment_cnt: string\ncomment_stay_duration: string\nfollow_cnt: string\ncancel_follow_cnt: string\nshare_cnt: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 51.51
+  },
+  {
+    "file": "photo_meta.parquet",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6740415,
+    "parts": 52,
+    "schema": "author_id: int64\nphoto_id: int64\nduration: double\ndisplay_type: int64\ncover_title: string\nvideo_texts: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 785",
+    "parse_failures": 0,
+    "seconds": 5.12
+  },
+  {
+    "file": "photo_play.parquet",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 111329814,
+    "parts": 853,
+    "schema": "user_id: int64\nphoto_id: int64\nauthor_id: double\nenter_timestamp: timestamp[us]\nleave_timestamp: timestamp[us]\nenter_play_type: string\nis_complete_play: int64\nlike_status_type: int64\nis_follow_before_play: int64\nis_follow_after_play: int64\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1360",
+    "parse_failures": 0,
+    "seconds": 81.48
+  },
+  {
+    "file": "photo_tag.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6175147,
+    "parts": 17,
+    "schema": "photo_id: string\nfirst_level_category_name: string\nsecond_level_category_name: string\nthird_level_category_name: string\nfourth_level_category_name: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 4.57
+  },
+  {
+    "file": "user_id_set.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 21938,
+    "parts": 1,
+    "schema": "user_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 0.2
   }
 ]

@@ -18,6 +18,7 @@ from warehouse.metrics import followup_frames
 R = Path("/opt/project")
 REV = json.loads((R / "config/source-manifest.json").read_text())["revision"]
 CONTRACT = json.loads((R / "config/table-contracts.json").read_text())
+DESCRIPTIONS = json.loads((R / "config/field-descriptions.json").read_text())
 p = argparse.ArgumentParser()
 p.add_argument("--profile", choices=["dev", "full"], default="dev")
 p.add_argument(
@@ -60,8 +61,12 @@ for layer in ["ods", "dim", "dwd", "dws", "ads"]:
     s.sql(f"CREATE DATABASE IF NOT EXISTS {PRE}{layer}")
 
 
+def layer_of(name):
+    return "dim" if name.startswith("bridge_") else name.split("_")[0]
+
+
 def ident(name):
-    return PRE + name.split("_")[0] + "." + name
+    return PRE + layer_of(name) + "." + name
 
 
 def read(name):
@@ -92,7 +97,7 @@ def check(rule, actual, expected, table, blocking=True):
 
 def save(df, name, partition=None):
     # 每个结果写到新路径，检查成功后再切换该表；完整页面发布另由 manifest 控制。
-    path = f"{ROOT}/{name.split('_')[0]}/{name}/versions/{RUN}"
+    path = f"{ROOT}/{layer_of(name)}/{name}/versions/{RUN}"
     if (
         partition == "event_date"
         and name.startswith("dwd_")
@@ -112,8 +117,12 @@ def save(df, name, partition=None):
         w = w.partitionBy(partition)
     w.parquet(path)
     check("written_rows", s.read.parquet(path).count(), n, name)
+    descriptions = {
+        **DESCRIPTIONS,
+        **{field["name"]: field["description"] for field in CONTRACT.get(name, [])},
+    }
     cols = ", ".join(
-        f"`{f.name}` {f.dataType.simpleString()}"
+        f"`{f.name}` {f.dataType.simpleString()} COMMENT '{descriptions.get(f.name, f.name).replace(chr(39), chr(39) + chr(39))}'"
         for f in df.schema.fields
         if f.name != partition
     )
@@ -177,6 +186,13 @@ def utc_time(df, column):
     typ = df.schema[column].dataType.simpleString()
     if typ == "timestamp":
         return df
+    if typ == "timestamp_ntz":
+        return df.withColumn(
+            column,
+            F.convert_timezone(
+                F.lit("UTC"), F.lit("Asia/Shanghai"), F.col(column)
+            ).cast("timestamp"),
+        )
     return df.withColumn(
         column, F.to_timestamp(F.concat(F.col(column).cast("string"), F.lit("Z")))
     )
@@ -243,6 +259,42 @@ def profile_sources():
         | (F.date_format("start_ts", "yyyyMMdd") != F.col("p_date").cast("string"))
     ).count()
     check("UTC_to_Shanghai_partition_matches", mismatch, 0, "live_interaction")
+    photo = (
+        source("photo_play")
+        .withColumnRenamed("enter_timestamp", "enter_ts")
+        .withColumnRenamed("leave_timestamp", "leave_ts")
+    )
+    photo = utc_time(utc_time(photo, "enter_ts"), "leave_ts")
+    for domain, detail, time_col in [
+        ("live", live, "start_ts"),
+        ("photo", photo, "enter_ts"),
+    ]:
+        dates = detail.select(F.to_date(time_col).alias("business_date"))
+        coverage = dates.agg(
+            F.min("business_date").alias("start"), F.max("business_date").alias("end")
+        ).first()
+        outside = dates.filter(
+            F.col("business_date").isNull()
+            | ~F.col("business_date").between("2026-03-04", "2026-03-31")
+        ).count()
+        valid_coverage = (
+            dates.filter(F.col("business_date").between("2026-03-04", "2026-03-31"))
+            .agg(
+                F.min("business_date").alias("start"),
+                F.max("business_date").alias("end"),
+            )
+            .first()
+        )
+        check("coverage_start", str(valid_coverage.start), "2026-03-04", domain)
+        check("coverage_end", str(valid_coverage.end), "2026-03-31", domain)
+        output[domain + "_coverage"] = {
+            "raw_start": str(coverage.start),
+            "raw_end": str(coverage.end),
+            "outside_or_missing_date": outside,
+            "analysis_start": str(valid_coverage.start),
+            "analysis_end": str(valid_coverage.end),
+        }
+    output["source_revision"] = REV
     output["time_config"] = {
         "naive_source_timezone": "UTC",
         "business_timezone": "Asia/Shanghai",
@@ -330,7 +382,7 @@ def dimensions():
         "year(event_date) year",
         "month(event_date) month",
         "day(event_date) day",
-        "weekday(event_date) weekday",
+        "weekday(event_date)+1 weekday",
         "CAST(date_trunc('week',event_date) AS DATE) week_start",
         "weekday(event_date)>=5 is_weekend",
     )
@@ -542,6 +594,12 @@ def facts():
             reasons.append(F.when(F.col(key).isNull(), "missing_" + key))
         if start:
             reasons.append(F.when(F.col(start).isNull(), "invalid_start"))
+            reasons.append(
+                F.when(
+                    ~F.to_date(start).between("2026-03-04", "2026-03-31"),
+                    "outside_analysis_dates",
+                )
+            )
         if src == "live_interaction":
             reasons.append(
                 F.when(F.col("play_duration_ms").isNull(), "missing_watch_duration")
@@ -551,6 +609,10 @@ def facts():
                 [
                     F.when(F.col(end).isNull(), "invalid_end"),
                     F.when(F.col(end) < F.col(start), "end_before_start"),
+                    F.when(
+                        F.col(end) > F.to_timestamp(F.lit("2026-04-01T00:00:00+08:00")),
+                        "end_after_observation",
+                    ),
                 ]
             )
         for c in df.columns:

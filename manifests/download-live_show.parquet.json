@@ -2,5 +2,6 @@
   "file": "live_show.parquet",
   "bytes": 820915553,
   "sha256": "94a93d314fe3dd925fc3144bce77bf3a8ecdf1532b8c7f683085f2a5c4544423",
+  "seconds": 0.41,
   "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
 }
