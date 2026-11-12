@@ -1,0 +1,122 @@
+{
+  "bridge_photo_category": {
+    "rows": "6175147",
+    "content_hash": "-17610628229897037740706"
+  },
+  "dim_author": {
+    "rows": "2184047",
+    "content_hash": "-4942461751721471463603"
+  },
+  "dim_category": {
+    "rows": "846",
+    "content_hash": "27849662451437588452"
+  },
+  "dim_date": {
+    "rows": "28",
+    "content_hash": "-14091628609832322123"
+  },
+  "dim_live_room": {
+    "rows": "6564013",
+    "content_hash": "-6871129760068172233982"
+  },
+  "dim_photo": {
+    "rows": "6740415",
+    "content_hash": "-18677898799733464800639"
+  },
+  "dim_user": {
+    "rows": "2123",
+    "content_hash": "574132572982494651697"
+  },
+  "dwd_live_comment": {
+    "rows": "839451",
+    "content_hash": "345149192113270177544"
+  },
+  "dwd_live_exposure": {
+    "rows": "9176333",
+    "content_hash": "-19481078319311108647413"
+  },
+  "dwd_live_like": {
+    "rows": "5107433",
+    "content_hash": "19344657798678358700285"
+  },
+  "dwd_live_questionnaire": {
+    "rows": "2454",
+    "content_hash": "-123982640343300777643"
+  },
+  "dwd_live_share": {
+    "rows": "22902",
+    "content_hash": "-302876345587775208599"
+  },
+  "dwd_live_view": {
+    "rows": "3567126",
+    "content_hash": "16840604240052163325813"
+  },
+  "dwd_photo_interaction_source": {
+    "rows": "5471845",
+    "content_hash": "8174741823455211312084"
+  },
+  "dwd_photo_play": {
+    "rows": "10973775",
+    "content_hash": "12889216149093227214313"
+  },
+  "dws_author_domain_day": {
+    "rows": "4379103",
+    "content_hash": "9520570210451323108354"
+  },
+  "dws_category_day": {
+    "rows": "20165",
+    "content_hash": "-911769680765147924475"
+  },
+  "dws_domain_day": {
+    "rows": "56",
+    "content_hash": "18403844725984303024"
+  },
+  "dws_live_room_day": {
+    "rows": "1299041",
+    "content_hash": "1328296327583743726504"
+  },
+  "dws_photo_day": {
+    "rows": "6389844",
+    "content_hash": "-5785726197530749751014"
+  },
+  "dws_user_domain_day": {
+    "rows": "108091",
+    "content_hash": "-764617020447454164287"
+  },
+  "ads_category_rank": {
+    "rows": "53377",
+    "content_hash": "-733473110588468653516"
+  },
+  "ads_creator_rank": {
+    "rows": "7686988",
+    "content_hash": "13383792322197738832152"
+  },
+  "ads_cross_domain_followup_day": {
+    "rows": "56",
+    "content_hash": "9645941712219595515"
+  },
+  "ads_cross_domain_period": {
+    "rows": "68",
+    "content_hash": "2785405654118607961"
+  },
+  "ads_followup_lag_hist": {
+    "rows": "165",
+    "content_hash": "71161769414476889874"
+  },
+  "ads_hourly_activity": {
+    "rows": "1344",
+    "content_hash": "273534389175087812342"
+  },
+  "ads_overview_day": {
+    "rows": "56",
+    "content_hash": "18403844725984303024"
+  },
+  "ads_watch_distribution": {
+    "rows": "340",
+    "content_hash": "96566158357854066202"
+  },
+  "ads_watch_quantiles": {
+    "rows": "68",
+    "content_hash": "1186808429957548272"
+  }
+}

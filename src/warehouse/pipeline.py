@@ -33,6 +33,7 @@ p.add_argument(
         "validate",
         "publish",
         "all",
+        "refresh",
     ],
     default="all",
 )
@@ -108,11 +109,24 @@ def save(df, name, partition=None):
         previous = read(name).filter(
             ~F.col("event_date").between(a.start_date, a.end_date)
         )
-        df = previous.unionByName(df, allowMissingColumns=True)
+        # 先物化新分区，切断缓存与自适应查询在新旧分区合并时的执行依赖。
+        selected_path = path + "_selected"
+        df.write.mode("errorifexists").parquet(selected_path)
+        replacement = s.read.parquet(selected_path)
+        df = previous.unionByName(replacement, allowMissingColumns=True)
     df = df.persist()
     n = df.count()
     counts[name] = n
-    w = df.write.mode("errorifexists").option("compression", "snappy")
+    write_df = (
+        df.repartition(96, F.col(partition))
+        if partition
+        else (df.coalesce(1) if n < 100000 else df)
+    )
+    w = (
+        write_df.write.mode("errorifexists")
+        .option("compression", "snappy")
+        .option("maxRecordsPerFile", 1000000)
+    )
     if partition:
         w = w.partitionBy(partition)
     w.parquet(path)
@@ -637,14 +651,18 @@ def facts():
                 "blocking": False,
             }
         )
-        check("source_balance", ng + ne, n, name)
+        scoped = start and a.start_date and a.end_date
+        suffix = "_selected_dates" if scoped else ""
+        # 日期重跑的检查单独命名，完整来源的清洗记录继续保留。
+        quality[-1]["rule"] += suffix
+        check("source_balance" + suffix, ng + ne, n, name)
         if ne:
             err.write.mode("overwrite").parquet(f"{ROOT}/quality/{RUN}/{name}")
         quality.append(
             {
                 "run_id": RUN,
                 "table_name": name,
-                "rule": "quarantined_rows",
+                "rule": "quarantined_rows" + suffix,
                 "actual": str(ne),
                 "expected": "reported",
                 "passed": True,
@@ -804,20 +822,26 @@ def ads():
         .join(read("bridge_photo_category"), "photo_id")
         .join(read("dim_category"), "category_key")
     )
-    categories = []
-    for level in range(1, 5):
-        t = (
-            tagged.withColumn("level", F.lit(level))
-            .withColumn(
-                "category_path",
-                F.concat_ws(" / ", *[F.col(f"level_{i}") for i in range(1, level + 1)]),
-            )
-            .dropDuplicates(["source_record_id", "period_id", "category_path"])
+    paths = [
+        F.struct(
+            F.lit(level).alias("level"),
+            F.concat_ws(
+                " / ", *[F.col(f"level_{i}") for i in range(1, level + 1)]
+            ).alias("category_path"),
         )
-        categories.append(aggregate(t, ["period_id", "level", "category_path"]))
-    from functools import reduce
-
-    save(reduce(lambda x, y: x.unionByName(y), categories), "ads_category_rank")
+        for level in range(1, 5)
+    ]
+    category_views = (
+        tagged.withColumn("_category", F.explode(F.array(*paths)))
+        .withColumn("level", F.col("_category.level"))
+        .withColumn("category_path", F.col("_category.category_path"))
+        .drop("_category")
+        .dropDuplicates(["source_record_id", "period_id", "level", "category_path"])
+    )
+    save(
+        aggregate(category_views, ["period_id", "level", "category_path"]),
+        "ads_category_rank",
+    )
     overlaps = []
     for entity in ["user_id", "author_id"]:
         e = (
@@ -917,12 +941,91 @@ def validate():
             .first()[0]
         )
         check("daily_duration_balance", actual, expected, name)
+    for domain, detail_name, summaries in [
+        (
+            "photo",
+            "dwd_photo_play",
+            ["dws_user_domain_day", "dws_author_domain_day", "dws_photo_day"],
+        ),
+        (
+            "live",
+            "dwd_live_view",
+            ["dws_user_domain_day", "dws_author_domain_day", "dws_live_room_day"],
+        ),
+    ]:
+        expected = read(detail_name).count()
+        for summary in summaries:
+            data = read(summary)
+            if "domain" in data.columns:
+                data = data.filter(F.col("domain") == domain)
+            check(
+                "record_balance_" + domain,
+                data.agg(F.sum("view_count")).first()[0],
+                expected,
+                summary,
+            )
+        hourly = read("ads_hourly_activity").filter(F.col("domain") == domain)
+        check(
+            "hourly_record_balance",
+            hourly.agg(F.sum("view_count")).first()[0],
+            expected,
+            detail_name,
+        )
+        dist = read("ads_watch_distribution").filter(
+            (F.col("domain") == domain) & F.col("period_id").startswith("all:")
+        )
+        check(
+            "duration_bucket_balance",
+            dist.agg(F.sum("view_count")).first()[0],
+            expected,
+            detail_name,
+        )
+    for name in [
+        "dwd_photo_play",
+        "dwd_live_view",
+        "dwd_live_exposure",
+        "dwd_live_like",
+        "dwd_live_comment",
+        "dwd_live_share",
+        "dwd_live_questionnaire",
+        "dwd_photo_interaction_source",
+    ]:
+        stats = (
+            read(name)
+            .agg(
+                F.count("*").alias("rows"),
+                F.countDistinct("source_record_id").alias("unique_rows"),
+            )
+            .first()
+        )
+        check("unique_source_record_id", stats.unique_rows, stats.rows, name)
+    check(
+        "hourly_calendar_coverage",
+        read("ads_hourly_activity").count(),
+        28 * 24 * 2,
+        "ads_hourly_activity",
+    )
     d = read("ads_cross_domain_followup_day")
     check(
         "valid_window_counts",
         d.filter(
             "matched_anchor_count>eligible_anchor_count OR eligible_anchor_count<0 OR censored_anchor_count<0"
         ).count(),
+        0,
+        "ads_cross_domain_followup_day",
+    )
+
+    histogram = (
+        read("ads_followup_lag_hist")
+        .groupBy("anchor_date", "window_hours")
+        .agg(F.sum("count").alias("hist_count"))
+    )
+    balance = d.join(histogram, ["anchor_date", "window_hours"], "left").fillna(
+        {"hist_count": 0}
+    )
+    check(
+        "lag_histogram_balance",
+        balance.filter("matched_anchor_count != hist_count").count(),
         0,
         "ads_cross_domain_followup_day",
     )
@@ -993,13 +1096,13 @@ try:
         profile_sources()
     if a.stage in ["model", "all"]:
         dimensions()
-    if a.stage in ["dwd", "all"]:
+    if a.stage in ["dwd", "all", "refresh"]:
         facts()
-    if a.stage in ["dws", "all"]:
+    if a.stage in ["dws", "all", "refresh"]:
         daily()
-    if a.stage in ["ads", "all"]:
+    if a.stage in ["ads", "all", "refresh"]:
         ads()
-    if a.stage in ["validate", "publish", "all"]:
+    if a.stage in ["validate", "publish", "all", "refresh"]:
         validate()
     if quality:
         current_quality = s.createDataFrame(quality)
@@ -1011,7 +1114,7 @@ try:
             )
             current_quality = previous_quality.unionByName(current_quality)
         save(current_quality, "ads_quality_summary")
-    if a.stage in ["publish", "all"]:
+    if a.stage in ["publish", "all", "refresh"]:
         publish()
     success = True
 finally:
@@ -1021,6 +1124,8 @@ finally:
                 "run_id": RUN,
                 "profile": a.profile,
                 "stage": a.stage,
+                "start_date": a.start_date,
+                "end_date": a.end_date,
                 "success": success,
                 "tables": counts,
                 "quality": quality,

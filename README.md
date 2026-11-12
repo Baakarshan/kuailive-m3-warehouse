@@ -16,7 +16,7 @@ OrbStack 承载 Linux ARM64 容器，运行 HDFS 3.4.2、Spark 3.5.8、Hive Meta
 
 执行 `.venv/bin/python bin/run_pipeline.py --profile dev --stage all` 完成固定 10% 用户的加工。抽样使用用户编号的稳定哈希，入选用户保留完整行为。完整公开样本使用 `--profile full`。数据库分别以 `klm3_dev_` 和 `klm3_full_` 开头，表定义随运行导出到 `sql`。
 
-`--stage` 可选 `profile`、`model`、`dwd`、`dws`、`ads`、`validate` 和 `publish`。DWD 重做指定日期时同时传入 `--start-date YYYY-MM-DD --end-date YYYY-MM-DD`，保留范围外已有分区，随后重算汇总和展示结果。运行日志在 `logs/pipeline-*.log`，输入输出数量、耗时和质量检查在 `manifests/run-*.json`，容器资源采样在 `manifests/execution-*.json`。
+`--stage` 可选 `profile`、`model`、`dwd`、`dws`、`ads`、`validate`、`publish` 和 `refresh`。DWD 重做指定日期时同时传入 `--start-date YYYY-MM-DD --end-date YYYY-MM-DD`，保留范围外已有分区，随后重算汇总和展示结果。使用 `--stage refresh` 可在同一任务内重做明细、汇总、验证和发布。运行日志在 `logs/pipeline-*.log`，输入输出数量、耗时和质量检查在 `manifests/run-*.json`，容器资源采样在 `manifests/execution-*.json`。
 
 ## 时间和质量检查
 

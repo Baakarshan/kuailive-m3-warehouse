@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880">
+<style>text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif; }</style>
+<rect width="1200" height="880" fill="white"/>
+<text x="600" y="43" font-size="28" fill="#1C1C1E" text-anchor="middle" font-weight="600">短视频与直播数仓技术架构</text>
+<text x="110" y="93" font-size="22" fill="#1C1C1E" text-anchor="middle" font-weight="600">数据来源</text>
+<text x="110" y="122" font-size="21" fill="#64748B" text-anchor="middle" font-weight="400">Data Sources</text>
+<text x="510" y="93" font-size="22" fill="#1C1C1E" text-anchor="middle" font-weight="600">分层数据表</text>
+<text x="510" y="122" font-size="21" fill="#64748B" text-anchor="middle" font-weight="400">Warehouse Tables</text>
+<text x="892" y="93" font-size="22" fill="#1C1C1E" text-anchor="middle" font-weight="600">计算引擎</text>
+<text x="892" y="122" font-size="21" fill="#64748B" text-anchor="middle" font-weight="400">Spark SQL</text>
+<text x="1077" y="93" font-size="22" fill="#1C1C1E" text-anchor="middle" font-weight="600">分析展示</text>
+<text x="1077" y="122" font-size="21" fill="#64748B" text-anchor="middle" font-weight="400">Analytics</text>
+<rect x="220" y="145" width="580" height="90" rx="5" fill="#FAFBFC" stroke="#64748B" stroke-width="1.2"/>
+<text x="264" y="178" font-size="23" fill="#1C1C1E" text-anchor="middle" font-weight="600">ODS</text>
+<text x="264" y="208" font-size="19" fill="#64748B" text-anchor="middle" font-weight="400">原始层</text>
+<rect x="320" y="167" width="140" height="48" rx="4" fill="#ECF3F8" stroke="#3274A1" stroke-width="1.2"/>
+<text x="390" y="198" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">短视频源表</text>
+<rect x="475" y="167" width="140" height="48" rx="4" fill="#FBF0E7" stroke="#D9824B" stroke-width="1.2"/>
+<text x="545" y="198" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">直播源表</text>
+<rect x="630" y="167" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="700" y="198" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">元数据源表</text>
+<rect x="220" y="265" width="580" height="90" rx="5" fill="#FAFBFC" stroke="#64748B" stroke-width="1.2"/>
+<text x="264" y="298" font-size="23" fill="#1C1C1E" text-anchor="middle" font-weight="600">DWD</text>
+<text x="264" y="328" font-size="19" fill="#64748B" text-anchor="middle" font-weight="400">明细层</text>
+<rect x="320" y="287" width="140" height="48" rx="4" fill="#ECF3F8" stroke="#3274A1" stroke-width="1.2"/>
+<text x="390" y="318" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">播放明细</text>
+<rect x="475" y="287" width="140" height="48" rx="4" fill="#FBF0E7" stroke="#D9824B" stroke-width="1.2"/>
+<text x="545" y="318" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">观看明细</text>
+<rect x="630" y="287" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="700" y="318" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">曝光与互动</text>
+<rect x="220" y="385" width="580" height="90" rx="5" fill="#FAFBFC" stroke="#64748B" stroke-width="1.2"/>
+<text x="264" y="418" font-size="23" fill="#1C1C1E" text-anchor="middle" font-weight="600">DWS</text>
+<text x="264" y="448" font-size="19" fill="#64748B" text-anchor="middle" font-weight="400">汇总层</text>
+<rect x="320" y="407" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="390" y="438" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">用户日汇总</text>
+<rect x="475" y="407" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="545" y="438" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">内容日汇总</text>
+<rect x="630" y="407" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="700" y="438" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">创作者日汇总</text>
+<rect x="220" y="505" width="580" height="90" rx="5" fill="#FAFBFC" stroke="#64748B" stroke-width="1.2"/>
+<text x="264" y="538" font-size="23" fill="#1C1C1E" text-anchor="middle" font-weight="600">ADS</text>
+<text x="264" y="568" font-size="19" fill="#64748B" text-anchor="middle" font-weight="400">应用层</text>
+<rect x="320" y="527" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="390" y="558" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">运营概览</text>
+<rect x="475" y="527" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="545" y="558" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">内容与创作者</text>
+<rect x="630" y="527" width="140" height="48" rx="4" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="700" y="558" font-size="18" fill="#1C1C1E" text-anchor="middle" font-weight="400">跨域行为分析</text>
+<line x1="510" y1="240" x2="510.0" y2="251.0" stroke="#64748B" stroke-width="1.2"/>
+<polygon points="510,259 506.5,251.0 513.5,251.0" fill="#64748B"/>
+<line x1="510" y1="360" x2="510.0" y2="371.0" stroke="#64748B" stroke-width="1.2"/>
+<polygon points="510,379 506.5,371.0 513.5,371.0" fill="#64748B"/>
+<line x1="510" y1="480" x2="510.0" y2="491.0" stroke="#64748B" stroke-width="1.2"/>
+<polygon points="510,499 506.5,491.0 513.5,491.0" fill="#64748B"/>
+<path d="M35,215 H160 L185,240 V330 H35 Z" fill="#ECF3F8" stroke="#3274A1" stroke-width="1.2"/>
+<line x1="160" y1="215" x2="160" y2="240" stroke="#3274A1" stroke-width="1.2"/>
+<line x1="160" y1="240" x2="185" y2="240" stroke="#3274A1" stroke-width="1.2"/>
+<text x="110" y="261" font-size="22" fill="#1C1C1E" text-anchor="middle" font-weight="600">短视频数据</text>
+<text x="110" y="292" font-size="19" fill="#64748B" text-anchor="middle" font-weight="400">播放与互动</text>
+<text x="110" y="316" font-size="16" fill="#64748B" text-anchor="middle" font-weight="400">CSV / Parquet</text>
+<path d="M35,380 H160 L185,405 V495 H35 Z" fill="#FBF0E7" stroke="#D9824B" stroke-width="1.2"/>
+<line x1="160" y1="380" x2="160" y2="405" stroke="#D9824B" stroke-width="1.2"/>
+<line x1="160" y1="405" x2="185" y2="405" stroke="#D9824B" stroke-width="1.2"/>
+<text x="110" y="426" font-size="22" fill="#1C1C1E" text-anchor="middle" font-weight="600">直播数据</text>
+<text x="110" y="457" font-size="19" fill="#64748B" text-anchor="middle" font-weight="400">观看与曝光</text>
+<text x="110" y="481" font-size="16" fill="#64748B" text-anchor="middle" font-weight="400">CSV / Parquet</text>
+<line x1="185" y1="272" x2="200" y2="272" stroke="#64748B" stroke-width="1.2"/>
+<line x1="185" y1="437" x2="200" y2="437" stroke="#64748B" stroke-width="1.2"/>
+<line x1="200" y1="272" x2="200" y2="437" stroke="#64748B" stroke-width="1.2"/>
+<path d="M200,355 C212,355 197,190 212,190" fill="none" stroke="#64748B" stroke-width="1.2"/>
+<polygon points="215,190 207,186.5 207,193.5" fill="#64748B"/>
+<text x="110" y="563" font-size="18" fill="#64748B" text-anchor="middle" font-weight="400">Python 文件校验</text>
+<rect x="830" y="145" width="125" height="440" rx="5" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="892" y="194" font-size="21" fill="#1C1C1E" text-anchor="middle" font-weight="600">PySpark</text>
+<line x1="848" y1="218" x2="937" y2="218" stroke="#8172B3" stroke-width="1.2"/>
+<text x="892" y="270" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">清洗校验</text>
+<text x="892" y="325" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">维度关联</text>
+<text x="892" y="380" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">分层聚合</text>
+<text x="892" y="435" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">结果导出</text>
+<text x="892" y="535" font-size="18" fill="#64748B" text-anchor="middle" font-weight="400">SQL 批任务</text>
+<line x1="815" y1="190" x2="815" y2="550" stroke="#64748B" stroke-width="1.2"/>
+<line x1="800" y1="190" x2="815" y2="190" stroke="#64748B" stroke-width="1.2"/>
+<line x1="800" y1="310" x2="815" y2="310" stroke="#64748B" stroke-width="1.2"/>
+<line x1="800" y1="430" x2="815" y2="430" stroke="#64748B" stroke-width="1.2"/>
+<line x1="800" y1="550" x2="815" y2="550" stroke="#64748B" stroke-width="1.2"/>
+<line x1="815" y1="365" x2="830" y2="365" stroke="#64748B" stroke-width="1.2"/>
+<rect x="985" y="145" width="190" height="440" rx="5" fill="white" stroke="#64748B" stroke-width="1.2"/>
+<text x="1080" y="184" font-size="21" fill="#1C1C1E" text-anchor="middle" font-weight="600">Streamlit</text>
+<text x="1080" y="215" font-size="20" fill="#64748B" text-anchor="middle" font-weight="400">Plotly</text>
+<line x1="1004" y1="237" x2="1156" y2="237" stroke="#64748B" stroke-width="1.2"/>
+<text x="1080" y="278" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">整体概况</text>
+<text x="1080" y="328" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">用户行为</text>
+<text x="1080" y="378" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">内容与创作者</text>
+<text x="1080" y="428" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">跨域行为</text>
+<text x="1080" y="478" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">数据质量</text>
+<text x="1080" y="548" font-size="16" fill="#64748B" text-anchor="middle" font-weight="400">交互筛选与图表导出</text>
+<path d="M725,595 C725,610 1080,610 1080,598" fill="none" stroke="#64748B" stroke-width="1.2"/>
+<polygon points="1080,590 1076.5,598 1083.5,598" fill="#64748B"/>
+<rect x="220" y="635" width="735" height="90" rx="5" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="250" y="670" font-size="23" fill="#1C1C1E" text-anchor="start" font-weight="600">HDFS 文件存储</text>
+<text x="250" y="702" font-size="18" fill="#64748B" text-anchor="start" font-weight="400">原始文件与 Parquet 分层文件</text>
+<line x1="575" y1="651" x2="575" y2="709" stroke="#8172B3" stroke-width="1.2"/>
+<text x="765" y="668" font-size="21" fill="#1C1C1E" text-anchor="middle" font-weight="600">DIM 共享维度表</text>
+<text x="765" y="701" font-size="18" fill="#64748B" text-anchor="middle" font-weight="400">用户　创作者　内容　日期</text>
+<line x1="510" y1="595" x2="510" y2="635" stroke="#64748B" stroke-width="1.2"/>
+<line x1="892" y1="585" x2="892" y2="635" stroke="#64748B" stroke-width="1.2"/>
+<rect x="220" y="755" width="580" height="92" rx="5" fill="white" stroke="#64748B" stroke-width="1.2"/>
+<text x="240" y="782" font-size="20" fill="#1C1C1E" text-anchor="start" font-weight="600">Metadata 元数据管理</text>
+<rect x="240" y="798" width="265" height="35" rx="3" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="372" y="823" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">Hive Metastore</text>
+<rect x="550" y="798" width="230" height="35" rx="3" fill="#F1EDF7" stroke="#8172B3" stroke-width="1.2"/>
+<text x="665" y="823" font-size="20" fill="#1C1C1E" text-anchor="middle" font-weight="400">MySQL 元数据库</text>
+<line x1="510" y1="816" x2="537.0" y2="816.0" stroke="#8172B3" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polygon points="545,816 537.0,819.5 537.0,812.5" fill="#8172B3"/>
+<path d="M960,570 C975,570 975,770 964,785 C940,824 838,816 808,816" fill="none" stroke="#8172B3" stroke-width="1.2" stroke-dasharray="6,4"/>
+<polygon points="802,816 810,812.5 810,819.5" fill="#8172B3"/>
+<text x="882" y="776" font-size="18" fill="#64748B" text-anchor="middle" font-weight="400">查询表信息</text>
+<text x="1075" y="688" font-size="21" fill="#1C1C1E" text-anchor="middle" font-weight="600">Matplotlib</text>
+<text x="1075" y="722" font-size="19" fill="#64748B" text-anchor="middle" font-weight="400">报告与 PPT 图表</text>
+<line x1="985" y1="755" x2="1025" y2="755" stroke="#64748B" stroke-width="1.2"/>
+<text x="1038" y="762" font-size="17" fill="#64748B" text-anchor="start" font-weight="400">数据依赖</text>
+<line x1="985" y1="795" x2="1025" y2="795" stroke="#8172B3" stroke-width="1.2" stroke-dasharray="6,4"/>
+<text x="1038" y="802" font-size="17" fill="#64748B" text-anchor="start" font-weight="400">元数据访问</text>
+</svg>

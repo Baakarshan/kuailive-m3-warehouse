@@ -1,0 +1,32 @@
+[
+  {
+    "profile": "dev",
+    "version": "20261112T055622Z-e8a5e0",
+    "page": "整体概况",
+    "passed": true
+  },
+  {
+    "profile": "dev",
+    "version": "20261112T055622Z-e8a5e0",
+    "page": "用户行为",
+    "passed": true
+  },
+  {
+    "profile": "dev",
+    "version": "20261112T055622Z-e8a5e0",
+    "page": "内容与创作者",
+    "passed": true
+  },
+  {
+    "profile": "dev",
+    "version": "20261112T055622Z-e8a5e0",
+    "page": "跨域行为",
+    "passed": true
+  },
+  {
+    "profile": "dev",
+    "version": "20261112T055622Z-e8a5e0",
+    "page": "数据质量",
+    "passed": true
+  }
+]

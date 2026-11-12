@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="504pt" viewBox="0 0 684 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-12T14:40:04.801895</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504 
+L 684 504 
+L 684 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 68.4 238.413913 
+L 642.96 238.413913 
+L 642.96 80.64 
+L 68.4 80.64 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mbb8cea6bbd" d="M 0 0 
+L 0 3.5 
+" style="stroke: #536171; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="152.552727" y="238.413913" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="249.28" y="238.413913" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="346.007273" y="238.413913" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="442.734545" y="238.413913" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="539.461818" y="238.413913" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="636.189091" y="238.413913" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 68.4 205.678644 
+L 642.96 205.678644 
+" clip-path="url(#p1b4106d647)" style="fill: none; stroke: #edf0f4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <defs>
+       <path id="mc598394ca3" d="M 0 0 
+L -3.5 0 
+" style="stroke: #536171; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc598394ca3" x="68.4" y="205.678644" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #536171" x="61.4" y="211.698644" transform="rotate(-0 61.4 211.698644)">2</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 68.4 153.001812 
+L 642.96 153.001812 
+" clip-path="url(#p1b4106d647)" style="fill: none; stroke: #edf0f4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mc598394ca3" x="68.4" y="153.001812" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #536171" x="61.4" y="159.021812" transform="rotate(-0 61.4 159.021812)">3</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 68.4 100.324979 
+L 642.96 100.324979 
+" clip-path="url(#p1b4106d647)" style="fill: none; stroke: #edf0f4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc598394ca3" x="68.4" y="100.324979" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #536171" x="61.4" y="106.344979" transform="rotate(-0 61.4 106.344979)">4</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243447" x="47.04" y="159.526957" transform="rotate(-90 47.04 159.526957)">后续直播观看比例（%）</text>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 94.516364 229.428449 
+L 113.861818 222.239028 
+L 133.207273 218.833755 
+L 152.552727 227.48506 
+L 171.898182 231.242372 
+L 191.243636 225.860405 
+L 210.589091 228.411289 
+L 229.934545 226.24324 
+L 249.28 218.712597 
+L 268.625455 217.524727 
+L 287.970909 222.797006 
+L 307.316364 228.720118 
+L 326.661818 217.321023 
+L 346.007273 214.437746 
+L 365.352727 210.502221 
+L 384.698182 214.345266 
+L 404.043636 212.300973 
+L 423.389091 220.875772 
+L 442.734545 223.424791 
+L 462.08 211.775226 
+L 481.425455 212.565705 
+L 500.770909 211.035173 
+L 520.116364 215.255538 
+L 539.461818 211.477365 
+L 558.807273 222.944458 
+L 578.152727 223.714266 
+L 597.498182 214.761139 
+" clip-path="url(#p1b4106d647)" style="fill: none; stroke: #8172b3; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 94.516364 117.186805 
+L 113.861818 106.313902 
+L 133.207273 103.172702 
+L 152.552727 125.085595 
+L 171.898182 129.36892 
+L 191.243636 109.166937 
+L 210.589091 106.666383 
+L 229.934545 107.125417 
+L 249.28 92.863442 
+L 268.625455 99.271453 
+L 287.970909 115.517529 
+L 307.316364 120.785391 
+L 326.661818 93.596079 
+L 346.007273 92.045227 
+L 365.352727 87.811542 
+L 384.698182 91.455344 
+L 404.043636 91.276044 
+L 423.389091 107.296528 
+L 442.734545 112.525848 
+L 462.08 88.428128 
+L 481.425455 89.032328 
+" clip-path="url(#p1b4106d647)" style="fill: none; stroke: #3274a1; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 68.4 238.413913 
+L 68.4 80.64 
+" style="fill: none; stroke: #cbd2da; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 68.4 238.413913 
+L 642.96 238.413913 
+" style="fill: none; stroke: #cbd2da; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_15">
+     <path d="M 81 100.38 
+L 95 100.38 
+L 109 100.38 
+" style="fill: none; stroke: #8172b3; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="120.2" y="105.28" transform="rotate(-0 120.2 105.28)">24 小时</text>
+    </g>
+    <g id="line2d_16">
+     <path d="M 197.661563 100.38 
+L 211.661563 100.38 
+L 225.661563 100.38 
+" style="fill: none; stroke: #3274a1; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="236.861562" y="105.28" transform="rotate(-0 236.861562 105.28)">7 天</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 68.4 443.52 
+L 642.96 443.52 
+L 642.96 285.746087 
+L 68.4 285.746087 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="152.552727" y="443.52" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #536171" x="152.552727" y="462.56" transform="rotate(-0 152.552727 462.56)">03-07</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="249.28" y="443.52" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #536171" x="249.28" y="462.56" transform="rotate(-0 249.28 462.56)">03-12</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="346.007273" y="443.52" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #536171" x="346.007273" y="462.56" transform="rotate(-0 346.007273 462.56)">03-17</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="442.734545" y="443.52" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #536171" x="442.734545" y="462.56" transform="rotate(-0 442.734545 462.56)">03-22</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="539.461818" y="443.52" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #536171" x="539.461818" y="462.56" transform="rotate(-0 539.461818 462.56)">03-27</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mbb8cea6bbd" x="636.189091" y="443.52" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #536171" x="636.189091" y="462.56" transform="rotate(-0 636.189091 462.56)">04-01</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_23">
+      <path d="M 68.4 436.348458 
+L 642.96 436.348458 
+" clip-path="url(#pb231a8ad1f)" style="fill: none; stroke: #edf0f4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mc598394ca3" x="68.4" y="436.348458" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #536171" x="61.4" y="442.368458" transform="rotate(-0 61.4 442.368458)">0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_25">
+      <path d="M 68.4 391.382292 
+L 642.96 391.382292 
+" clip-path="url(#pb231a8ad1f)" style="fill: none; stroke: #edf0f4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#mc598394ca3" x="68.4" y="391.382292" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #536171" x="61.4" y="397.402292" transform="rotate(-0 61.4 397.402292)">100000</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_27">
+      <path d="M 68.4 346.416125 
+L 642.96 346.416125 
+" clip-path="url(#pb231a8ad1f)" style="fill: none; stroke: #edf0f4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mc598394ca3" x="68.4" y="346.416125" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #536171" x="61.4" y="352.436125" transform="rotate(-0 61.4 352.436125)">200000</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_29">
+      <path d="M 68.4 301.449959 
+L 642.96 301.449959 
+" clip-path="url(#pb231a8ad1f)" style="fill: none; stroke: #edf0f4; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#mc598394ca3" x="68.4" y="301.449959" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #536171" x="61.4" y="307.469959" transform="rotate(-0 61.4 307.469959)">300000</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #243447" x="5.04" y="364.633043" transform="rotate(-90 5.04 364.633043)">观察不足的起点数</text>
+    </g>
+   </g>
+   <g id="line2d_31">
+    <path d="M 94.516364 436.348458 
+L 113.861818 436.348458 
+L 133.207273 436.348458 
+L 152.552727 436.348458 
+L 171.898182 436.348458 
+L 191.243636 436.348458 
+L 210.589091 436.348458 
+L 229.934545 436.348458 
+L 249.28 436.348458 
+L 268.625455 436.348458 
+L 287.970909 436.348458 
+L 307.316364 436.348458 
+L 326.661818 436.348458 
+L 346.007273 436.348458 
+L 365.352727 436.348458 
+L 384.698182 436.348458 
+L 404.043636 436.348458 
+L 423.389091 436.348458 
+L 442.734545 436.348458 
+L 462.08 436.348458 
+L 481.425455 436.348458 
+L 500.770909 436.348458 
+L 520.116364 436.348458 
+L 539.461818 436.348458 
+L 558.807273 436.348458 
+L 578.152727 436.348458 
+L 597.498182 436.348458 
+L 616.843636 325.421422 
+" clip-path="url(#pb231a8ad1f)" style="fill: none; stroke: #8172b3; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 94.516364 436.348458 
+L 113.861818 436.348458 
+L 133.207273 436.348458 
+L 152.552727 436.348458 
+L 171.898182 436.348458 
+L 191.243636 436.348458 
+L 210.589091 436.348458 
+L 229.934545 436.348458 
+L 249.28 436.348458 
+L 268.625455 436.348458 
+L 287.970909 436.348458 
+L 307.316364 436.348458 
+L 326.661818 436.348458 
+L 346.007273 436.348458 
+L 365.352727 436.348458 
+L 384.698182 436.348458 
+L 404.043636 436.348458 
+L 423.389091 436.348458 
+L 442.734545 436.348458 
+L 462.08 436.348458 
+L 481.425455 436.348458 
+L 500.770909 315.282001 
+L 520.116364 315.36339 
+L 539.461818 314.506335 
+L 558.807273 292.917628 
+L 578.152727 297.295534 
+L 597.498182 320.659505 
+L 616.843636 325.421422 
+" clip-path="url(#pb231a8ad1f)" style="fill: none; stroke: #3274a1; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 68.4 443.52 
+L 68.4 285.746087 
+" style="fill: none; stroke: #cbd2da; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 68.4 443.52 
+L 642.96 443.52 
+" style="fill: none; stroke: #cbd2da; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="legend_2">
+    <g id="line2d_33">
+     <path d="M 81 305.486087 
+L 95 305.486087 
+L 109 305.486087 
+" style="fill: none; stroke: #8172b3; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="120.2" y="310.386087" transform="rotate(-0 120.2 310.386087)">24 小时</text>
+    </g>
+    <g id="line2d_34">
+     <path d="M 197.661563 305.486087 
+L 211.661563 305.486087 
+L 225.661563 305.486087 
+" style="fill: none; stroke: #3274a1; stroke-width: 2; stroke-linecap: square"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 14px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start" x="236.861562" y="310.386087" transform="rotate(-0 236.861562 310.386087)">7 天</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 22px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #243447" x="47.88" y="39.08" transform="rotate(-0 47.88 39.08)">观看同一创作者短视频后的直播行为</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10px; font-family: 'PingFang SC', 'Arial Unicode MS', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #718096" x="47.88" y="491.4" transform="rotate(-0 47.88 491.4)">KuaiLive-M3 公开样本    发布版本 20261112T055622Z-e8a5e0</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1b4106d647">
+   <rect x="68.4" y="80.64" width="574.56" height="157.773913"/>
+  </clipPath>
+  <clipPath id="pb231a8ad1f">
+   <rect x="68.4" y="285.746087" width="574.56" height="157.773913"/>
+  </clipPath>
+ </defs>
+</svg>

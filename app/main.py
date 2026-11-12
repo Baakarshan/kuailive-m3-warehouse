@@ -12,7 +12,7 @@ COLORS = {"photo": "#3274A1", "live": "#D9824B"}
 PURPLE = "#8172B3"
 st.set_page_config(page_title="短视频与直播行为分析", page_icon="📊", layout="wide")
 st.markdown(
-    """<style>.stApp{background:#fff} h1,h2,h3{color:#243447} [data-testid="stMetric"]{background:#f6f8fb;border-top:3px solid #8172B3;padding:16px;border-radius:5px} </style>""",
+    """<style>.stApp{background:#fff} h1,h2,h3{color:#243447} [data-testid="stMetricValue"]{font-size:1.5rem!important} [data-testid="stMainBlockContainer"]{padding-top:3rem} [data-testid="stMetric"]{background:#f6f8fb;border-top:3px solid #8172B3;padding:16px;border-radius:5px} </style>""",
     unsafe_allow_html=True,
 )
 st.title("短视频与直播用户行为分析")
@@ -50,12 +50,18 @@ def chart(fig):
             "24": "24 小时",
             "168": "7 天",
         }.get(trace.name, trace.name)
+    legend_title = (
+        "观察窗口" if "观察窗口" in (fig.layout.legend.title.text or "") else "内容类型"
+    )
     fig.update_layout(
         template="plotly_white",
         font={"family": "PingFang SC, Microsoft YaHei, sans-serif", "size": 15},
         margin={"l": 25, "r": 25, "t": 50, "b": 35},
-        legend_title_text="内容类型",
+        legend_title_text=legend_title,
     )
+    fig.update_xaxes(tickformat="%m-%d", selector={"type": "date"})
+    if fig.layout.yaxis.title.text == "比例":
+        fig.update_yaxes(tickformat=".1%")
     st.plotly_chart(fig, width="stretch")
 
 
@@ -72,7 +78,7 @@ period = st.sidebar.selectbox(
     "日期范围", choices, format_func=lambda x: " 至 ".join(x.split(":")[1:])
 )
 _, lo, hi = period.split(":")
-q = overview[overview.stat_date.between(lo, hi)]
+q = overview[overview.stat_date.between(lo, hi)].sort_values(["domain", "stat_date"])
 st.sidebar.caption("人数按所选周期重新去重；观察不足单独展示。")
 
 
@@ -142,16 +148,24 @@ elif page == "用户行为":
     hourly["weekday"] = hourly.event_date.dt.dayofweek
     for domain, label in [("photo", "短视频"), ("live", "直播")]:
         h = hourly[hourly.domain == domain]
-        grid = h.pivot_table(
-            index="weekday", columns="event_hour", values="view_count", aggfunc="mean"
-        ).reindex(index=range(7), columns=range(24), fill_value=0)
+        grid = (
+            h.pivot_table(
+                index="weekday",
+                columns="event_hour",
+                values="view_count",
+                aggfunc="mean",
+            )
+            .reindex(index=range(7), columns=range(24), fill_value=0)
+            .fillna(0)
+        )
+        grid.index = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
         chart(
             px.imshow(
                 grid,
                 aspect="auto",
                 color_continuous_scale=["#f3f5fa", COLORS[domain]],
                 title=label + "星期与小时平均观看次数",
-                labels={"x": "小时", "y": "星期（0 为周一）", "color": "平均次数"},
+                labels={"x": "小时", "y": "星期", "color": "平均次数"},
             )
         )
     distpath = base / "ads_watch_distribution.parquet"
@@ -167,6 +181,7 @@ elif page == "用户行为":
                 barmode="group",
                 color_discrete_map=COLORS,
                 title="观看时长分布",
+                category_orders={"bucket": sorted(d.bucket.unique())},
                 labels={"bucket": "观看时长", "view_count": "次数"},
             )
         )
@@ -241,8 +256,12 @@ elif page == "内容与创作者":
             )
         )
     st.caption("页面提供每个周期观看次数前 5,000 名创作者，完整结果保存在数仓。")
+    display_creators = c.copy()
+    display_creators["domain"] = display_creators.domain.map(
+        {"photo": "短视频", "live": "直播"}
+    )
     st.dataframe(
-        c.rename(
+        display_creators.rename(
             columns={
                 "period_id": "统计周期",
                 "domain": "内容类型",
@@ -294,12 +313,15 @@ elif page == "跨域行为":
             col.caption(
                 f"完整观察 {int(row.eligible_anchor_count):,}  匹配 {int(row.matched_anchor_count):,}  观察不足 {int(row.censored_anchor_count):,}"
             )
+    follow = follow.sort_values(["window_hours", "anchor_date"])
+    follow["观察窗口"] = follow.window_hours.map({24: "24 小时", 168: "7 天"})
     chart(
         px.line(
             follow,
             x="anchor_date",
             y="followup_ratio",
-            color="window_hours",
+            color="观察窗口",
+            color_discrete_map={"24 小时": PURPLE, "7 天": COLORS["photo"]},
             markers=True,
             title="每日短视频起点的后续直播观看比例",
             labels={
@@ -313,23 +335,75 @@ elif page == "跨域行为":
     hist["anchor_date"] = pd.to_datetime(hist.anchor_date)
     hist = hist[hist.anchor_date.between(lo, hi)]
     hist = hist.groupby(["window_hours", "lag_bucket"], as_index=False)["count"].sum()
+    hist["观察窗口"] = hist.window_hours.map({24: "24 小时", 168: "7 天"})
     chart(
         px.bar(
             hist,
             x="lag_bucket",
             y="count",
-            color="window_hours",
+            color="观察窗口",
+            color_discrete_map={"24 小时": PURPLE, "7 天": COLORS["photo"]},
             barmode="group",
             title="首次后续直播观看间隔",
+            category_orders={"lag_bucket": ["0–1小时", "1–6小时", "6–24小时", "1–7天"]},
             labels={"lag_bucket": "间隔", "count": "起点数"},
         )
     )
     download(follow, "后续直播观看")
 else:
     quality = table("ads_quality_summary")
-    st.metric("阻断检查失败数", len(quality[(quality.blocking) & (~quality.passed)]))
+    cards = st.columns(3)
+    cards[0].metric(
+        "阻断检查失败数", len(quality[(quality.blocking) & (~quality.passed)])
+    )
+    quarantined = quality[quality.rule == "quarantined_rows"].copy()
+    quarantined["隔离记录数"] = pd.to_numeric(
+        quarantined.actual, errors="coerce"
+    ).fillna(0)
+    cards[1].metric("隔离记录数", f"{int(quarantined['隔离记录数'].sum()):,}")
+    cards[2].metric("质量检查项", f"{len(quality):,}")
+    if not quarantined.empty:
+        chart(
+            px.bar(
+                quarantined.sort_values("隔离记录数"),
+                x="隔离记录数",
+                y="table_name",
+                orientation="h",
+                title="各明细表的隔离记录",
+                color_discrete_sequence=["#BF5B5A"],
+                labels={"table_name": "数据表"},
+            )
+        )
+    display_quality = quality.copy()
+    rule_names = {
+        "written_rows": "写入数量核对",
+        "source_balance": "有效记录与隔离记录对账",
+        "quarantined_rows": "隔离记录数",
+        "duplicate_candidates_retained": "保留的重复候选记录",
+        "unique_source_record_id": "来源记录编号唯一",
+        "daily_record_balance": "每日观看次数对账",
+        "daily_duration_balance": "每日观看时长对账",
+        "hourly_record_balance": "小时观看次数对账",
+        "duration_bucket_balance": "时长区间次数对账",
+        "hourly_calendar_coverage": "日期与小时覆盖",
+        "valid_window_counts": "跨域窗口数量检查",
+        "lag_histogram_balance": "后续观看间隔数量对账",
+        "unique_author": "创作者编号唯一",
+        "unique_photo": "短视频编号唯一",
+        "unique_room_key": "直播场次键唯一",
+        "unique_source_user": "来源用户编号唯一",
+        "UTC_to_Shanghai_partition_matches": "北京时间与来源日期一致",
+        "coverage_start": "观察开始日期",
+        "coverage_end": "观察结束日期",
+        "unmatched_photo_id": "未关联短视频元数据",
+        "unmatched_author_id": "未关联创作者元数据",
+        "unmatched_live_id": "未关联直播元数据",
+        "record_balance_photo": "短视频汇总次数对账",
+        "record_balance_live": "直播汇总次数对账",
+    }
+    display_quality["rule"] = display_quality.rule.map(lambda x: rule_names.get(x, x))
     st.dataframe(
-        quality.rename(
+        display_quality.rename(
             columns={
                 "run_id": "运行编号",
                 "table_name": "数据表",

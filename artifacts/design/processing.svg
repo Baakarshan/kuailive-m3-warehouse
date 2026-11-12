@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="710" viewBox="0 0 1280 710">
+<style>text {font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;}</style>
+<rect width="1280" height="710" fill="#FFFFFF"/>
+<text x="640" y="49" text-anchor="middle" font-size="29" fill="#1C1C1E" font-weight="600">数据加工与质量检查</text>
+<text x="640" y="83" text-anchor="middle" font-size="20" fill="#64748B" font-weight="400">按职责组织任务，检查通过后更新正式结果</text>
+<rect x="30" y="110" width="1220" height="170" fill="#FFFFFF" stroke="#CBD1D9" stroke-width="1"/>
+<rect x="30" y="110" width="130" height="170" fill="#F3F7FB" stroke="#CBD1D9" stroke-width="1"/>
+<rect x="30" y="280" width="1220" height="175" fill="#FFFFFF" stroke="#CBD1D9" stroke-width="1"/>
+<rect x="30" y="280" width="130" height="175" fill="#F6F4F9" stroke="#CBD1D9" stroke-width="1"/>
+<rect x="30" y="455" width="1220" height="220" fill="#FFFFFF" stroke="#CBD1D9" stroke-width="1"/>
+<rect x="30" y="455" width="130" height="220" fill="#FCF7F2" stroke="#CBD1D9" stroke-width="1"/>
+<text x="95" y="205" text-anchor="middle" font-size="23" fill="#1C1C1E" font-weight="600">数据接入</text>
+<text x="95" y="375" text-anchor="middle" font-size="23" fill="#1C1C1E" font-weight="600">数仓加工</text>
+<text x="95" y="557" text-anchor="middle" font-size="23" fill="#1C1C1E" font-weight="600">检查与</text>
+<text x="95" y="588" text-anchor="middle" font-size="23" fill="#1C1C1E" font-weight="600">展示</text>
+<path d="M 285 210 L 314 210" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="320,210 312,214 314,210 312,206" fill="#64748B"/>
+<path d="M 480 210 L 534 210" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="540,210 532,214 534,210 532,206" fill="#64748B"/>
+<path d="M 620 250 L 620 309" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="620,315 616,307 620,309 624,307" fill="#64748B"/>
+<path d="M 700 355 C 760 355 800 390 800 459" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="800,465 796,457 800,459 804,457" fill="#64748B"/>
+<path d="M 860 525 C 875 525 885 515 885 500 L 885 380 C 885 355 890 355 899 355" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="905,355 897,359 899,355 897,351" fill="#64748B"/>
+<path d="M 985 395 L 985 479" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="985,485 981,477 985,479 989,477" fill="#64748B"/>
+<path d="M 1065 525 L 1084 525" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="1090,525 1082,529 1084,525 1082,521" fill="#64748B"/>
+<path d="M 740 525 L 706 525" stroke="#C44E52" stroke-width="1.5" fill="none"/>
+<polygon points="700,525 708,521 706,525 708,529" fill="#C44E52"/>
+<path d="M 540 525 C 510 525 495 515 495 490 L 495 380 C 495 355 510 355 529 355" stroke="#C44E52" stroke-width="1.5" fill="none" stroke-dasharray="6,4"/>
+<polygon points="535,355 527,359 529,355 527,351" fill="#C44E52"/>
+<path d="M 1150 565 L 1150 579" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<polygon points="1150,585 1146,577 1150,579 1154,577" fill="#64748B"/>
+<path d="M195 165 H260 L280 185 V260 H195 Z" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<path d="M260 165 V185 H280" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<text x="237.5" y="201" text-anchor="middle" font-size="20" fill="#1C1C1E" font-weight="400">源文件</text>
+<rect x="325" y="175" width="155" height="70" rx="8" fill="#F5F3F9" stroke="#8172B3" stroke-width="1.5"/>
+<text x="402.5" y="218" text-anchor="middle" font-size="22" fill="#1C1C1E" font-weight="500">下载校验</text>
+<rect x="545" y="175" width="150" height="70" rx="8" fill="#F5F3F9" stroke="#8172B3" stroke-width="1.5"/>
+<text x="620.0" y="204" text-anchor="middle" font-size="22" fill="#1C1C1E" font-weight="500">ODS</text>
+<text x="620.0" y="230" text-anchor="middle" font-size="19" fill="#64748B" font-weight="400">原始表</text>
+<rect x="540" y="320" width="160" height="70" rx="8" fill="#F5F3F9" stroke="#8172B3" stroke-width="1.5"/>
+<text x="620.0" y="349" text-anchor="middle" font-size="22" fill="#1C1C1E" font-weight="500">清洗与</text>
+<text x="620.0" y="375" text-anchor="middle" font-size="19" fill="#64748B" font-weight="400">维度关联</text>
+<polygon points="800,465 860,525 800,585 740,525" fill="#F7F4FA" stroke="#8172B3" stroke-width="1.5"/>
+<text x="800" y="520" text-anchor="middle" font-size="21" fill="#1C1C1E" font-weight="500">检查</text>
+<text x="800" y="548" text-anchor="middle" font-size="21" fill="#1C1C1E" font-weight="500">通过？</text>
+<rect x="910" y="320" width="150" height="70" rx="8" fill="#F5F3F9" stroke="#8172B3" stroke-width="1.5"/>
+<text x="985.0" y="349" text-anchor="middle" font-size="22" fill="#1C1C1E" font-weight="500">日汇总</text>
+<text x="985.0" y="375" text-anchor="middle" font-size="19" fill="#64748B" font-weight="400">DWS</text>
+<rect x="910" y="490" width="150" height="70" rx="8" fill="#F5F3F9" stroke="#8172B3" stroke-width="1.5"/>
+<text x="985.0" y="519" text-anchor="middle" font-size="22" fill="#1C1C1E" font-weight="500">页面指标</text>
+<text x="985.0" y="545" text-anchor="middle" font-size="19" fill="#64748B" font-weight="400">ADS</text>
+<rect x="1095" y="490" width="110" height="70" rx="8" fill="#F5F3F9" stroke="#8172B3" stroke-width="1.5"/>
+<text x="1150.0" y="533" text-anchor="middle" font-size="22" fill="#1C1C1E" font-weight="500">发布</text>
+<rect x="540" y="490" width="155" height="70" rx="8" fill="#FCF0F1" stroke="#C44E52" stroke-width="1.5"/>
+<text x="617.5" y="519" text-anchor="middle" font-size="22" fill="#1C1C1E" font-weight="500">保存异常</text>
+<text x="617.5" y="545" text-anchor="middle" font-size="19" fill="#64748B" font-weight="400">记录与原因</text>
+<path d="M1095 590 H1185 L1205 610 V654 H1095 Z" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<path d="M1185 590 V610 H1205" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<text x="1150.0" y="626" text-anchor="middle" font-size="20" fill="#1C1C1E" font-weight="400">页面与报告</text>
+<text x="905" y="443" text-anchor="start" font-size="19" fill="#8172B3" font-weight="400">通过</text>
+<text x="719" y="500" text-anchor="middle" font-size="19" fill="#C44E52" font-weight="400">异常</text>
+<text x="474" y="428" text-anchor="end" font-size="18" fill="#C44E52" font-weight="400">修复后从 DWD 重算</text>
+<path d="M 200 510 H 188 V 600 H 200" stroke="#64748B" stroke-width="1.5" fill="none"/>
+<text x="220" y="541" text-anchor="start" font-size="19" fill="#64748B" font-weight="400">异常处理期间</text>
+<text x="220" y="573" text-anchor="start" font-size="19" fill="#64748B" font-weight="400">正式结果继续可用</text>
+</svg>

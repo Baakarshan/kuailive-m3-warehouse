@@ -1,0 +1,6 @@
+<h1>打通分层加工与五页展示</h1>
+<p>开发集首轮加工耗时 1,493 秒，已发布版本 20261112T055622Z-e8a5e0。八张明细表、六张每日汇总表和展示统计已贯通，观看次数与总时长在明细层和汇总层之间一致。页面共显示 14,540,901 次观看，阻断检查失败数为 0。</p>
+<p>五个页面通过程序检查，并在浏览器中逐页查看。人数按周期重新去重，24 小时和 7 天窗口展示完整观察、匹配及观察不足的记录数。关联检查发现短视频元数据和创作者档案的覆盖差异，质量页面保留具体数量。图表修正了日期排序、窗口配色和时长区间顺序。</p>
+<p>页面检查结果在 manifests/dashboard-tests.json，首轮数量和耗时在 manifests/run-20261112T055622Z-e8a5e0.json，截图在 artifacts/screenshots。代码提交后可沿 Git 历史复核对应改动。</p>
+<img path="@artifacts/screenshots/07-dev-cross-domain.png" width="1200"/>
+<img path="@artifacts/screenshots/08-dev-quality.png" width="1200"/>

@@ -1,0 +1,30 @@
+CREATE TABLE spark_catalog.klm3_dev_dwd.dwd_photo_play (
+  user_id BIGINT COMMENT '????',
+  photo_id BIGINT COMMENT '????',
+  author_id BIGINT COMMENT '?????',
+  enter_ts TIMESTAMP COMMENT '???????',
+  leave_ts TIMESTAMP COMMENT '???????',
+  enter_play_type STRING COMMENT '???????',
+  is_complete_play INT COMMENT '??????',
+  like_status_type INT COMMENT '??????',
+  is_follow_before_play INT COMMENT '???????',
+  is_follow_after_play INT COMMENT '???????',
+  source_record_id STRING COMMENT '??????',
+  source_locator STRING COMMENT '??????',
+  source_file STRING COMMENT '????',
+  source_revision STRING COMMENT '????',
+  event_hour INT COMMENT '??????',
+  watch_ms BIGINT COMMENT '????',
+  ingest_batch STRING COMMENT '????',
+  run_id STRING COMMENT '????',
+  rule_version STRING COMMENT '??????',
+  ingest_ts TIMESTAMP COMMENT '????',
+  quality_flags ARRAY<STRING> COMMENT '??????',
+  is_duplicate_candidate BOOLEAN COMMENT '??????',
+  event_date DATE)
+USING PARQUET
+PARTITIONED BY (event_date)
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/dwd/dwd_photo_play/versions/20261112T063319Z-a468cb'
+TBLPROPERTIES (
+  'bucketing_version' = '2')
+;

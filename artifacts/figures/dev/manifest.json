@@ -1,0 +1,11 @@
+{
+  "profile": "dev",
+  "version": "20261112T055622Z-e8a5e0",
+  "output": "artifacts/figures/dev",
+  "figures": [
+    "daily-activity",
+    "hourly-activity",
+    "creator-ranking",
+    "cross-domain-followup"
+  ]
+}
