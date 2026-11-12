@@ -37,6 +37,10 @@ with conn.cursor() as c:
     partitions = list(c.fetchall())
 conn.close()
 contract = json.loads((R / "config/table-contracts.json").read_text())
+descriptions = json.loads((R / "config/field-descriptions.json").read_text())
+descriptions.update(
+    json.loads((R / "config/derived-field-descriptions.json").read_text())
+)
 for row in rows + partitions:
     field = next(
         (
@@ -46,9 +50,13 @@ for row in rows + partitions:
         ),
         {},
     )
-    row["description"] = field.get("description", "")
+    row["description"] = field.get("description") or descriptions.get(
+        row["field_name"], ""
+    )
     row["rule"] = field.get("rule", "")
     row["partition"] = row in partitions
+missing = sorted({r["field_name"] for r in rows + partitions if not r["description"]})
+assert not missing, f"字段缺少中文说明：{missing}"
 folder = R / "artifacts/catalog"
 folder.mkdir(parents=True, exist_ok=True)
 with (folder / (a.profile + "-fields.csv")).open(

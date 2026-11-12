@@ -1,0 +1,4 @@
+<h1>同步实际部署图与图源脚本</h1>
+<p>部署图改为本机实际使用的 OrbStack，软件图标明 klm3-warehouse 网络与 MySQL 8.4.13。图源脚本调整为在项目目录直接生成 SVG、PNG 和 PDF，报告与 PPT 共用更新后的图。冻结的 v1 设计快照继续保留。</p>
+<p>图中分别展示物理 Mac、Linux ARM64 环境、五个容器、执行线程和持久化存储。交付包同时加入加工和验收日志，方便对照开发记录复核。</p>
+<img path="@artifacts/design/hardware-deployment.png" width="1600"/>
