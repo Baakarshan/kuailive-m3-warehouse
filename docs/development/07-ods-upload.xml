@@ -1,0 +1,4 @@
+<h1>接入直播数据并检查存储状态</h1>
+<p>完成直播观看、点赞和曝光来源的下载校验与 ODS 转换，分别得到 35,806,596、49,540,590 和 92,530,214 条记录。Parquet 接入保留行组与行号，CSV 接入保留解析记录位置，来源编号由版本、文件名和记录位置生成，便于回查。已接入文件的解析失败数均为零。</p>
+<p>HDFS 上传先写入临时目录，整目录完成后再发布；已有来源版本相同时直接复用，来源版本冲突时停止。存储页面显示一个正常 DataNode，未发现丢失数据块。代码位于 bin/prepare_ods.py 与 bin/upload_ods.py，接入数量和路径记录在 manifests/hdfs-ods.json。</p>
+<img path="@artifacts/screenshots/03-hdfs-overview.png" width="1100"/>

@@ -1,0 +1,62 @@
+[
+  {
+    "source": "author_profile",
+    "rows": 2184047,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/author_profile"
+  },
+  {
+    "source": "live_comment",
+    "rows": 8281923,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_comment"
+  },
+  {
+    "source": "live_interaction",
+    "rows": 35806596,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_interaction"
+  },
+  {
+    "source": "live_like",
+    "rows": 49540590,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_like"
+  },
+  {
+    "source": "live_questionnaire",
+    "rows": 25403,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_questionnaire"
+  },
+  {
+    "source": "live_room_meta",
+    "rows": 6564013,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_room_meta"
+  },
+  {
+    "source": "live_room_set",
+    "rows": 6564013,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_room_set"
+  },
+  {
+    "source": "live_share",
+    "rows": 221334,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_share"
+  },
+  {
+    "source": "live_show",
+    "rows": 92530214,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/live_show"
+  },
+  {
+    "source": "photo_id_set",
+    "rows": 6741159,
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "path": "/warehouse/kuailive_m3/ods/photo_id_set"
+  }
+]

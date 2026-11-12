@@ -18,8 +18,8 @@ services:
     environment:
       MYSQL_DATABASE: metastore
       MYSQL_USER: hive
-      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
-      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?请在 .env 中设置 MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?请在 .env 中设置 MYSQL_ROOT_PASSWORD}
     ports: ["127.0.0.1:13306:3306"]
     volumes: ["./data/runtime/mysql:/var/lib/mysql"]
     networks: [warehouse]
@@ -51,7 +51,7 @@ services:
     command: [metastore]
     mem_limit: 2g
     environment:
-      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?请在 .env 中设置 MYSQL_PASSWORD}
     depends_on:
       mysql: {condition: service_healthy}
       namenode: {condition: service_started}

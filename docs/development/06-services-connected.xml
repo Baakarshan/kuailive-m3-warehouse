@@ -1,0 +1,5 @@
+<h1>打通 Spark 与 HDFS 和元数据服务</h1>
+<p>在 ARM64 容器中完成 HDFS 3.4.2、Spark 3.5.8、Hive Metastore 3.1.3 与 MySQL 8.4.13 联通。Spark 建表后写入日期分区，重复覆盖仍为一条记录；重启存储与元数据服务后再次查询和覆盖成功。运行包已核对 Apache 和 Maven 官方校验值，版本与镜像摘要保存在 manifests。提交：503b465。</p>
+<p>联调中补入 Hive 所需的 commons-collections 依赖，将 Docker 网络名改为不含下划线的 klm3-warehouse，解决 Hive 客户端解析主机名失败的问题。启动任务先等待 HDFS 退出安全模式、MySQL 和 Metastore 就绪，避免服务重启顺序造成连接失败。</p>
+<p>PyCharm 已使用项目的 Python 3.11 解释器，并连接本机 13306 端口的元数据库。业务表通过 Spark SQL 查询。真实场次数据的 6,564,013 个直播编号唯一，Spark 读取的源时间类型为无时区时间戳。跨域窗口的 9 类边界检查通过，结果保存在 manifests/window-tests.json。</p>
+<img path="@artifacts/screenshots/02-pycharm-mysql-connected.png" width="1100"/>
