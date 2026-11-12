@@ -1,31 +1,61 @@
 [
   {
     "profile": "dev",
-    "version": "20261112T063319Z-a468cb",
+    "version": "20261112T064849Z-8a7cd5",
     "page": "整体概况",
     "passed": true
   },
   {
     "profile": "dev",
-    "version": "20261112T063319Z-a468cb",
+    "version": "20261112T064849Z-8a7cd5",
     "page": "用户行为",
     "passed": true
   },
   {
     "profile": "dev",
-    "version": "20261112T063319Z-a468cb",
+    "version": "20261112T064849Z-8a7cd5",
     "page": "内容与创作者",
     "passed": true
   },
   {
     "profile": "dev",
-    "version": "20261112T063319Z-a468cb",
+    "version": "20261112T064849Z-8a7cd5",
     "page": "跨域行为",
     "passed": true
   },
   {
     "profile": "dev",
-    "version": "20261112T063319Z-a468cb",
+    "version": "20261112T064849Z-8a7cd5",
+    "page": "数据质量",
+    "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
+    "page": "整体概况",
+    "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
+    "page": "用户行为",
+    "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
+    "page": "内容与创作者",
+    "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
+    "page": "跨域行为",
+    "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
     "page": "数据质量",
     "passed": true
   }

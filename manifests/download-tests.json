@@ -1,0 +1,36 @@
+{
+  "version": "20261112T065055Z-dc613c",
+  "period": "all:2026-03-04:2026-03-31",
+  "results": [
+    {
+      "file": "整体概况.csv",
+      "rows": 56,
+      "sha256": "73b7420d179bfe3cd02971b5135cc23fb29402eccc609c6512b9eed842badbcc",
+      "passed": true
+    },
+    {
+      "file": "观看时段.csv",
+      "rows": 1344,
+      "sha256": "ccdc5b3d1f91697c7cc7ce6cfa38b1e65c8a9e55fffc74a4278825173d45b5e5",
+      "passed": true
+    },
+    {
+      "file": "创作者表现.csv",
+      "rows": 5000,
+      "sha256": "156e79a48fdc792620520e47f87d9e0ef351cf510f43e1b8c0fbeee447d1c09a",
+      "passed": true
+    },
+    {
+      "file": "后续直播观看.csv",
+      "rows": 56,
+      "sha256": "1ebd94754e22307a6765429ecb747f5007fdd7f333e50c612a2062591503f739",
+      "passed": true
+    },
+    {
+      "file": "数据质量检查.csv",
+      "rows": 107,
+      "sha256": "7c2f534cad603dffd0ef4a301ff849868faad3cf5e3620651c28be22563dfdf8",
+      "passed": true
+    }
+  ]
+}

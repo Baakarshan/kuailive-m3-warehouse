@@ -16,5 +16,23 @@
     "version": "20261112T064849Z-8a7cd5",
     "period": "week:2026-03-30:2026-03-31",
     "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
+    "period": "all:2026-03-04:2026-03-31",
+    "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
+    "period": "day:2026-03-31:2026-03-31",
+    "passed": true
+  },
+  {
+    "profile": "full",
+    "version": "20261112T065055Z-dc613c",
+    "period": "week:2026-03-30:2026-03-31",
+    "passed": true
   }
 ]
