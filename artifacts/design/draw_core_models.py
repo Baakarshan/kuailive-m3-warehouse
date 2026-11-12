@@ -147,3 +147,20 @@ for domain, title, color, fact, content, content_title, key, extra in [
         ["rsvg-convert", "-f", "pdf", "-o", str(p.with_suffix(".pdf")), str(p)],
         check=True,
     )
+    # 投屏版仅保留表关系区域，标题和图例由幻灯片承载。
+    slide_svg = svg.replace(
+        'height="650" viewBox="0 0 900 650"', 'height="460" viewBox="0 85 900 460"'
+    )
+    slide_path = R / f"core-{domain}-model-slides.svg"
+    slide_path.write_text(slide_svg)
+    subprocess.run(
+        [
+            "rsvg-convert",
+            "-w",
+            "1800",
+            "-o",
+            str(slide_path.with_suffix(".png")),
+            str(slide_path),
+        ],
+        check=True,
+    )

@@ -15,3 +15,5 @@
 表定义导出执行 `bin/spark.sh bin/export_table_sql.py --profile full`，字段字典导出执行 `.venv/bin/python bin/export_catalog.py --profile full`。前者从实际 Spark 目录导出全部 46 张表的 DDL，后者从 Metastore 导出字段、类型、分区与中文说明。来源到明细的主要转换见 `docs/data-mapping.md`。
 
 提交课程网站前，填写报告封面的姓名、学号与分工，以及 PPT 的成员信息；交付压缩包按老师要求改为各成员姓名，用连字符连接。小组最多四人。
+
+课堂演示可执行 bin/spark.sh bin/query_warehouse.py --profile full，直接查询每日趋势、两域重合和观察窗口结果。SQL保存在 examples/operations.sql，可在 PyCharm 中阅读和修改。查询输出与页面读取同一组ADS表。

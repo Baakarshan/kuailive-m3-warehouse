@@ -1,0 +1,8 @@
+<h1>补齐报告中的事实与维度关联图</h1>
+<p>将短视频播放和直播观看各自的核心关联单独绘图，显示中文含义、表名、标识与关联字段。两张图沿用短视频蓝、直播橙和共享维度紫，已放入课程报告和答辩 PPT 的逻辑设计部分，并检查报告打印版的字段可读性。完整业务模型继续保存在设计图目录。</p>
+<p>提交 6aee466。源文件和矢量导出位于 artifacts/design/core-photo-model 与 core-live-model，生成脚本为 draw_core_models.py。</p>
+<img path="@artifacts/design/core-photo-model.png" width="1600"/>
+<img path="@artifacts/design/core-live-model.png" width="1600"/>
+<h1>整理全量计算的存储空间</h1>
+<p>全量类别统计的单阶段 shuffle 写入约149 GB，观察到的 Spark 临时目录达到185 GiB。核对15份本地与 HDFS 的 ODS 清单一致后，清理约34 GB可重新生成的本地中转副本，原始文件和 HDFS 数据保留。清单副本保存在 manifests/staging-ods，重建空间要求与清理规则整理到 docs/storage.md。</p>
+<p>全量任务继续运行，后续加工结果按同一运行编号验收。提交 6aee466。</p>
