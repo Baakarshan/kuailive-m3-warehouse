@@ -1,0 +1,9 @@
+*
+!data/
+data/*
+!data/downloads/
+!data/downloads/*.gz
+!data/downloads/*.tgz
+!data/downloads/*.jar
+!infra/
+!infra/Dockerfile

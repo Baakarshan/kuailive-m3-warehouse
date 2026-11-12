@@ -1,0 +1,12 @@
+FROM eclipse-temurin:11-jre-jammy AS java11
+FROM eclipse-temurin:8-jre-jammy AS java8
+FROM python:3.11-slim-bookworm
+COPY --from=java11 /opt/java/openjdk /opt/java11
+COPY --from=java8 /opt/java/openjdk /opt/java8
+ENV JAVA_HOME=/opt/java11 HADOOP_HOME=/opt/hadoop HIVE_HOME=/opt/hive SPARK_HOME=/opt/spark HADOOP_CONF_DIR=/opt/project/infra/hadoop PYSPARK_PYTHON=python3 PATH=/opt/java11/bin:/opt/hadoop/bin:/opt/hadoop/sbin:/opt/spark/bin:/opt/hive/bin:$PATH
+COPY data/downloads/hadoop-3.4.2.tar.gz /tmp/hadoop.tar.gz
+COPY data/downloads/spark-3.5.8-bin-hadoop3.tgz /tmp/spark.tgz
+COPY data/downloads/apache-hive-3.1.3-bin.tar.gz /tmp/hive.tar.gz
+RUN mkdir /opt/hadoop /opt/spark /opt/hive && tar xf /tmp/hadoop.tar.gz -C /opt/hadoop --strip-components=1 && tar xf /tmp/spark.tgz -C /opt/spark --strip-components=1 && tar xf /tmp/hive.tar.gz -C /opt/hive --strip-components=1 && rm /tmp/hadoop.tar.gz /tmp/spark.tgz /tmp/hive.tar.gz
+COPY data/downloads/mysql-connector-j-8.4.0.jar /opt/hive/lib/
+WORKDIR /opt/project

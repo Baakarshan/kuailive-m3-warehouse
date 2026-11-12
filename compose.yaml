@@ -1,0 +1,65 @@
+name: klm3
+x-runtime: &runtime
+  image: klm3-runtime:v1
+  build:
+    context: .
+    dockerfile: infra/Dockerfile
+  platform: linux/arm64
+  working_dir: /opt/project
+  entrypoint: [/opt/project/infra/entrypoint.sh]
+  volumes:
+    - .:/opt/project
+  networks: [warehouse]
+services:
+  mysql:
+    image: mysql:8.4
+    platform: linux/arm64
+    mem_limit: 2g
+    environment:
+      MYSQL_DATABASE: metastore
+      MYSQL_USER: hive
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    ports: ["127.0.0.1:13306:3306"]
+    volumes: ["./data/runtime/mysql:/var/lib/mysql"]
+    networks: [warehouse]
+    healthcheck:
+      test: [CMD, mysqladmin, ping, -h, localhost]
+      interval: 5s
+      timeout: 3s
+      retries: 40
+  namenode:
+    <<: *runtime
+    command: [namenode]
+    hostname: namenode
+    mem_limit: 1g
+    environment:
+      HDFS_NAMENODE_OPTS: -Xmx512m
+    ports: ["127.0.0.1:9870:9870"]
+    volumes: [".:/opt/project", "./data/runtime/namenode:/var/hdfs/name"]
+  datanode:
+    <<: *runtime
+    command: [datanode]
+    hostname: datanode
+    mem_limit: 2g
+    environment:
+      HDFS_DATANODE_OPTS: -Xmx768m
+    depends_on: [namenode]
+    volumes: [".:/opt/project", "./data/runtime/datanode:/var/hdfs/data"]
+  metastore:
+    <<: *runtime
+    command: [metastore]
+    mem_limit: 2g
+    environment:
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    depends_on:
+      mysql: {condition: service_healthy}
+      namenode: {condition: service_started}
+  spark:
+    <<: *runtime
+    command: [spark]
+    mem_limit: 14g
+    ports: ["127.0.0.1:4040:4040"]
+    depends_on: [metastore, datanode]
+networks:
+  warehouse: {}

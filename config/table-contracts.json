@@ -1,0 +1,814 @@
+{
+  "dim_user": [
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "唯一键；来源 user_id_set.csv"
+    }
+  ],
+  "dim_author": [
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "创作者编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "is_photo_author",
+      "type": "INT",
+      "description": "是否发布短视频",
+      "rule": "保留源标志"
+    },
+    {
+      "name": "is_live_author",
+      "type": "INT",
+      "description": "是否进行直播",
+      "rule": "保留源标志"
+    },
+    {
+      "name": "gender",
+      "type": "STRING",
+      "description": "创作者性别",
+      "rule": "M、F、U"
+    },
+    {
+      "name": "age_segment",
+      "type": "STRING",
+      "description": "创作者年龄段",
+      "rule": "保留源分组"
+    },
+    {
+      "name": "fans_user_num",
+      "type": "STRING",
+      "description": "粉丝数量桶",
+      "rule": "保留分桶字符串"
+    }
+  ],
+  "dim_date": [
+    {
+      "name": "event_date",
+      "type": "DATE",
+      "description": "业务日期",
+      "rule": "唯一键；Asia/Shanghai"
+    },
+    {
+      "name": "year",
+      "type": "INT",
+      "description": "年份",
+      "rule": "从业务日期提取"
+    },
+    {
+      "name": "month",
+      "type": "INT",
+      "description": "月份",
+      "rule": "从业务日期提取"
+    },
+    {
+      "name": "day",
+      "type": "INT",
+      "description": "日",
+      "rule": "从业务日期提取"
+    },
+    {
+      "name": "weekday",
+      "type": "INT",
+      "description": "星期",
+      "rule": "周一为1，周日为7"
+    },
+    {
+      "name": "week_start",
+      "type": "DATE",
+      "description": "周起始日期",
+      "rule": "周一"
+    },
+    {
+      "name": "is_weekend",
+      "type": "BOOLEAN",
+      "description": "是否周末",
+      "rule": "周六或周日"
+    }
+  ],
+  "dim_photo": [
+    {
+      "name": "photo_id",
+      "type": "BIGINT",
+      "description": "视频编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "创作者编号",
+      "rule": "关联 dim_author.author_id"
+    },
+    {
+      "name": "duration_ms",
+      "type": "BIGINT",
+      "description": "视频时长",
+      "rule": "毫秒；来源 duration"
+    },
+    {
+      "name": "display_type",
+      "type": "INT",
+      "description": "展示形式",
+      "rule": "保留源编码"
+    },
+    {
+      "name": "cover_title",
+      "type": "STRING",
+      "description": "封面标题",
+      "rule": "保留原文"
+    },
+    {
+      "name": "video_texts",
+      "type": "STRING",
+      "description": "视频文本",
+      "rule": "保留 OCR 和字幕文本"
+    }
+  ],
+  "dim_live_room": [
+    {
+      "name": "room_key",
+      "type": "STRING",
+      "description": "场次键",
+      "rule": "唯一键；源 live_id 与场次时间生成"
+    },
+    {
+      "name": "live_id",
+      "type": "BIGINT",
+      "description": "原始直播编号",
+      "rule": "保留来源编号"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "主播编号",
+      "rule": "关联 dim_author.author_id"
+    },
+    {
+      "name": "live_name",
+      "type": "STRING",
+      "description": "直播标题",
+      "rule": "可为空"
+    },
+    {
+      "name": "start_ts",
+      "type": "TIMESTAMP",
+      "description": "场次开始时刻",
+      "rule": "业务时区"
+    },
+    {
+      "name": "end_ts",
+      "type": "TIMESTAMP",
+      "description": "场次结束时刻",
+      "rule": "尚未结束可为空"
+    },
+    {
+      "name": "live_duration_ms",
+      "type": "BIGINT",
+      "description": "直播时长",
+      "rule": "毫秒；跨日分段按实际源记录保存"
+    }
+  ],
+  "dim_category": [
+    {
+      "name": "category_key",
+      "type": "STRING",
+      "description": "类别键",
+      "rule": "四级路径的确定性哈希值"
+    },
+    {
+      "name": "level_1",
+      "type": "STRING",
+      "description": "一级类别",
+      "rule": "来源 first_level_category_name"
+    },
+    {
+      "name": "level_2",
+      "type": "STRING",
+      "description": "二级类别",
+      "rule": "来源 second_level_category_name"
+    },
+    {
+      "name": "level_3",
+      "type": "STRING",
+      "description": "三级类别",
+      "rule": "来源 third_level_category_name"
+    },
+    {
+      "name": "level_4",
+      "type": "STRING",
+      "description": "四级类别",
+      "rule": "来源 fourth_level_category_name"
+    }
+  ],
+  "bridge_photo_category": [
+    {
+      "name": "photo_id",
+      "type": "BIGINT",
+      "description": "视频编号",
+      "rule": "关联 dim_photo.photo_id"
+    },
+    {
+      "name": "category_key",
+      "type": "STRING",
+      "description": "类别键",
+      "rule": "关联 dim_category.category_key；与 photo_id 组成唯一组合"
+    }
+  ],
+  "dwd_photo_play": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "播放记录编号",
+      "rule": "唯一键；标识一条原始播放"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "关联 dim_user.user_id"
+    },
+    {
+      "name": "photo_id",
+      "type": "BIGINT",
+      "description": "视频编号",
+      "rule": "关联 dim_photo.photo_id"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "创作者编号",
+      "rule": "关联 dim_author.author_id"
+    },
+    {
+      "name": "event_date",
+      "type": "DATE",
+      "description": "播放开始日期",
+      "rule": "日期分区；关联 dim_date.event_date"
+    },
+    {
+      "name": "event_hour",
+      "type": "INT",
+      "description": "播放开始小时",
+      "rule": "0—23"
+    },
+    {
+      "name": "enter_ts",
+      "type": "TIMESTAMP",
+      "description": "进入播放页时刻",
+      "rule": "来源 enter_timestamp"
+    },
+    {
+      "name": "leave_ts",
+      "type": "TIMESTAMP",
+      "description": "离开播放页时刻",
+      "rule": "来源 leave_timestamp"
+    },
+    {
+      "name": "watch_ms",
+      "type": "BIGINT",
+      "description": "观看时长",
+      "rule": "leave_ts－enter_ts，毫秒"
+    },
+    {
+      "name": "enter_play_type",
+      "type": "STRING",
+      "description": "进入播放的方式",
+      "rule": "点击、滑动、自动等源编码"
+    },
+    {
+      "name": "is_complete_play",
+      "type": "INT",
+      "description": "是否完整播放",
+      "rule": "实际有效编码在接入时登记"
+    },
+    {
+      "name": "like_status_type",
+      "type": "INT",
+      "description": "点赞状态变化",
+      "rule": "新点赞、取消、保持等源编码"
+    },
+    {
+      "name": "is_follow_before_play",
+      "type": "INT",
+      "description": "播放前是否关注",
+      "rule": "保留源编码"
+    },
+    {
+      "name": "is_follow_after_play",
+      "type": "INT",
+      "description": "播放后是否关注",
+      "rule": "保留源编码"
+    }
+  ],
+  "dwd_live_view": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "观看记录编号",
+      "rule": "唯一键；标识一条原始观看"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "关联 dim_user.user_id"
+    },
+    {
+      "name": "live_id",
+      "type": "BIGINT",
+      "description": "原始直播编号",
+      "rule": "保留源编号"
+    },
+    {
+      "name": "room_key",
+      "type": "STRING",
+      "description": "匹配的场次键",
+      "rule": "关联 dim_live_room.room_key；匹配不唯一时为空并记录原因"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "主播编号",
+      "rule": "关联 dim_author.author_id"
+    },
+    {
+      "name": "event_date",
+      "type": "DATE",
+      "description": "观看开始日期",
+      "rule": "日期分区；关联 dim_date.event_date"
+    },
+    {
+      "name": "event_hour",
+      "type": "INT",
+      "description": "观看开始小时",
+      "rule": "0—23"
+    },
+    {
+      "name": "start_ts",
+      "type": "TIMESTAMP",
+      "description": "观看开始时刻",
+      "rule": "来源 live_play_start_timestamp"
+    },
+    {
+      "name": "end_ts",
+      "type": "TIMESTAMP",
+      "description": "观看结束时刻",
+      "rule": "来源 live_play_end_timestamp"
+    },
+    {
+      "name": "source_p_date",
+      "type": "STRING",
+      "description": "原始日期分区",
+      "rule": "保留 p_date"
+    },
+    {
+      "name": "play_duration_ms",
+      "type": "BIGINT",
+      "description": "原始观看时长",
+      "rule": "毫秒；来源 play_duration"
+    },
+    {
+      "name": "elapsed_ms",
+      "type": "BIGINT",
+      "description": "开始至结束的时间差",
+      "rule": "毫秒；与原始时长分别保存"
+    },
+    {
+      "name": "live_source_category",
+      "type": "STRING",
+      "description": "进入页面来源",
+      "rule": "关注、搜索、广场等源编码"
+    },
+    {
+      "name": "enter_live_action",
+      "type": "STRING",
+      "description": "进入动作",
+      "rule": "点击、滑动、自动等源编码"
+    },
+    {
+      "name": "is_auto_play",
+      "type": "INT",
+      "description": "是否自动进入",
+      "rule": "保留源标志"
+    },
+    {
+      "name": "is_follow_enter",
+      "type": "INT",
+      "description": "进入时是否关注主播",
+      "rule": "保留源标志"
+    },
+    {
+      "name": "is_follow_leave",
+      "type": "INT",
+      "description": "离开时是否关注主播",
+      "rule": "保留源标志"
+    },
+    {
+      "name": "like_cnt",
+      "type": "BIGINT",
+      "description": "本次观看点赞次数",
+      "rule": "与点赞事件表分别统计"
+    },
+    {
+      "name": "comment_cnt",
+      "type": "BIGINT",
+      "description": "本次观看评论次数",
+      "rule": "包含语音评论"
+    },
+    {
+      "name": "send_gift_cnt",
+      "type": "BIGINT",
+      "description": "赠礼操作次数",
+      "rule": "按次数统计"
+    },
+    {
+      "name": "send_gift_num",
+      "type": "BIGINT",
+      "description": "礼物数量",
+      "rule": "按数量统计"
+    },
+    {
+      "name": "follow_author_cnt",
+      "type": "BIGINT",
+      "description": "关注次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "cancel_follow_author_cnt",
+      "type": "BIGINT",
+      "description": "取消关注次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "share_cnt",
+      "type": "BIGINT",
+      "description": "分享次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "report_live_cnt",
+      "type": "BIGINT",
+      "description": "举报次数",
+      "rule": "保留源计数"
+    }
+  ],
+  "dwd_live_exposure": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "曝光记录编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "关联用户表"
+    },
+    {
+      "name": "live_id",
+      "type": "BIGINT",
+      "description": "原始直播编号",
+      "rule": "关联直播场次时核对唯一性"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "主播编号",
+      "rule": "关联创作者表"
+    },
+    {
+      "name": "show_ts",
+      "type": "TIMESTAMP",
+      "description": "曝光时刻",
+      "rule": "来源 show_timestamp"
+    },
+    {
+      "name": "event_date",
+      "type": "DATE",
+      "description": "曝光日期",
+      "rule": "日期分区"
+    }
+  ],
+  "dwd_live_like": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "点赞记录编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "关联用户表"
+    },
+    {
+      "name": "live_id",
+      "type": "BIGINT",
+      "description": "原始直播编号",
+      "rule": "保留源编号"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "主播编号",
+      "rule": "由唯一场次映射补齐并标明来源"
+    },
+    {
+      "name": "like_ts",
+      "type": "TIMESTAMP",
+      "description": "点赞时刻",
+      "rule": "来源 like_timestamp"
+    },
+    {
+      "name": "event_date",
+      "type": "DATE",
+      "description": "点赞日期",
+      "rule": "日期分区"
+    }
+  ],
+  "dwd_live_comment": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "评论记录编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "关联用户表"
+    },
+    {
+      "name": "live_id",
+      "type": "BIGINT",
+      "description": "原始直播编号",
+      "rule": "来源 live_stream_id"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "主播编号",
+      "rule": "关联创作者表"
+    },
+    {
+      "name": "comment_content",
+      "type": "STRING",
+      "description": "评论内容",
+      "rule": "来源 content"
+    },
+    {
+      "name": "comment_ts",
+      "type": "TIMESTAMP",
+      "description": "评论时刻",
+      "rule": "来源 comment_ts；Unix毫秒转换"
+    },
+    {
+      "name": "event_date",
+      "type": "DATE",
+      "description": "评论日期",
+      "rule": "日期分区"
+    }
+  ],
+  "dwd_live_share": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "分享记录编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "关联用户表"
+    },
+    {
+      "name": "live_id",
+      "type": "BIGINT",
+      "description": "原始直播编号",
+      "rule": "保留源编号"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "主播编号",
+      "rule": "关联创作者表"
+    },
+    {
+      "name": "share_ts",
+      "type": "TIMESTAMP",
+      "description": "分享时刻",
+      "rule": "来源 share_timestamp"
+    },
+    {
+      "name": "is_share_success",
+      "type": "INT",
+      "description": "是否分享成功",
+      "rule": "保留源结果"
+    },
+    {
+      "name": "event_date",
+      "type": "DATE",
+      "description": "分享日期",
+      "rule": "日期分区"
+    }
+  ],
+  "dwd_live_questionnaire": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "回答记录编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "回答者编号",
+      "rule": "关联用户表"
+    },
+    {
+      "name": "live_id",
+      "type": "BIGINT",
+      "description": "原始直播编号",
+      "rule": "来源 live_stream_id"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "主播编号",
+      "rule": "核对与直播间一致"
+    },
+    {
+      "name": "select_option_raw",
+      "type": "STRING",
+      "description": "第一题原始回答",
+      "rule": "原始 JSON 字符串"
+    },
+    {
+      "name": "second_select_option_raw",
+      "type": "STRING",
+      "description": "第二题原始回答",
+      "rule": "原始 JSON 字符串"
+    },
+    {
+      "name": "select_options",
+      "type": "ARRAY<STRING>",
+      "description": "第一题选项",
+      "rule": "解析后的选项数组"
+    },
+    {
+      "name": "second_select_options",
+      "type": "ARRAY<STRING>",
+      "description": "第二题选项",
+      "rule": "解析后的选项数组"
+    },
+    {
+      "name": "response_status",
+      "type": "STRING",
+      "description": "回答检查结果",
+      "rule": "有效、多答、冲突或解析失败"
+    },
+    {
+      "name": "link_status",
+      "type": "STRING",
+      "description": "观看关联结果",
+      "rule": "唯一关联、无匹配或多个候选"
+    }
+  ],
+  "dwd_photo_interaction_source": [
+    {
+      "name": "source_record_id",
+      "type": "STRING",
+      "description": "来源记录编号",
+      "rule": "唯一键"
+    },
+    {
+      "name": "user_id",
+      "type": "BIGINT",
+      "description": "用户编号",
+      "rule": "关联用户表"
+    },
+    {
+      "name": "photo_id",
+      "type": "BIGINT",
+      "description": "视频编号",
+      "rule": "关联短视频表"
+    },
+    {
+      "name": "author_id",
+      "type": "BIGINT",
+      "description": "创作者编号",
+      "rule": "关联创作者表"
+    },
+    {
+      "name": "show_cnt",
+      "type": "BIGINT",
+      "description": "曝光次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "complete_play_cnt",
+      "type": "BIGINT",
+      "description": "完整播放次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "play_progress",
+      "type": "DOUBLE",
+      "description": "平均播放进度",
+      "rule": "范围 [0,1]"
+    },
+    {
+      "name": "like_cnt",
+      "type": "BIGINT",
+      "description": "点赞次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "cancel_like_cnt",
+      "type": "BIGINT",
+      "description": "取消点赞次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "direct_comment_cnt",
+      "type": "BIGINT",
+      "description": "直接评论次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "reply_comment_cnt",
+      "type": "BIGINT",
+      "description": "回复评论次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "comment_stay_duration_ms",
+      "type": "BIGINT",
+      "description": "评论区停留时长",
+      "rule": "毫秒；来源 comment_stay_duration"
+    },
+    {
+      "name": "follow_cnt",
+      "type": "BIGINT",
+      "description": "关注次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "cancel_follow_cnt",
+      "type": "BIGINT",
+      "description": "取消关注次数",
+      "rule": "保留源计数"
+    },
+    {
+      "name": "share_cnt",
+      "type": "BIGINT",
+      "description": "成功分享次数",
+      "rule": "保留源计数"
+    }
+  ],
+  "ads_cross_domain_followup_day": [
+    {
+      "name": "anchor_date",
+      "type": "DATE",
+      "description": "短视频起点日期",
+      "rule": "按结束时刻的业务日期"
+    },
+    {
+      "name": "window_hours",
+      "type": "INT",
+      "description": "观察窗口小时数",
+      "rule": "24 或 168"
+    },
+    {
+      "name": "eligible_anchor_count",
+      "type": "BIGINT",
+      "description": "可完整观察的起点数",
+      "rule": "窗口结束不晚于共同覆盖结束边界"
+    },
+    {
+      "name": "matched_anchor_count",
+      "type": "BIGINT",
+      "description": "出现后续直播的起点数",
+      "rule": "同用户同创作者，严格晚于起点且在窗口内"
+    },
+    {
+      "name": "censored_anchor_count",
+      "type": "BIGINT",
+      "description": "观察不足的起点数",
+      "rule": "窗口跨过共同覆盖结束边界"
+    },
+    {
+      "name": "followup_ratio",
+      "type": "DOUBLE",
+      "description": "后续直播观看比例",
+      "rule": "matched_anchor_count／eligible_anchor_count；零分母为NULL"
+    }
+  ]
+}

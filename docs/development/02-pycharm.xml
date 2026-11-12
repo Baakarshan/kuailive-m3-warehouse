@@ -1,0 +1,1 @@
+<h1>打开工程与配置独立解释器</h1><p>在 PyCharm 2026.3 的独立窗口打开数仓项目，IDE 已识别 .venv 中的 Python 3.11。数据库工具窗口可用，后续连接本项目的 MySQL 元数据库。工程目录、设计基线、配置与依赖锁文件均可在项目中查看。</p><img path="@artifacts/screenshots/01-pycharm-project.png" width="1100"/>
