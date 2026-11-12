@@ -1,0 +1,2744 @@
+{
+  "version": "20261112T065055Z-dc613c",
+  "profile": "full",
+  "tables": {
+    "ads_overview_day": [
+      {
+        "domain": "live",
+        "view_count": 1203230,
+        "viewer_count": 19170,
+        "watch_ms": 140812265714,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 85679,
+        "interaction_valid_view_count": 1203230,
+        "stat_date": "2026-03-04T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3789815,
+        "viewer_count": 20143,
+        "watch_ms": 300035476862,
+        "complete_play_count": 791542,
+        "complete_flag_count": 3789815,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-04T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3619950,
+        "viewer_count": 20035,
+        "watch_ms": 292034459085,
+        "complete_play_count": 739554,
+        "complete_flag_count": 3619950,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-05T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1194016,
+        "viewer_count": 19049,
+        "watch_ms": 143261770852,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 86060,
+        "interaction_valid_view_count": 1194016,
+        "stat_date": "2026-03-05T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1178467,
+        "viewer_count": 19424,
+        "watch_ms": 145979899581,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 86963,
+        "interaction_valid_view_count": 1178467,
+        "stat_date": "2026-03-06T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3749981,
+        "viewer_count": 20218,
+        "watch_ms": 297435459624,
+        "complete_play_count": 767408,
+        "complete_flag_count": 3749981,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-06T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1244164,
+        "viewer_count": 19653,
+        "watch_ms": 148005126237,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 92508,
+        "interaction_valid_view_count": 1244164,
+        "stat_date": "2026-03-07T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4322925,
+        "viewer_count": 20340,
+        "watch_ms": 315657785392,
+        "complete_play_count": 884024,
+        "complete_flag_count": 4322925,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-07T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4276460,
+        "viewer_count": 20563,
+        "watch_ms": 319170304635,
+        "complete_play_count": 859077,
+        "complete_flag_count": 4276460,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-08T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1319115,
+        "viewer_count": 19742,
+        "watch_ms": 152160121272,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 96226,
+        "interaction_valid_view_count": 1319115,
+        "stat_date": "2026-03-08T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1224349,
+        "viewer_count": 19300,
+        "watch_ms": 147346328831,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 88604,
+        "interaction_valid_view_count": 1224349,
+        "stat_date": "2026-03-10T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3745961,
+        "viewer_count": 20035,
+        "watch_ms": 293997290691,
+        "complete_play_count": 772827,
+        "complete_flag_count": 3745961,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-10T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1384616,
+        "viewer_count": 19961,
+        "watch_ms": 158175165322,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 101789,
+        "interaction_valid_view_count": 1384616,
+        "stat_date": "2026-03-14T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4647286,
+        "viewer_count": 20552,
+        "watch_ms": 324907339212,
+        "complete_play_count": 937744,
+        "complete_flag_count": 4647286,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-14T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3765954,
+        "viewer_count": 20278,
+        "watch_ms": 286380043166,
+        "complete_play_count": 746428,
+        "complete_flag_count": 3765954,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-16T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1273610,
+        "viewer_count": 19555,
+        "watch_ms": 152893798865,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 95189,
+        "interaction_valid_view_count": 1273610,
+        "stat_date": "2026-03-16T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1320530,
+        "viewer_count": 19595,
+        "watch_ms": 157290555652,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 98123,
+        "interaction_valid_view_count": 1320530,
+        "stat_date": "2026-03-17T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3827922,
+        "viewer_count": 20205,
+        "watch_ms": 287940184217,
+        "complete_play_count": 770479,
+        "complete_flag_count": 3827922,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-17T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1331754,
+        "viewer_count": 19686,
+        "watch_ms": 161192530266,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 100711,
+        "interaction_valid_view_count": 1331754,
+        "stat_date": "2026-03-18T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3786960,
+        "viewer_count": 20242,
+        "watch_ms": 297525975630,
+        "complete_play_count": 769390,
+        "complete_flag_count": 3786960,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-18T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4002669,
+        "viewer_count": 20595,
+        "watch_ms": 299618665861,
+        "complete_play_count": 785758,
+        "complete_flag_count": 4002669,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-20T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1277766,
+        "viewer_count": 20002,
+        "watch_ms": 154788584741,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 96573,
+        "interaction_valid_view_count": 1277766,
+        "stat_date": "2026-03-20T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4582411,
+        "viewer_count": 20555,
+        "watch_ms": 322719360237,
+        "complete_play_count": 887451,
+        "complete_flag_count": 4582411,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-21T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1315845,
+        "viewer_count": 20093,
+        "watch_ms": 157272509574,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 100699,
+        "interaction_valid_view_count": 1315845,
+        "stat_date": "2026-03-21T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1266031,
+        "viewer_count": 19661,
+        "watch_ms": 156905363613,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 94568,
+        "interaction_valid_view_count": 1266031,
+        "stat_date": "2026-03-23T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3763925,
+        "viewer_count": 20274,
+        "watch_ms": 295490084007,
+        "complete_play_count": 728866,
+        "complete_flag_count": 3763925,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-23T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3720008,
+        "viewer_count": 20190,
+        "watch_ms": 293569241659,
+        "complete_play_count": 717228,
+        "complete_flag_count": 3720008,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-24T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1276858,
+        "viewer_count": 19599,
+        "watch_ms": 158105335296,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 96624,
+        "interaction_valid_view_count": 1276858,
+        "stat_date": "2026-03-24T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3788050,
+        "viewer_count": 20208,
+        "watch_ms": 294265779241,
+        "complete_play_count": 736171,
+        "complete_flag_count": 3788050,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-25T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1282172,
+        "viewer_count": 19654,
+        "watch_ms": 154562424973,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 95070,
+        "interaction_valid_view_count": 1282172,
+        "stat_date": "2026-03-25T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1347273,
+        "viewer_count": 19852,
+        "watch_ms": 157130075565,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 99651,
+        "interaction_valid_view_count": 1347273,
+        "stat_date": "2026-03-29T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4421990,
+        "viewer_count": 20384,
+        "watch_ms": 314622714478,
+        "complete_play_count": 864160,
+        "complete_flag_count": 4421990,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-29T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1242737,
+        "viewer_count": 19335,
+        "watch_ms": 151901708951,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 91030,
+        "interaction_valid_view_count": 1242737,
+        "stat_date": "2026-03-31T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3506581,
+        "viewer_count": 19943,
+        "watch_ms": 236494751375,
+        "complete_play_count": 698310,
+        "complete_flag_count": 3506581,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-31T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3711966,
+        "viewer_count": 20099,
+        "watch_ms": 295370937041,
+        "complete_play_count": 755885,
+        "complete_flag_count": 3711966,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-09T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1210885,
+        "viewer_count": 19267,
+        "watch_ms": 145637278287,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 87680,
+        "interaction_valid_view_count": 1210885,
+        "stat_date": "2026-03-09T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3740944,
+        "viewer_count": 20115,
+        "watch_ms": 297274295211,
+        "complete_play_count": 753303,
+        "complete_flag_count": 3740944,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-11T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1218875,
+        "viewer_count": 19346,
+        "watch_ms": 150293479039,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 90431,
+        "interaction_valid_view_count": 1218875,
+        "stat_date": "2026-03-11T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4072625,
+        "viewer_count": 20473,
+        "watch_ms": 298967269224,
+        "complete_play_count": 817168,
+        "complete_flag_count": 4072625,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-13T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1293954,
+        "viewer_count": 19868,
+        "watch_ms": 155355381609,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 96799,
+        "interaction_valid_view_count": 1293954,
+        "stat_date": "2026-03-13T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4486772,
+        "viewer_count": 20535,
+        "watch_ms": 325157344966,
+        "complete_play_count": 892579,
+        "complete_flag_count": 4486772,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-15T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1349382,
+        "viewer_count": 19969,
+        "watch_ms": 153344578318,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 98271,
+        "interaction_valid_view_count": 1349382,
+        "stat_date": "2026-03-15T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3792471,
+        "viewer_count": 20161,
+        "watch_ms": 290320224101,
+        "complete_play_count": 737190,
+        "complete_flag_count": 3792471,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-26T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1294541,
+        "viewer_count": 19566,
+        "watch_ms": 157109757029,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 96227,
+        "interaction_valid_view_count": 1294541,
+        "stat_date": "2026-03-26T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4478399,
+        "viewer_count": 20439,
+        "watch_ms": 313166335129,
+        "complete_play_count": 879678,
+        "complete_flag_count": 4478399,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-28T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1312053,
+        "viewer_count": 19917,
+        "watch_ms": 153270835821,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 99477,
+        "interaction_valid_view_count": 1312053,
+        "stat_date": "2026-03-28T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1262036,
+        "viewer_count": 19398,
+        "watch_ms": 153771604824,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 93436,
+        "interaction_valid_view_count": 1262036,
+        "stat_date": "2026-03-30T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3681352,
+        "viewer_count": 19995,
+        "watch_ms": 281893675132,
+        "complete_play_count": 718081,
+        "complete_flag_count": 3681352,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-30T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3749073,
+        "viewer_count": 20128,
+        "watch_ms": 295184640480,
+        "complete_play_count": 755415,
+        "complete_flag_count": 3749073,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-12T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1248020,
+        "viewer_count": 19396,
+        "watch_ms": 150153561447,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 92103,
+        "interaction_valid_view_count": 1248020,
+        "stat_date": "2026-03-12T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 4473092,
+        "viewer_count": 20578,
+        "watch_ms": 327921845464,
+        "complete_play_count": 878757,
+        "complete_flag_count": 4473092,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-22T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1355973,
+        "viewer_count": 20119,
+        "watch_ms": 158966348480,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 100731,
+        "interaction_valid_view_count": 1355973,
+        "stat_date": "2026-03-22T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1264244,
+        "viewer_count": 19898,
+        "watch_ms": 154511277005,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 95977,
+        "interaction_valid_view_count": 1264244,
+        "stat_date": "2026-03-27T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3918566,
+        "viewer_count": 20463,
+        "watch_ms": 294494782729,
+        "complete_play_count": 757620,
+        "complete_flag_count": 3918566,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-27T00:00:00.000"
+      },
+      {
+        "domain": "photo",
+        "view_count": 3779189,
+        "viewer_count": 20255,
+        "watch_ms": 297407319234,
+        "complete_play_count": 749272,
+        "complete_flag_count": 3779189,
+        "interaction_view_count": 0,
+        "interaction_valid_view_count": 0,
+        "stat_date": "2026-03-19T00:00:00.000"
+      },
+      {
+        "domain": "live",
+        "view_count": 1314100,
+        "viewer_count": 19669,
+        "watch_ms": 159865868386,
+        "complete_play_count": 0,
+        "complete_flag_count": 0,
+        "interaction_view_count": 100351,
+        "interaction_valid_view_count": 1314100,
+        "stat_date": "2026-03-19T00:00:00.000"
+      }
+    ],
+    "ads_cross_domain_period": [
+      {
+        "period_id": "day:2026-03-18:2026-03-18",
+        "photo_count": 20242,
+        "live_count": 19686,
+        "intersection_count": 19173,
+        "union_count": 20755,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-05:2026-03-05",
+        "photo_count": 20035,
+        "live_count": 19049,
+        "intersection_count": 18583,
+        "union_count": 20501,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "week:2026-03-16:2026-03-22",
+        "photo_count": 21871,
+        "live_count": 21881,
+        "intersection_count": 21829,
+        "union_count": 21923,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-06:2026-03-06",
+        "photo_count": 20218,
+        "live_count": 19424,
+        "intersection_count": 18903,
+        "union_count": 20739,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-24:2026-03-24",
+        "photo_count": 20190,
+        "live_count": 19599,
+        "intersection_count": 19081,
+        "union_count": 20708,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-11:2026-03-11",
+        "photo_count": 20115,
+        "live_count": 19346,
+        "intersection_count": 18831,
+        "union_count": 20630,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-23:2026-03-23",
+        "photo_count": 20274,
+        "live_count": 19661,
+        "intersection_count": 19164,
+        "union_count": 20771,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-14:2026-03-14",
+        "photo_count": 20552,
+        "live_count": 19961,
+        "intersection_count": 19475,
+        "union_count": 21038,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-13:2026-03-13",
+        "photo_count": 20473,
+        "live_count": 19868,
+        "intersection_count": 19349,
+        "union_count": 20992,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "week:2026-03-30:2026-03-31",
+        "photo_count": 20829,
+        "live_count": 20536,
+        "intersection_count": 20226,
+        "union_count": 21139,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-09:2026-03-09",
+        "photo_count": 20099,
+        "live_count": 19267,
+        "intersection_count": 18724,
+        "union_count": 20642,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-22:2026-03-22",
+        "photo_count": 20578,
+        "live_count": 20119,
+        "intersection_count": 19591,
+        "union_count": 21106,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-30:2026-03-30",
+        "photo_count": 19995,
+        "live_count": 19398,
+        "intersection_count": 18833,
+        "union_count": 20560,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-26:2026-03-26",
+        "photo_count": 20161,
+        "live_count": 19566,
+        "intersection_count": 19045,
+        "union_count": 20682,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-27:2026-03-27",
+        "photo_count": 20463,
+        "live_count": 19898,
+        "intersection_count": 19380,
+        "union_count": 20981,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-29:2026-03-29",
+        "photo_count": 20384,
+        "live_count": 19852,
+        "intersection_count": 19357,
+        "union_count": 20879,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "week:2026-03-09:2026-03-15",
+        "photo_count": 21851,
+        "live_count": 21867,
+        "intersection_count": 21803,
+        "union_count": 21915,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-08:2026-03-08",
+        "photo_count": 20563,
+        "live_count": 19742,
+        "intersection_count": 19354,
+        "union_count": 20951,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "week:2026-03-04:2026-03-08",
+        "photo_count": 21734,
+        "live_count": 21702,
+        "intersection_count": 21605,
+        "union_count": 21831,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-21:2026-03-21",
+        "photo_count": 20555,
+        "live_count": 20093,
+        "intersection_count": 19617,
+        "union_count": 21031,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-25:2026-03-25",
+        "photo_count": 20208,
+        "live_count": 19654,
+        "intersection_count": 19125,
+        "union_count": 20737,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-17:2026-03-17",
+        "photo_count": 20205,
+        "live_count": 19595,
+        "intersection_count": 19103,
+        "union_count": 20697,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-19:2026-03-19",
+        "photo_count": 20255,
+        "live_count": 19669,
+        "intersection_count": 19142,
+        "union_count": 20782,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-07:2026-03-07",
+        "photo_count": 20340,
+        "live_count": 19653,
+        "intersection_count": 19180,
+        "union_count": 20813,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "all:2026-03-04:2026-03-31",
+        "photo_count": 21936,
+        "live_count": 21938,
+        "intersection_count": 21936,
+        "union_count": 21938,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-20:2026-03-20",
+        "photo_count": 20595,
+        "live_count": 20002,
+        "intersection_count": 19532,
+        "union_count": 21065,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-04:2026-03-04",
+        "photo_count": 20143,
+        "live_count": 19170,
+        "intersection_count": 18770,
+        "union_count": 20543,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "week:2026-03-23:2026-03-29",
+        "photo_count": 21857,
+        "live_count": 21890,
+        "intersection_count": 21824,
+        "union_count": 21923,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-12:2026-03-12",
+        "photo_count": 20128,
+        "live_count": 19396,
+        "intersection_count": 18886,
+        "union_count": 20638,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-16:2026-03-16",
+        "photo_count": 20278,
+        "live_count": 19555,
+        "intersection_count": 19037,
+        "union_count": 20796,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-15:2026-03-15",
+        "photo_count": 20535,
+        "live_count": 19969,
+        "intersection_count": 19484,
+        "union_count": 21020,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-28:2026-03-28",
+        "photo_count": 20439,
+        "live_count": 19917,
+        "intersection_count": 19420,
+        "union_count": 20936,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-31:2026-03-31",
+        "photo_count": 19943,
+        "live_count": 19335,
+        "intersection_count": 18810,
+        "union_count": 20468,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-10:2026-03-10",
+        "photo_count": 20035,
+        "live_count": 19300,
+        "intersection_count": 18808,
+        "union_count": 20527,
+        "entity": "user_id"
+      },
+      {
+        "period_id": "day:2026-03-18:2026-03-18",
+        "photo_count": 368988,
+        "live_count": 188850,
+        "intersection_count": 34127,
+        "union_count": 523711,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-05:2026-03-05",
+        "photo_count": 333855,
+        "live_count": 184626,
+        "intersection_count": 30262,
+        "union_count": 488219,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "week:2026-03-16:2026-03-22",
+        "photo_count": 839790,
+        "live_count": 538951,
+        "intersection_count": 103254,
+        "union_count": 1275487,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-06:2026-03-06",
+        "photo_count": 346425,
+        "live_count": 180639,
+        "intersection_count": 30576,
+        "union_count": 496488,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-24:2026-03-24",
+        "photo_count": 362903,
+        "live_count": 183213,
+        "intersection_count": 33836,
+        "union_count": 512280,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-11:2026-03-11",
+        "photo_count": 346715,
+        "live_count": 183439,
+        "intersection_count": 32146,
+        "union_count": 498008,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-23:2026-03-23",
+        "photo_count": 369579,
+        "live_count": 181452,
+        "intersection_count": 33249,
+        "union_count": 517782,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-14:2026-03-14",
+        "photo_count": 404348,
+        "live_count": 193768,
+        "intersection_count": 35120,
+        "union_count": 562996,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-13:2026-03-13",
+        "photo_count": 373823,
+        "live_count": 190871,
+        "intersection_count": 34006,
+        "union_count": 530688,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "week:2026-03-30:2026-03-31",
+        "photo_count": 470170,
+        "live_count": 261677,
+        "intersection_count": 48066,
+        "union_count": 683781,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-09:2026-03-09",
+        "photo_count": 350722,
+        "live_count": 183895,
+        "intersection_count": 31559,
+        "union_count": 503058,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-22:2026-03-22",
+        "photo_count": 407041,
+        "live_count": 188500,
+        "intersection_count": 34557,
+        "union_count": 560984,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-30:2026-03-30",
+        "photo_count": 362290,
+        "live_count": 177441,
+        "intersection_count": 31808,
+        "union_count": 507923,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-26:2026-03-26",
+        "photo_count": 365084,
+        "live_count": 184515,
+        "intersection_count": 33903,
+        "union_count": 515696,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-27:2026-03-27",
+        "photo_count": 372619,
+        "live_count": 180668,
+        "intersection_count": 33978,
+        "union_count": 519309,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-29:2026-03-29",
+        "photo_count": 402083,
+        "live_count": 179541,
+        "intersection_count": 33835,
+        "union_count": 547789,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "week:2026-03-09:2026-03-15",
+        "photo_count": 796514,
+        "live_count": 535247,
+        "intersection_count": 98790,
+        "union_count": 1232971,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-08:2026-03-08",
+        "photo_count": 383055,
+        "live_count": 191233,
+        "intersection_count": 32073,
+        "union_count": 542215,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "week:2026-03-04:2026-03-08",
+        "photo_count": 663682,
+        "live_count": 449886,
+        "intersection_count": 77309,
+        "union_count": 1036259,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-21:2026-03-21",
+        "photo_count": 411288,
+        "live_count": 187151,
+        "intersection_count": 34943,
+        "union_count": 563496,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-25:2026-03-25",
+        "photo_count": 365666,
+        "live_count": 185498,
+        "intersection_count": 34013,
+        "union_count": 517151,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-17:2026-03-17",
+        "photo_count": 367592,
+        "live_count": 191851,
+        "intersection_count": 34347,
+        "union_count": 525096,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-19:2026-03-19",
+        "photo_count": 368573,
+        "live_count": 188336,
+        "intersection_count": 34020,
+        "union_count": 522889,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-07:2026-03-07",
+        "photo_count": 379290,
+        "live_count": 184785,
+        "intersection_count": 31828,
+        "union_count": 532247,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "all:2026-03-04:2026-03-31",
+        "photo_count": 1310090,
+        "live_count": 1061343,
+        "intersection_count": 186576,
+        "union_count": 2184857,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-20:2026-03-20",
+        "photo_count": 383218,
+        "live_count": 186710,
+        "intersection_count": 34567,
+        "union_count": 535361,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-04:2026-03-04",
+        "photo_count": 334292,
+        "live_count": 184458,
+        "intersection_count": 28802,
+        "union_count": 489948,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "week:2026-03-23:2026-03-29",
+        "photo_count": 829969,
+        "live_count": 517145,
+        "intersection_count": 101407,
+        "union_count": 1245707,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-12:2026-03-12",
+        "photo_count": 352520,
+        "live_count": 186432,
+        "intersection_count": 32996,
+        "union_count": 505956,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-16:2026-03-16",
+        "photo_count": 366392,
+        "live_count": 187991,
+        "intersection_count": 33529,
+        "union_count": 520854,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-15:2026-03-15",
+        "photo_count": 400926,
+        "live_count": 188297,
+        "intersection_count": 34242,
+        "union_count": 554981,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-28:2026-03-28",
+        "photo_count": 399473,
+        "live_count": 177040,
+        "intersection_count": 33833,
+        "union_count": 542680,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-31:2026-03-31",
+        "photo_count": 337232,
+        "live_count": 175476,
+        "intersection_count": 30219,
+        "union_count": 482489,
+        "entity": "author_id"
+      },
+      {
+        "period_id": "day:2026-03-10:2026-03-10",
+        "photo_count": 346223,
+        "live_count": 185187,
+        "intersection_count": 32218,
+        "union_count": 499192,
+        "entity": "author_id"
+      }
+    ],
+    "ads_cross_domain_followup_day": [
+      {
+        "eligible_anchor_count": 2712168,
+        "matched_anchor_count": 46171,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0170236505,
+        "anchor_date": "2026-03-06T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2712168,
+        "matched_anchor_count": 106113,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0391247887,
+        "anchor_date": "2026-03-06T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3079624,
+        "matched_anchor_count": 47426,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0153999319,
+        "anchor_date": "2026-03-08T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3079624,
+        "matched_anchor_count": 109048,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0354095175,
+        "anchor_date": "2026-03-08T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2718315,
+        "matched_anchor_count": 45928,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0168957608,
+        "anchor_date": "2026-03-11T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2718315,
+        "matched_anchor_count": 109123,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0401436184,
+        "anchor_date": "2026-03-11T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2711958,
+        "matched_anchor_count": 48490,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0178800704,
+        "anchor_date": "2026-03-12T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2711958,
+        "matched_anchor_count": 115051,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0424235921,
+        "anchor_date": "2026-03-12T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2937148,
+        "matched_anchor_count": 52716,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.017948023,
+        "anchor_date": "2026-03-13T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2937148,
+        "matched_anchor_count": 120529,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0410360663,
+        "anchor_date": "2026-03-13T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3324678,
+        "matched_anchor_count": 55462,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0166819163,
+        "anchor_date": "2026-03-14T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3324678,
+        "matched_anchor_count": 124559,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0374649816,
+        "anchor_date": "2026-03-14T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3219475,
+        "matched_anchor_count": 52360,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0162635212,
+        "anchor_date": "2026-03-15T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3219475,
+        "matched_anchor_count": 121562,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0377583302,
+        "anchor_date": "2026-03-15T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2738551,
+        "matched_anchor_count": 52608,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0192101589,
+        "anchor_date": "2026-03-18T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2738551,
+        "matched_anchor_count": 116939,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0427010488,
+        "anchor_date": "2026-03-18T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2880439,
+        "matched_anchor_count": 54808,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0190276552,
+        "anchor_date": "2026-03-20T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2880439,
+        "matched_anchor_count": 124201,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0431187746,
+        "anchor_date": "2026-03-20T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3268202,
+        "matched_anchor_count": 55147,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.016873804,
+        "anchor_date": "2026-03-21T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3268202,
+        "matched_anchor_count": 125478,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0383935877,
+        "anchor_date": "2026-03-21T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3206187,
+        "matched_anchor_count": 53030,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0165398961,
+        "anchor_date": "2026-03-22T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3206187,
+        "matched_anchor_count": 121911,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0380236711,
+        "anchor_date": "2026-03-22T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2702430,
+        "matched_anchor_count": 51857,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0191890262,
+        "anchor_date": "2026-03-23T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2702430,
+        "matched_anchor_count": 116879,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0432495939,
+        "anchor_date": "2026-03-23T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2673840,
+        "matched_anchor_count": 50648,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0189420459,
+        "anchor_date": "2026-03-24T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2673840,
+        "matched_anchor_count": 116172,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0434476259,
+        "anchor_date": "2026-03-24T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2765908,
+        "matched_anchor_count": 44128,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0159542544,
+        "anchor_date": "2026-03-04T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2765908,
+        "matched_anchor_count": 103156,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0372955283,
+        "anchor_date": "2026-03-04T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2626826,
+        "matched_anchor_count": 44307,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0168671241,
+        "anchor_date": "2026-03-05T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2626826,
+        "matched_anchor_count": 103207,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0392896218,
+        "anchor_date": "2026-03-05T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3109945,
+        "matched_anchor_count": 49070,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0157784141,
+        "anchor_date": "2026-03-07T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3109945,
+        "matched_anchor_count": 110161,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0354221698,
+        "anchor_date": "2026-03-07T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2699185,
+        "matched_anchor_count": 44962,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0166576207,
+        "anchor_date": "2026-03-09T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2699185,
+        "matched_anchor_count": 106560,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0394785834,
+        "anchor_date": "2026-03-09T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2727472,
+        "matched_anchor_count": 45947,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0168460025,
+        "anchor_date": "2026-03-10T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2727472,
+        "matched_anchor_count": 109467,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0401349675,
+        "anchor_date": "2026-03-10T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2722544,
+        "matched_anchor_count": 50625,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0185947408,
+        "anchor_date": "2026-03-16T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2722544,
+        "matched_anchor_count": 115428,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0423971109,
+        "anchor_date": "2026-03-16T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2754037,
+        "matched_anchor_count": 51958,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0188661227,
+        "anchor_date": "2026-03-17T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2754037,
+        "matched_anchor_count": 116680,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0423668963,
+        "anchor_date": "2026-03-17T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2720101,
+        "matched_anchor_count": 51155,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.018806287,
+        "anchor_date": "2026-03-19T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2720101,
+        "matched_anchor_count": 115975,
+        "censored_anchor_count": 0,
+        "window_hours": 168,
+        "followup_ratio": 0.0426362845,
+        "anchor_date": "2026-03-19T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 2543063,
+        "window_hours": 24,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-31T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 2543063,
+        "window_hours": 168,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-31T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2734396,
+        "matched_anchor_count": 51780,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0189365403,
+        "anchor_date": "2026-03-25T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 2734396,
+        "window_hours": 168,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-25T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2731216,
+        "matched_anchor_count": 51325,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0187919959,
+        "anchor_date": "2026-03-26T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 2731216,
+        "window_hours": 168,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-26T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2819726,
+        "matched_anchor_count": 53254,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0188862322,
+        "anchor_date": "2026-03-27T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 2819726,
+        "window_hours": 168,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-27T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3194011,
+        "matched_anchor_count": 55879,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0174949304,
+        "anchor_date": "2026-03-28T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 3194011,
+        "window_hours": 168,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-28T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 3177989,
+        "matched_anchor_count": 53800,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0169289447,
+        "anchor_date": "2026-03-29T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 3177989,
+        "window_hours": 168,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-29T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 2672050,
+        "matched_anchor_count": 48148,
+        "censored_anchor_count": 0,
+        "window_hours": 24,
+        "followup_ratio": 0.0180191239,
+        "anchor_date": "2026-03-30T00:00:00.000"
+      },
+      {
+        "eligible_anchor_count": 0,
+        "matched_anchor_count": 0,
+        "censored_anchor_count": 2672050,
+        "window_hours": 168,
+        "followup_ratio": null,
+        "anchor_date": "2026-03-30T00:00:00.000"
+      }
+    ],
+    "ads_quality_summary": [
+      {
+        "actual": "2184047",
+        "blocking": true,
+        "expected": "2184047",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_author_profile"
+      },
+      {
+        "actual": "8281923",
+        "blocking": true,
+        "expected": "8281923",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_comment"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_interaction"
+      },
+      {
+        "actual": "49540590",
+        "blocking": true,
+        "expected": "49540590",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_like"
+      },
+      {
+        "actual": "25403",
+        "blocking": true,
+        "expected": "25403",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_questionnaire"
+      },
+      {
+        "actual": "6564013",
+        "blocking": true,
+        "expected": "6564013",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_room_meta"
+      },
+      {
+        "actual": "6564013",
+        "blocking": true,
+        "expected": "6564013",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_room_set"
+      },
+      {
+        "actual": "221334",
+        "blocking": true,
+        "expected": "221334",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_share"
+      },
+      {
+        "actual": "92530214",
+        "blocking": true,
+        "expected": "92530214",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_live_show"
+      },
+      {
+        "actual": "6741159",
+        "blocking": true,
+        "expected": "6741159",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_photo_id_set"
+      },
+      {
+        "actual": "55870760",
+        "blocking": true,
+        "expected": "55870760",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_photo_interaction"
+      },
+      {
+        "actual": "6740415",
+        "blocking": true,
+        "expected": "6740415",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_photo_meta"
+      },
+      {
+        "actual": "111329814",
+        "blocking": true,
+        "expected": "111329814",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_photo_play"
+      },
+      {
+        "actual": "6175147",
+        "blocking": true,
+        "expected": "6175147",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_photo_tag"
+      },
+      {
+        "actual": "21938",
+        "blocking": true,
+        "expected": "21938",
+        "passed": true,
+        "rule": "unique_source_user",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "user_id_set"
+      },
+      {
+        "actual": "21938",
+        "blocking": true,
+        "expected": "21938",
+        "passed": true,
+        "rule": "ods_source_count",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "klm3_full_ods.ods_user_id_set"
+      },
+      {
+        "actual": "0",
+        "blocking": true,
+        "expected": "0",
+        "passed": true,
+        "rule": "UTC_to_Shanghai_partition_matches",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "live_interaction"
+      },
+      {
+        "actual": "2026-03-04",
+        "blocking": true,
+        "expected": "2026-03-04",
+        "passed": true,
+        "rule": "coverage_start",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "live"
+      },
+      {
+        "actual": "2026-03-31",
+        "blocking": true,
+        "expected": "2026-03-31",
+        "passed": true,
+        "rule": "coverage_end",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "live"
+      },
+      {
+        "actual": "2026-03-04",
+        "blocking": true,
+        "expected": "2026-03-04",
+        "passed": true,
+        "rule": "coverage_start",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "photo"
+      },
+      {
+        "actual": "2026-03-31",
+        "blocking": true,
+        "expected": "2026-03-31",
+        "passed": true,
+        "rule": "coverage_end",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "photo"
+      },
+      {
+        "actual": "21938",
+        "blocking": true,
+        "expected": "21938",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_user"
+      },
+      {
+        "actual": "2184047",
+        "blocking": true,
+        "expected": "2184047",
+        "passed": true,
+        "rule": "unique_author",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_author"
+      },
+      {
+        "actual": "2184047",
+        "blocking": true,
+        "expected": "2184047",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_author"
+      },
+      {
+        "actual": "6740415",
+        "blocking": true,
+        "expected": "6740415",
+        "passed": true,
+        "rule": "unique_photo",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_photo"
+      },
+      {
+        "actual": "6740415",
+        "blocking": true,
+        "expected": "6740415",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_photo"
+      },
+      {
+        "actual": "6564013",
+        "blocking": true,
+        "expected": "6564013",
+        "passed": true,
+        "rule": "unique_room_key",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_live_room"
+      },
+      {
+        "actual": "6564013",
+        "blocking": true,
+        "expected": "6564013",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_live_room"
+      },
+      {
+        "actual": "846",
+        "blocking": true,
+        "expected": "846",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_category"
+      },
+      {
+        "actual": "6175147",
+        "blocking": true,
+        "expected": "6175147",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "bridge_photo_category"
+      },
+      {
+        "actual": "28",
+        "blocking": true,
+        "expected": "28",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dim_date"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "111329814",
+        "blocking": true,
+        "expected": "111329814",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "126517",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "1391",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "2873292",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_exposure"
+      },
+      {
+        "actual": "92530214",
+        "blocking": true,
+        "expected": "92530214",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_exposure"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_exposure"
+      },
+      {
+        "actual": "92530214",
+        "blocking": true,
+        "expected": "92530214",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_exposure"
+      },
+      {
+        "actual": "264081",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_like"
+      },
+      {
+        "actual": "49540590",
+        "blocking": true,
+        "expected": "49540590",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_like"
+      },
+      {
+        "actual": "29",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_like"
+      },
+      {
+        "actual": "49540561",
+        "blocking": true,
+        "expected": "49540561",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_like"
+      },
+      {
+        "actual": "497",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_comment"
+      },
+      {
+        "actual": "8281923",
+        "blocking": true,
+        "expected": "8281923",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_comment"
+      },
+      {
+        "actual": "2",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_comment"
+      },
+      {
+        "actual": "8281921",
+        "blocking": true,
+        "expected": "8281921",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_comment"
+      },
+      {
+        "actual": "30",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_share"
+      },
+      {
+        "actual": "221334",
+        "blocking": true,
+        "expected": "221334",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_share"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_share"
+      },
+      {
+        "actual": "221334",
+        "blocking": true,
+        "expected": "221334",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_share"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_questionnaire"
+      },
+      {
+        "actual": "25403",
+        "blocking": true,
+        "expected": "25403",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_questionnaire"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_questionnaire"
+      },
+      {
+        "actual": "25403",
+        "blocking": true,
+        "expected": "25403",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_questionnaire"
+      },
+      {
+        "actual": "120258",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "duplicate_candidates_retained",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_interaction_source"
+      },
+      {
+        "actual": "55870760",
+        "blocking": true,
+        "expected": "55870760",
+        "passed": true,
+        "rule": "source_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_interaction_source"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "reported",
+        "passed": true,
+        "rule": "quarantined_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_interaction_source"
+      },
+      {
+        "actual": "55870760",
+        "blocking": true,
+        "expected": "55870760",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_interaction_source"
+      },
+      {
+        "actual": "56",
+        "blocking": true,
+        "expected": "56",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_domain_day"
+      },
+      {
+        "actual": "1117745",
+        "blocking": true,
+        "expected": "1117745",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_user_domain_day"
+      },
+      {
+        "actual": "15544098",
+        "blocking": true,
+        "expected": "15544098",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_author_domain_day"
+      },
+      {
+        "actual": "30498429",
+        "blocking": true,
+        "expected": "30498429",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_photo_day"
+      },
+      {
+        "actual": "6833931",
+        "blocking": true,
+        "expected": "6833931",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_live_room_day"
+      },
+      {
+        "actual": "22382",
+        "blocking": true,
+        "expected": "22382",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_category_day"
+      },
+      {
+        "actual": "56",
+        "blocking": true,
+        "expected": "56",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_overview_day"
+      },
+      {
+        "actual": "1344",
+        "blocking": true,
+        "expected": "1344",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_hourly_activity"
+      },
+      {
+        "actual": "23818568",
+        "blocking": true,
+        "expected": "23818568",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_creator_rank"
+      },
+      {
+        "actual": "57367",
+        "blocking": true,
+        "expected": "57367",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_category_rank"
+      },
+      {
+        "actual": "68",
+        "blocking": true,
+        "expected": "68",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_cross_domain_period"
+      },
+      {
+        "actual": "340",
+        "blocking": true,
+        "expected": "340",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_watch_distribution"
+      },
+      {
+        "actual": "68",
+        "blocking": true,
+        "expected": "68",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_watch_quantiles"
+      },
+      {
+        "actual": "56",
+        "blocking": true,
+        "expected": "56",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_cross_domain_followup_day"
+      },
+      {
+        "actual": "165",
+        "blocking": true,
+        "expected": "165",
+        "passed": true,
+        "rule": "written_rows",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_followup_lag_hist"
+      },
+      {
+        "actual": "17945",
+        "blocking": false,
+        "expected": "0",
+        "passed": false,
+        "rule": "unmatched_photo_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "937263",
+        "blocking": false,
+        "expected": "0",
+        "passed": false,
+        "rule": "unmatched_author_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "0",
+        "passed": true,
+        "rule": "unmatched_author_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "0",
+        "blocking": false,
+        "expected": "0",
+        "passed": true,
+        "rule": "unmatched_live_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "daily_record_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "8389023584083",
+        "blocking": true,
+        "expected": "8389023584083",
+        "passed": true,
+        "rule": "daily_duration_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "daily_record_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "4290063535550",
+        "blocking": true,
+        "expected": "4290063535550",
+        "passed": true,
+        "rule": "daily_duration_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "record_balance_photo",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_user_domain_day"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "record_balance_photo",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_author_domain_day"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "record_balance_photo",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_photo_day"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "hourly_record_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "duration_bucket_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "record_balance_live",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_user_domain_day"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "record_balance_live",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_author_domain_day"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "record_balance_live",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dws_live_room_day"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "hourly_record_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "duration_bucket_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "111203297",
+        "blocking": true,
+        "expected": "111203297",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_play"
+      },
+      {
+        "actual": "35806596",
+        "blocking": true,
+        "expected": "35806596",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_view"
+      },
+      {
+        "actual": "92530214",
+        "blocking": true,
+        "expected": "92530214",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_exposure"
+      },
+      {
+        "actual": "49540561",
+        "blocking": true,
+        "expected": "49540561",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_like"
+      },
+      {
+        "actual": "8281921",
+        "blocking": true,
+        "expected": "8281921",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_comment"
+      },
+      {
+        "actual": "221334",
+        "blocking": true,
+        "expected": "221334",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_share"
+      },
+      {
+        "actual": "25403",
+        "blocking": true,
+        "expected": "25403",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_live_questionnaire"
+      },
+      {
+        "actual": "55870760",
+        "blocking": true,
+        "expected": "55870760",
+        "passed": true,
+        "rule": "unique_source_record_id",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "dwd_photo_interaction_source"
+      },
+      {
+        "actual": "1344",
+        "blocking": true,
+        "expected": "1344",
+        "passed": true,
+        "rule": "hourly_calendar_coverage",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_hourly_activity"
+      },
+      {
+        "actual": "0",
+        "blocking": true,
+        "expected": "0",
+        "passed": true,
+        "rule": "valid_window_counts",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_cross_domain_followup_day"
+      },
+      {
+        "actual": "0",
+        "blocking": true,
+        "expected": "0",
+        "passed": true,
+        "rule": "lag_histogram_balance",
+        "run_id": "20261112T065055Z-dc613c",
+        "table_name": "ads_cross_domain_followup_day"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "file": "author_profile.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 2184047,
+      "parts": 4,
+      "schema": "author_id: string\nis_photo_author: string\nis_live_author: string\ngender: string\nage_segment: string\nfans_user_num: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 2.16
+    },
+    {
+      "file": "live_comment.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 8281923,
+      "parts": 30,
+      "schema": "live_stream_id: string\nuser_id: string\nauthor_id: string\ncontent: string\ncomment_ts: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 6.65
+    },
+    {
+      "file": "live_interaction.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 35806596,
+      "parts": 273,
+      "schema": "user_id: string\nauthor_id: string\nlive_id: string\nlive_play_start_timestamp: string\nlive_play_end_timestamp: string\np_date: string\nlive_source_category: string\nenter_live_action: string\nis_auto_play: string\nis_follow_enter: string\nis_follow_leave: string\nplay_duration: string\nlike_cnt: string\ncomment_cnt: string\nsend_gift_cnt: string\nsend_gift_num: string\nfollow_author_cnt: string\ncancel_follow_author_cnt: string\nshare_cnt: string\nreport_live_cnt: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 45.81
+    },
+    {
+      "file": "live_like.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 49540590,
+      "parts": 111,
+      "schema": "user_id: string\nlive_id: string\nlike_timestamp: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 31.41
+    },
+    {
+      "file": "live_questionnaire.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 25403,
+      "parts": 1,
+      "schema": "author_id: string\nlive_stream_id: string\nuser_id: string\nselect_option: string\nsecond_select_option: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 0.15
+    },
+    {
+      "file": "live_room_meta.parquet",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 6564013,
+      "parts": 51,
+      "schema": "author_id: int64\nlive_id: int64\nlive_name: string\nstart_timestamp: timestamp[us]\nend_timestamp: timestamp[us]\nlive_duration: double\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 940",
+      "parse_failures": 0,
+      "seconds": 5.44
+    },
+    {
+      "file": "live_room_set.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 6564013,
+      "parts": 4,
+      "schema": "live_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 3.99
+    },
+    {
+      "file": "live_share.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 221334,
+      "parts": 1,
+      "schema": "user_id: string\nlive_id: string\nauthor_id: string\nshare_timestamp: string\nis_share_success: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 0.3
+    },
+    {
+      "file": "live_show.parquet",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 92530214,
+      "parts": 706,
+      "schema": "live_id: int64\nuser_id: int64\nauthor_id: int64\nshow_timestamp: timestamp[us]\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 549",
+      "parse_failures": 0,
+      "seconds": 59.27
+    },
+    {
+      "file": "photo_id_set.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 6741159,
+      "parts": 4,
+      "schema": "photo_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 4.07
+    },
+    {
+      "file": "photo_interaction.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 55870760,
+      "parts": 185,
+      "schema": "user_id: string\nphoto_id: string\nauthor_id: string\nshow_cnt: string\ncomplete_play_cnt: string\nplay_progress: string\nlike_cnt: string\ncancel_like_cnt: string\ndirect_comment_cnt: string\nreply_comment_cnt: string\ncomment_stay_duration: string\nfollow_cnt: string\ncancel_follow_cnt: string\nshare_cnt: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 51.51
+    },
+    {
+      "file": "photo_meta.parquet",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 6740415,
+      "parts": 52,
+      "schema": "author_id: int64\nphoto_id: int64\nduration: double\ndisplay_type: int64\ncover_title: string\nvideo_texts: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 785",
+      "parse_failures": 0,
+      "seconds": 5.12
+    },
+    {
+      "file": "photo_play.parquet",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 111329814,
+      "parts": 853,
+      "schema": "user_id: int64\nphoto_id: int64\nauthor_id: double\nenter_timestamp: timestamp[us]\nleave_timestamp: timestamp[us]\nenter_play_type: string\nis_complete_play: int64\nlike_status_type: int64\nis_follow_before_play: int64\nis_follow_after_play: int64\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1360",
+      "parse_failures": 0,
+      "seconds": 81.48
+    },
+    {
+      "file": "photo_tag.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 6175147,
+      "parts": 17,
+      "schema": "photo_id: string\nfirst_level_category_name: string\nsecond_level_category_name: string\nthird_level_category_name: string\nfourth_level_category_name: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 4.57
+    },
+    {
+      "file": "user_id_set.csv",
+      "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+      "rows": 21938,
+      "parts": 1,
+      "schema": "user_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+      "parse_failures": 0,
+      "seconds": 0.2
+    }
+  ],
+  "insights": {
+    "photo": {
+      "views": 111203297,
+      "watch_ms": 8389023584083,
+      "peak_date": "2026-03-20",
+      "peak_users": 20595,
+      "peak_hour": 21,
+      "peak_hour_daily_mean": 257824.64285714287,
+      "top_author": "1",
+      "top_author_views": 918392
+    },
+    "live": {
+      "views": 35806596,
+      "watch_ms": 4290063535550,
+      "peak_date": "2026-03-22",
+      "peak_users": 20119,
+      "peak_hour": 21,
+      "peak_hour_daily_mean": 117745.25,
+      "top_author": "990135",
+      "top_author_views": 89286
+    }
+  }
+}

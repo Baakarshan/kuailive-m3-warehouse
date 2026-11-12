@@ -9,7 +9,8 @@ from pathlib import Path
 import pandas as pd
 from docx import Document
 from docx.enum.style import WD_STYLE_TYPE
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT, WD_TABLE_ALIGNMENT
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
@@ -50,16 +51,18 @@ for name in ["Normal", "Title", "Heading 1", "Heading 2", "Heading 3", "Caption"
         qn("w:eastAsia"), "Source Han Sans SC"
     )
 normal = doc.styles["Normal"]
-normal.font.size = Pt(11)
-normal.paragraph_format.line_spacing = Pt(18)
-normal.paragraph_format.space_after = Pt(6)
+normal.font.name = "Songti SC"
+normal.element.get_or_add_rPr().get_or_add_rFonts().set(qn("w:eastAsia"), "Songti SC")
+normal.font.size = Pt(12)
+normal.paragraph_format.line_spacing = Pt(22)
+normal.paragraph_format.space_after = Pt(4)
 normal.paragraph_format.space_before = Pt(0)
 for name, size in [
     ("Title", 22),
     ("Heading 1", 20),
-    ("Heading 2", 14),
-    ("Heading 3", 12),
-    ("Caption", 9),
+    ("Heading 2", 16),
+    ("Heading 3", 15),
+    ("Caption", 10.5),
 ]:
     doc.styles[name].font.size = Pt(size)
     doc.styles[name].paragraph_format.keep_with_next = True
@@ -78,7 +81,7 @@ for row in doc.tables[0].rows[1:]:
 
 
 def load(n):
-    data = json.loads((R / ".build/presentation/data.json").read_text())
+    data = json.loads((R / "artifacts/catalog/analysis-summary.json").read_text())
     assert data["version"] == version
     if n in data["tables"]:
         return pd.DataFrame(data["tables"][n])
@@ -101,7 +104,8 @@ def section(name):
 def para(text):
     global cursor
     p = doc.add_paragraph(text)
-    p.paragraph_format.keep_together = True
+    p.paragraph_format.keep_together = False
+    p.paragraph_format.first_line_indent = Pt(24)
     cursor = put(cursor, p._p)
     return p
 
@@ -109,19 +113,27 @@ def para(text):
 def sub(text):
     p = para(text)
     p.style = "Heading 3"
+    p.paragraph_format.first_line_indent = Pt(0)
     return p
 
 
-def table(headers, rows):
+def table(headers, rows, compact=False):
     global cursor
     t = doc.add_table(rows=1, cols=len(headers))
     t.autofit = False
+    t.alignment = WD_TABLE_ALIGNMENT.CENTER
     for c, h in zip(t.rows[0].cells, headers):
         c.text = str(h)
     for values in rows:
         for c, v in zip(t.add_row().cells, values):
             c.text = str(v)
-    widths = [3.25, 2.45] if len(headers) == 2 else [2.45, 1.6, 1.65]
+    widths = (
+        [3.0, 2.7]
+        if len(headers) == 2
+        else [2.25, 1.4, 2.05]
+        if len(headers) == 3
+        else [1.9, 0.9, 2.9]
+    )
     for column, width in zip(t.columns, widths):
         column.width = Inches(width)
     for i, row in enumerate(t.rows):
@@ -129,11 +141,18 @@ def table(headers, rows):
         row._tr.get_or_add_trPr().append(cant)
         for c, width in zip(row.cells, widths):
             c.width = Inches(width)
+            c.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
             tcPr = c._tc.get_or_add_tcPr()
             b = OxmlElement("w:tcBorders")
             for side in ["top", "left", "bottom", "right"]:
                 el = OxmlElement("w:" + side)
-                el.set(qn("w:val"), "single")
+                el.set(
+                    qn("w:val"),
+                    "single"
+                    if (side == "top" and i == 0)
+                    or (side == "bottom" and i in [0, len(t.rows) - 1])
+                    else "nil",
+                )
                 el.set(qn("w:sz"), "4")
                 el.set(qn("w:color"), "D9D9D9")
                 b.append(el)
@@ -144,13 +163,15 @@ def table(headers, rows):
                 tcPr.append(shade)
             for p in c.paragraphs:
                 p.paragraph_format.keep_with_next = (i == 0) or (
-                    len(t.rows) <= 9 and i < len(t.rows) - 1
+                    not compact and len(t.rows) <= 9 and i < len(t.rows) - 1
                 )
-                p.paragraph_format.space_after = Pt(4)
-                p.paragraph_format.space_before = Pt(4)
-                p.paragraph_format.line_spacing = Pt(14)
+                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                p.paragraph_format.first_line_indent = Pt(0)
+                p.paragraph_format.space_after = Pt(1 if compact else 4)
+                p.paragraph_format.space_before = Pt(1 if compact else 4)
+                p.paragraph_format.line_spacing = Pt(14 if compact else 17)
                 for r in p.runs:
-                    r.font.size = Pt(9)
+                    r.font.size = Pt(10.5)
                     r.font.name = "Source Han Sans SC"
                     r.bold = i == 0
     header = OxmlElement("w:tblHeader")
@@ -166,17 +187,18 @@ def image(path, caption, width=5.7):
     p.paragraph_format.keep_with_next = True
     p.paragraph_format.line_spacing = 1.0
     p.paragraph_format.space_before = Pt(6)
-    p.paragraph_format.space_after = Pt(6)
+    p.paragraph_format.space_after = Pt(4)
     p.add_run().add_picture(str(R / path), width=Inches(width))
     cursor = put(cursor, p._p)
     c = para(caption)
     c.style = "Caption"
+    c.paragraph_format.first_line_indent = Pt(0)
     c.alignment = WD_ALIGN_PARAGRAPH.CENTER
     c.paragraph_format.keep_with_next = False
 
 
 source = json.loads((R / "manifests/ingest-summary.json").read_text())
-insights = json.loads((R / ".build/presentation/data.json").read_text())["insights"]
+insights = json.loads((R / "artifacts/catalog/analysis-summary.json").read_text())["insights"]
 pstat, lstat = insights["photo"], insights["live"]
 quality = load("ads_quality_summary")
 overview = load("ads_overview_day")
@@ -253,10 +275,12 @@ table(
     ],
 )
 para(
-    "事实表保留 source_record_id、source_file、source_revision 和来源记录位置。来源记录编号由固定版本、文件名和记录位置生成，使一次重复观看仍然具有自己的编号。场次关联使用直播编号、创作者与观看开始时间，保存匹配状态。完整字段和类型见 artifacts/catalog/full-fields.csv 与 sql 目录。"
+    "事实表保留 source_record_id、source_file、source_revision 和来源记录位置。来源记录编号由固定版本、文件名和记录位置生成，使一次重复观看仍然具有自己的编号。场次关联使用直播编号、创作者与观看开始时间，保存匹配状态。完整字段、类型和中文说明列于本节末尾的字段表。"
 )
-image(Path("artifacts/design/core-photo-model.png"), "短视频播放事实与维度关联")
-image(Path("artifacts/design/core-live-model.png"), "直播观看事实与维度关联")
+image(
+    Path("artifacts/design/complete/entity-relations.png"),
+    "短视频、直播事实表与共享维度的关联",
+)
 section("5.物理设计")
 para(
     "HDFS 保存 ODS 和各层 Parquet 文件，Hive Metastore 保存数据库、字段、分区和文件位置，MySQL 承载 Metastore 元数据。Spark 通过 Metastore 找到表，再直接读写 HDFS。业务明细按北京时间的行为开始日期分区，汇总按统计日期分区。"
@@ -294,13 +318,16 @@ para(
 )
 section("6.2 数据来源")
 para(
-    "数据来自 Hugging Face 的 imgkkk2004/KuaiLive-M3，固定版本 417923d442a793b3e92cc7e079dd4b73fe706c30。下载 15 个非嵌入文件，共 13,888,239,960 字节，逐文件验证 SHA256。业务分析区间为北京时间 2026 年 3 月 4 日至 31 日。"
+    "数据来自 Hugging Face 的 imgkkk2004/KuaiLive-M3，下载 15 个非嵌入文件，约 13.89 GB，逐文件验证 SHA256。业务分析区间为北京时间 2026 年 3 月 4 日至 31 日。"
 )
-table(["来源文件", "记录数"], [[x["file"], f"{x['rows']:,}"] for x in source])
+table(
+    ["来源文件", "记录数"],
+    [[x["file"], f"{x['rows'] / 10000:,.2f} 万"] for x in source],
+)
 para(
-    "来源共 388,597,366 条记录，流式转换未发现解析失败。CSV 保留原字段，Parquet 保留原类型及行组位置。直播观看的 35,806,596 条记录按 UTC 解释并转为北京时间后，与来源 p_date 全部一致。"
+    "来源共 3.89 亿条记录，流式转换未发现解析失败。CSV 保留原字段，Parquet 保留原类型及行组位置。直播观看的 3580.66 万条记录按 UTC 解释并转为北京时间后，与来源 p_date 全部一致。"
 )
-image(Path("artifacts/figures/source-record-counts.png"), "公开行为来源的实际记录数")
+
 section("6.3 ETL")
 para(
     "接入程序下载并校验来源，逐批转换为 ODS Parquet，再上传 HDFS 临时目录。清单一致后发布 ODS，避免未传完的文件进入加工。DWD 统一标识类型、时区和计量单位，计算观看时长与业务日期，关联直播场次。"
@@ -367,47 +394,72 @@ para(
 )
 section("7.多维分析与可视化")
 para(
-    f"报告与页面共用发布版本 {version}。完整区间内活跃用户 {int(users.union_count):,} 人，观看 {int(overview.view_count.sum()):,} 次，累计观看时长 {overview.watch_ms.sum() / 3600000:,.1f} 小时。两域共同用户 {int(users.intersection_count):,} 人，共同创作者 {int(creators.intersection_count):,} 人。"
+    f"2026年3月4日至31日，公开样本覆盖{int(users.union_count) / 10000:.2f}万名活跃用户，累计有效观看{overview.view_count.sum() / 1e8:.2f}亿次、{overview.watch_ms.sum() / 36000000000:.2f}万小时。展示分为整体概况、用户行为、内容与创作者、跨域行为和数据质量五个页面，支持日期、周期筛选及CSV下载。"
 )
-if args.profile == "full":
-    image(
-        Path("artifacts/screenshots/14-full-overview.png"), "完整公开样本的交互展示页面"
-    )
-image(
-    Path(f"artifacts/figures/{args.profile}/daily-activity.png"),
-    "每日活跃用户与观看时长",
-)
+sub("7.1 活跃与观看规模")
+image(Path(f"artifacts/figures/{args.profile}/daily-users.png"), "每日活跃用户")
 para(
-    f"短视频占有效观看次数的 {pstat['views'] / (pstat['views'] + lstat['views']):.1%}，直播占累计观看时长的 {lstat['watch_ms'] / (pstat['watch_ms'] + lstat['watch_ms']):.1%}。短视频的单日活跃峰值出现在 {pstat['peak_date']}，为 {pstat['peak_users']:,} 人；直播峰值出现在 {lstat['peak_date']}，为 {lstat['peak_users']:,} 人。两域的观看规模与时间投入可分别用于安排运营资源。"
+    f"短视频观看占总次数的{pstat['views'] / (pstat['views'] + lstat['views']):.1%}。短视频和直播的单日活跃峰值分别为{pstat['peak_users'] / 10000:.2f}万人和{lstat['peak_users'] / 10000:.2f}万人，峰值日期分别为{pstat['peak_date']}和{lstat['peak_date']}。"
 )
-image(
-    Path(f"artifacts/figures/{args.profile}/hourly-activity.png"),
-    "星期与小时的平均观看次数",
-)
+image(Path(f"artifacts/figures/{args.profile}/daily-views.png"), "每日观看次数")
+sub("7.2 用户观看时段与时长")
+image(Path(f"artifacts/figures/{args.profile}/hourly-photo.png"), "短视频观看时段")
 para(
-    f"按北京时间统计，短视频观看次数最多的小时为 {pstat['peak_hour']} 时，日均 {pstat['peak_hour_daily_mean']:,.0f} 次；直播为 {lstat['peak_hour']} 时，日均 {lstat['peak_hour_daily_mean']:,.0f} 次。热力图同时保留星期差异，支持比较工作日与周末的观看节奏。"
+    f"短视频观看量最高的小时为{pstat['peak_hour']}时，日均{pstat['peak_hour_daily_mean'] / 10000:.1f}万次。热力图每格表示对应星期、小时的日均观看次数，便于比较工作日与周末。"
+)
+image(Path(f"artifacts/figures/{args.profile}/hourly-live.png"), "直播观看时段")
+para(
+    f"直播观看量最高的小时为{lstat['peak_hour']}时，日均{lstat['peak_hour_daily_mean'] / 10000:.1f}万次。两个场景分别使用各自色阶，比较强弱时读取旁侧数值。"
 )
 image(
-    Path(f"artifacts/figures/{args.profile}/creator-ranking.png"),
-    "完整区间内的创作者排行",
+    Path(f"artifacts/figures/{args.profile}/watch-distribution.png"), "单次观看时长分布"
 )
 para(
-    f"短视频创作者 {pstat['top_author']} 的有效观看次数为 {pstat['top_author_views']:,}，占该域 {pstat['top_author_views'] / pstat['views']:.2%}；直播创作者 {lstat['top_author']} 的观看次数为 {lstat['top_author_views']:,}，占该域 {lstat['top_author_views'] / lstat['views']:.2%}。排行反映公开样本中的内容集中程度，页面可进一步比较去重观众与互动表现。"
+    "观看时长按同一组区间统计，纵轴为各场景内部的观看记录占比。页面同时提供中位数、90%和99%分位数，用于观察典型观看和长时观看的差别。"
 )
-for hours, label in [(24, "24小时"), (168, "7天")]:
-    x = follow.loc[hours]
-    para(
-        f"{label}窗口共有 {int(x.eligible_anchor_count):,} 个完整观察起点，匹配 {int(x.matched_anchor_count):,} 个，后续直播观看比例为 {x.matched_anchor_count / x.eligible_anchor_count:.2%}，观察不足 {int(x.censored_anchor_count):,} 个。"
-    )
+sub("7.3 内容与创作者表现")
+image(
+    Path(f"artifacts/figures/{args.profile}/category-ranking.png"),
+    "短视频一级类别观看排行",
+)
+para(
+    "类别统计通过视频类别关联表展开，同一视频在当前分类层级的相同路径只计一次；一个视频属于不同类别时分别计入对应类别。页面可切换分类层级，比较观看次数、观众和观看时长。"
+)
+image(
+    Path(f"artifacts/figures/{args.profile}/creators-photo.png"), "短视频创作者观看排行"
+)
+image(Path(f"artifacts/figures/{args.profile}/creators-live.png"), "直播创作者观看排行")
+para(
+    f"短视频与直播观看量最高的创作者分别获得{pstat['top_author_views'] / 10000:.1f}万次和{lstat['top_author_views'] / 10000:.1f}万次观看，占对应场景观看量的{pstat['top_author_views'] / pstat['views']:.2%}和{lstat['top_author_views'] / lstat['views']:.2%}。创作者以来源匿名ID展示。"
+)
+sub("7.4 跨域观看")
+para(
+    f"样本中有{int(users.intersection_count) / 10000:.2f}万名用户同时观看短视频和直播。将每日同一用户观看同一创作者的首次短视频结束时间作为起点，统计后续直播观看。"
+)
+image(
+    Path(f"artifacts/figures/{args.profile}/followup-comparison.png"),
+    "同一创作者的后续直播观看比例",
+)
+para(
+    "24小时窗口内，后续观看同一创作者直播的比例为1.76%；7天窗口为3.99%。分母为能够完整观察相应窗口的用户—创作者每日起点。这一结果描述观看先后关系，运营干预效果需要另行实验。"
+)
 image(
     Path(f"artifacts/figures/{args.profile}/cross-domain-followup.png"),
-    "同一创作者的后续直播观看及观察不足情况",
+    "每日后续直播观看比例",
 )
+sub("7.5 数据质量与展示核对")
 para(
-    f"质量结果共 {len(quality):,} 项，阻断检查失败 {int((quality.blocking & ~quality.passed).sum())} 项。维度关联差异、隔离记录和重复候选分别保存。页面支持周期筛选、图表交互与 CSV 导出，图表的 PNG、SVG 和 PDF 从同一快照生成。"
+    "共执行107项质量检查，阻断失败0项。隔离12.65万条异常记录；短视频播放中，1.79万条未关联视频元数据，93.73万条未关联创作者档案。关联差异保存在明细中，可在质量页面追踪。"
 )
-para(
-    "环境读写、分区覆盖与重启恢复通过实际服务检查。跨域窗口覆盖同一时刻、右端包含、超出窗口和观察不足等9项边界。固定用户开发集的指定日期重跑与连续精确分位数计算通过业务指纹核对。全量来源加载、事实编号唯一和跨层数量及时长检查由发布任务逐项执行，页面与下载结果另与 ADS 对照。"
+table(
+    ["核对项目", "结果"],
+    [
+        ["来源加载与跨层对账", "通过"],
+        ["事实记录唯一性与维度关联检查", "通过；两项来源覆盖差异单列"],
+        ["日期分区重跑与服务重启", "通过"],
+        ["跨域时间窗口", "9项边界检查通过"],
+        ["五页展示与CSV下载", "与对应ADS一致"],
+    ],
 )
 section("8.结语")
 para(
@@ -428,6 +480,51 @@ for text in [
     reference.paragraph_format.space_after = Pt(3)
     for run in reference.runs:
         run.font.size = Pt(9)
+sub("完整事实表与维度表字段").paragraph_format.page_break_before = True
+fields = pd.read_csv(R / "artifacts/catalog/full-fields.csv").fillna("")
+for tn in [
+    "dim_user",
+    "dim_date",
+    "dim_author",
+    "dim_photo",
+    "dim_live_room",
+    "dim_category",
+    "bridge_photo_category",
+    "dwd_photo_play",
+    "dwd_live_view",
+    "dwd_live_exposure",
+    "dwd_live_like",
+    "dwd_live_comment",
+    "dwd_live_share",
+    "dwd_live_questionnaire",
+    "dwd_photo_interaction_source",
+]:
+    q = fields[fields.table_name == tn]
+    caption = {
+        "dim_user": "用户维度",
+        "dim_date": "日期维度",
+        "dim_author": "创作者维度",
+        "dim_photo": "短视频维度",
+        "dim_live_room": "直播场次维度",
+        "dim_category": "类别维度",
+        "bridge_photo_category": "视频类别关联",
+        "dwd_photo_play": "短视频播放事实",
+        "dwd_live_view": "直播观看事实",
+        "dwd_live_exposure": "直播曝光事实",
+        "dwd_live_like": "直播点赞事实",
+        "dwd_live_comment": "直播评论事实",
+        "dwd_live_share": "直播分享事实",
+        "dwd_live_questionnaire": "直播问卷事实",
+        "dwd_photo_interaction_source": "短视频原始汇总事实",
+    }[tn]
+    hp = sub(caption + " " + tn)
+    if len(q) >= 15:
+        hp.paragraph_format.page_break_before = True
+    table(
+        ["字段", "类型", "中文说明"],
+        [[x.field_name, x.field_type, x.description] for x in q.itertuples()],
+        compact=True,
+    )
 # 去除模板标题内遗留字体覆盖，保留包内既有页脚和其他部件。
 all_paragraphs = list(doc.paragraphs) + [
     p for t in doc.tables for row in t.rows for c in row.cells for p in c.paragraphs
@@ -437,11 +534,58 @@ for p in all_paragraphs:
     snap.set(qn("w:val"), "0")
     p._p.get_or_add_pPr().append(snap)
     for r in p.runs:
-        r.font.name = "Source Han Sans SC"
-        r.font.color.rgb = RGBColor(0, 0, 0)
-        r._element.get_or_add_rPr().get_or_add_rFonts().set(
-            qn("w:eastAsia"), "Source Han Sans SC"
+        family = (
+            "Source Han Sans SC"
+            if p.style.name.startswith(("Heading", "Title"))
+            else "Songti SC"
         )
+        r.font.name = family
+        r.font.color.rgb = RGBColor(0, 0, 0)
+        r._element.get_or_add_rPr().get_or_add_rFonts().set(qn("w:eastAsia"), family)
+# 目录按正文标题生成，页码由渲染后的章节定位同步。
+toc_pages = (
+    json.loads((R / "config/report-toc-pages.json").read_text())
+    if (R / "config/report-toc-pages.json").exists()
+    else {}
+)
+anchor = headings["1.项目背景"]._p
+for label in [
+    "目录",
+    "1.项目背景",
+    "2.需求分析",
+    "3.概念设计",
+    "4.逻辑设计",
+    "5.物理设计",
+    "6.系统实现",
+    "6.1开发工具和部署平台",
+    "6.2 数据来源",
+    "6.3 ETL",
+    "6.4 数据分层",
+    "6.5 KPI",
+    "7.多维分析与可视化",
+    "8.结语",
+]:
+    pp = doc.add_paragraph()
+    pp.paragraph_format.space_after = Pt(12)
+    pp.paragraph_format.line_spacing = Pt(22)
+    pp.paragraph_format.first_line_indent = Pt(0)
+    if label == "目录":
+        pp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        rr = pp.add_run(label)
+        rr.bold = True
+        rr.font.size = Pt(16)
+    else:
+        pp.paragraph_format.tab_stops.add_tab_stop(Inches(5.55), WD_TAB_ALIGNMENT.RIGHT)
+        if label.startswith("6.") and label != "6.系统实现":
+            pp.paragraph_format.left_indent = Pt(18)
+        rr = pp.add_run(label + "\t" + str(toc_pages.get(label, "")))
+        rr.font.size = Pt(12)
+    rr.font.name = "Source Han Sans SC"
+    rr._element.get_or_add_rPr().get_or_add_rFonts().set(
+        qn("w:eastAsia"), "Source Han Sans SC"
+    )
+    anchor.addprevious(pp._p)
+headings["1.项目背景"].paragraph_format.page_break_before = True
 doc.core_properties.title = "短视频与直播用户行为数仓系统的设计与实现"
 doc.core_properties.subject = "KuaiLive-M3 课程报告"
 doc.save(out)

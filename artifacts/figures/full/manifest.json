@@ -1,12 +1,21 @@
 {
-  "profile": "full",
-  "layout": "report",
   "version": "20261112T065055Z-dc613c",
-  "output": "artifacts/figures/full",
+  "profile": "full",
   "figures": [
+    "watch-distribution",
+    "cross-domain-followup",
     "daily-activity",
-    "hourly-activity",
+    "hourly-photo",
+    "daily-users",
+    "creators-live",
+    "daily-views",
     "creator-ranking",
-    "cross-domain-followup"
-  ]
+    "category-ranking",
+    "followup-comparison",
+    "creators-photo",
+    "hourly-live",
+    "hourly-activity",
+    "daily-watch"
+  ],
+  "title_and_explanation": "文档与幻灯片中单独设置"
 }

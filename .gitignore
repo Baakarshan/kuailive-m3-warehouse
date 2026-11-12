@@ -16,3 +16,5 @@ spark-warehouse/
 
 deliverables/*.zip
 deliverables/交付校验清单.json
+
+.lark-slides/
