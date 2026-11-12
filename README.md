@@ -8,7 +8,7 @@ OrbStack 承载 Linux ARM64 容器，运行 HDFS 3.4.2、Spark 3.5.8、Hive Meta
 
 首次运行执行 `uv sync --frozen`，运行包通过 `.venv/bin/python bin/download_runtime.py` 下载，再运行 `.venv/bin/python bin/validate_runtime_downloads.py` 核对官方校验值，使用 `.venv/bin/python bin/download_runtime_wheels.py` 准备并核验 Linux ARM64 Python 依赖。复制 `.env.example` 为 `.env`，填写两个独立的本机 MySQL 密码，然后执行 `docker compose build spark` 和 `docker compose up -d`。
 
-本机服务地址为 HDFS 管理页面 `http://127.0.0.1:9870`、MySQL `127.0.0.1:13306`、分析页面 `http://127.0.0.1:8501`。MySQL 的 `metastore` 库用于查看 Hive 元数据，业务数据由 Spark SQL 查询。PyCharm 使用 `.venv/bin/python` 解释器。
+本机服务地址为 HDFS 管理页面 `http://127.0.0.1:9870`、MySQL `127.0.0.1:13306`、分析页面 `http://127.0.0.1:8501`。MySQL 的 `metastore` 库用于查看 Hive 元数据，业务数据由 Spark SQL 查询。PyCharm 使用 `.venv/bin/python` 解释器。执行 `.venv/bin/python bin/configure_ide.py` 从已校验的 Spark 发行包提取 Python 库，补齐编辑器中的 PySpark 类型解析；加工仍通过容器入口执行。
 
 ## 接入和加工
 
