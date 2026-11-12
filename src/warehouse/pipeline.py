@@ -34,6 +34,7 @@ p.add_argument(
         "publish",
         "all",
         "refresh",
+        "quantiles",
     ],
     default="all",
 )
@@ -780,6 +781,40 @@ def daily():
     w.unpersist()
 
 
+def with_periods(w):
+    # 每条观看展开为日、自然周、完整区间三个周期，再按周期去重。
+    bounds = w.agg(
+        F.min("event_date").alias("lo"), F.max("event_date").alias("hi")
+    ).first()
+    week_lo = F.greatest(
+        F.to_date(F.date_trunc("week", "event_date")), F.lit(bounds.lo)
+    )
+    week_hi = F.least(
+        F.date_add(F.to_date(F.date_trunc("week", "event_date")), 6), F.lit(bounds.hi)
+    )
+    return w.withColumn(
+        "period_id",
+        F.explode(
+            F.array(
+                F.concat_ws(
+                    ":", F.lit("day"), F.col("event_date"), F.col("event_date")
+                ),
+                F.concat_ws(":", F.lit("week"), week_lo, week_hi),
+                F.lit(f"all:{bounds.lo}:{bounds.hi}"),
+            )
+        ),
+    )
+
+
+def save_quantiles(periods):
+    save(
+        periods.groupBy("period_id", "domain").agg(
+            F.expr("percentile(watch_ms,array(0.5,0.9,0.99))").alias("quantiles_ms")
+        ),
+        "ads_watch_quantiles",
+    )
+
+
 def ads():
     w = watch().persist()
     w.createOrReplaceTempView("watch_detail")
@@ -793,28 +828,7 @@ def ads():
     )
     hourly = grid.join(hourly, ["event_date", "event_hour", "domain"], "left").fillna(0)
     save(hourly, "ads_hourly_activity", "event_date")
-    # 每条观看展开为日、自然周、完整区间三个周期，再按周期去重。
-    bounds = w.agg(
-        F.min("event_date").alias("lo"), F.max("event_date").alias("hi")
-    ).first()
-    week_lo = F.greatest(
-        F.to_date(F.date_trunc("week", "event_date")), F.lit(bounds.lo)
-    )
-    week_hi = F.least(
-        F.date_add(F.to_date(F.date_trunc("week", "event_date")), 6), F.lit(bounds.hi)
-    )
-    periods = w.withColumn(
-        "period_id",
-        F.explode(
-            F.array(
-                F.concat_ws(
-                    ":", F.lit("day"), F.col("event_date"), F.col("event_date")
-                ),
-                F.concat_ws(":", F.lit("week"), week_lo, week_hi),
-                F.lit(f"all:{bounds.lo}:{bounds.hi}"),
-            )
-        ),
-    ).persist()
+    periods = with_periods(w).persist()
     creators = aggregate(periods, ["period_id", "domain", "author_id"])
     save(creators, "ads_creator_rank")
     tagged = (
@@ -883,14 +897,7 @@ def ads():
         ),
         "ads_watch_distribution",
     )
-    save(
-        periods.groupBy("period_id", "domain").agg(
-            F.expr("percentile_approx(watch_ms,array(0.5,0.9,0.99),10000)").alias(
-                "quantiles_ms"
-            )
-        ),
-        "ads_watch_quantiles",
-    )
+    save_quantiles(periods)
     periods.unpersist()
     # 起点日期由短视频结束时刻确定；直播按同一用户和创作者匹配。
     anchor = (
@@ -1102,6 +1109,8 @@ try:
         daily()
     if a.stage in ["ads", "all", "refresh"]:
         ads()
+    if a.stage == "quantiles":
+        save_quantiles(with_periods(watch()))
     if a.stage in ["validate", "publish", "all", "refresh"]:
         validate()
     if quality:

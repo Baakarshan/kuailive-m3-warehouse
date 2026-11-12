@@ -1,0 +1,4 @@
+<h1>核验日期重跑并修正分位数计算</h1>
+<p>对 2026 年 3 月 4 日重新清洗并替换分区，随后重算汇总与展示表。比较业务字段的行数和哈希，计数、时长、维度及跨域统计一致。重跑时先将新分区写入独立路径，再合并原有分区，解决了缓存和自适应查询依赖导致的执行停滞。</p>
+<p>检查发现近似分位数随分区排列变化，因此将观看时长分位数改为精确计算。连续两次计算后，全部业务表指纹一致。核验文件为 manifests/fingerprint-dev-exact-before.json 和 manifests/fingerprint-dev-exact-after.json，日志为 logs/fingerprint-exact-after.log。五页展示也通过更新后的程序检查，指标卡和热力图已在浏览器中检查。</p>
+<img path="@artifacts/screenshots/10-dev-overview-final.png" width="1200"/>
