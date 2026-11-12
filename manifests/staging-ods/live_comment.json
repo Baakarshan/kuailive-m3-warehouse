@@ -1,0 +1,9 @@
+{
+  "file": "live_comment.csv",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 8281923,
+  "parts": 30,
+  "schema": "live_stream_id: string\nuser_id: string\nauthor_id: string\ncontent: string\ncomment_ts: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+  "parse_failures": 0,
+  "seconds": 6.65
+}

@@ -15,7 +15,7 @@
 
 用户、创作者、视频和直播编号转为 BIGINT。无时区时间按 UTC 解释，Unix 毫秒保留绝对时刻，业务日期与小时使用 Asia/Shanghai。带发生时间的明细按 event_date 分区，问卷与短视频原始互动汇总按接入批次分区。
 
-用户维度来自 user_id_set.csv，创作者维度来自 author_profile.csv，短视频维度以 photo_id_set.csv 为集合关联 photo_meta.parquet。直播维度由 live_room_meta.parquet 生成，room_key 为直播编号、创作者与场次开始时刻的 SHA-256。四级类别来自 photo_tag.csv，category_key 为四级路径的 SHA-256，视频与类别通过关联表连接。日期维度覆盖 2026 年 3 月 4 日至 31 日。
+用户维度来自 user_id_set.csv，创作者维度来自 author_profile.csv，短视频维度来自 photo_meta.parquet，photo_id_set.csv 在 ODS 中保留公开视频编号集合。直播维度由 live_room_meta.parquet 生成，room_key 为直播编号、创作者与场次开始时刻的 SHA-256。四级类别来自 photo_tag.csv，category_key 为四级路径的 SHA-256，视频与类别通过关联表连接。日期维度覆盖 2026 年 3 月 4 日至 31 日。
 
 DWS 以有效短视频播放和直播观看为输入，分别按日期与场景、用户、创作者、视频、直播场次和类别汇总。ADS 生成日趋势、周期排行、用户与创作者重合、观看时长分布、精确分位数、后续直播观看和质量结果。周期去重人数直接从有效观看明细计算。
 

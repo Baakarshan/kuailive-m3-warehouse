@@ -1,0 +1,9 @@
+{
+  "file": "live_interaction.csv",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 35806596,
+  "parts": 273,
+  "schema": "user_id: string\nauthor_id: string\nlive_id: string\nlive_play_start_timestamp: string\nlive_play_end_timestamp: string\np_date: string\nlive_source_category: string\nenter_live_action: string\nis_auto_play: string\nis_follow_enter: string\nis_follow_leave: string\nplay_duration: string\nlike_cnt: string\ncomment_cnt: string\nsend_gift_cnt: string\nsend_gift_num: string\nfollow_author_cnt: string\ncancel_follow_author_cnt: string\nshare_cnt: string\nreport_live_cnt: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+  "parse_failures": 0,
+  "seconds": 45.81
+}

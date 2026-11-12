@@ -1,0 +1,9 @@
+{
+  "file": "photo_tag.csv",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 6175147,
+  "parts": 17,
+  "schema": "photo_id: string\nfirst_level_category_name: string\nsecond_level_category_name: string\nthird_level_category_name: string\nfourth_level_category_name: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+  "parse_failures": 0,
+  "seconds": 4.57
+}

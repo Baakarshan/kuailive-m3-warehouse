@@ -1,0 +1,9 @@
+{
+  "file": "photo_meta.parquet",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 6740415,
+  "parts": 52,
+  "schema": "author_id: int64\nphoto_id: int64\nduration: double\ndisplay_type: int64\ncover_title: string\nvideo_texts: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 785",
+  "parse_failures": 0,
+  "seconds": 5.12
+}

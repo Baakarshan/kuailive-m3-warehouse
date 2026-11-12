@@ -255,6 +255,8 @@ table(
 para(
     "事实表保留 source_record_id、source_file、source_revision 和来源记录位置。来源记录编号由固定版本、文件名和记录位置生成，使一次重复观看仍然具有自己的编号。场次关联使用直播编号、创作者与观看开始时间，保存匹配状态。完整字段和类型见 artifacts/catalog/full-fields.csv 与 sql 目录。"
 )
+image(Path("artifacts/design/core-photo-model.png"), "短视频播放事实与维度关联")
+image(Path("artifacts/design/core-live-model.png"), "直播观看事实与维度关联")
 section("5.物理设计")
 para(
     "HDFS 保存 ODS 和各层 Parquet 文件，Hive Metastore 保存数据库、字段、分区和文件位置，MySQL 承载 Metastore 元数据。Spark 通过 Metastore 找到表，再直接读写 HDFS。业务明细按北京时间的行为开始日期分区，汇总按统计日期分区。"
@@ -264,7 +266,7 @@ image(
     "软件组件与访问关系",
 )
 para(
-    "Parquet 使用 Snappy 压缩，单文件最多 1,000,000 条记录，写入前按分区字段重分布。每次加工写入独立版本目录，写入数量检查通过后切换表登记。页面读取发布快照，全部检查通过后原子更新 current.json。旧版本文件保留，便于追踪与恢复。"
+    "Parquet 使用 Snappy 压缩，单文件最多 1,000,000 条记录，写入前按分区字段重分布。每次加工写入独立版本目录，写入数量检查通过后切换表登记。页面读取发布快照，阻断检查通过后原子更新 current.json。旧版本文件保留，便于追踪与恢复。"
 )
 section("6.系统实现")
 section("6.1开发工具和部署平台")

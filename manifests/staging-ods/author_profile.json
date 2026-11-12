@@ -1,0 +1,9 @@
+{
+  "file": "author_profile.csv",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 2184047,
+  "parts": 4,
+  "schema": "author_id: string\nis_photo_author: string\nis_live_author: string\ngender: string\nage_segment: string\nfans_user_num: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+  "parse_failures": 0,
+  "seconds": 2.16
+}

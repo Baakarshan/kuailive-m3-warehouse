@@ -1,0 +1,9 @@
+{
+  "file": "live_room_meta.parquet",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 6564013,
+  "parts": 51,
+  "schema": "author_id: int64\nlive_id: int64\nlive_name: string\nstart_timestamp: timestamp[us]\nend_timestamp: timestamp[us]\nlive_duration: double\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 940",
+  "parse_failures": 0,
+  "seconds": 5.44
+}

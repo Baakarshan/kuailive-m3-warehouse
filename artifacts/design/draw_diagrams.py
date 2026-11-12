@@ -71,7 +71,7 @@ s.group(510,130,870,225,'表与分区元数据',PURPLE,'#FBFAFD')
 s.group(510,385,870,275,'HDFS 文件与数据块',BLUE,'#F8FBFD')
 # launch client terminal
 s.rect(62,160,335,102,'#243447','#243447',8)
-s.t(84,191,'> pipeline.sh',22,True,'white');s.t(84,226,'spark-submit jobs/*.py',19,color='#DAE6EF')
+s.t(84,191,'> pipeline.sh',22,True,'white');s.t(84,226,'spark-submit pipeline.py',19,color='#DAE6EF')
 s.path('M229,267 L229,334',MUTED,2,True);s.t(253,304,'启动批任务',20,color=MUTED)
 # Spark container
 s.rect(62,346,335,208,'white',PURPLE,9);s.cube(83,365,.8);s.t(155,398,'Spark 3.5.8',26,True,PURPLE);s.t(155,429,'local[6]',23,color=MUTED)

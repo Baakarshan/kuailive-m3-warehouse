@@ -343,7 +343,7 @@ klm3_dev_ods,ods_live_interaction,author_id,string,1,匿名创作者／主播 ID
 klm3_dev_ods,ods_live_interaction,live_id,string,2,匿名直播间／场次 ID。,,False
 klm3_dev_ods,ods_live_interaction,live_play_start_timestamp,string,3,直播观看开始时刻，毫秒精度。,,False
 klm3_dev_ods,ods_live_interaction,live_play_end_timestamp,string,4,直播观看结束时刻，毫秒精度。,,False
-klm3_dev_ods,ods_live_interaction,p_date,string,5,源日期分区，yyyyMMdd 格式；与时间字段关系需核对。,,False
+klm3_dev_ods,ods_live_interaction,p_date,string,5,来源日期分区，yyyyMMdd 格式。,,False
 klm3_dev_ods,ods_live_interaction,live_source_category,string,6,进入直播间的页面来源，如关注、附近、信息流、搜索、个人页或直播广场。,,False
 klm3_dev_ods,ods_live_interaction,enter_live_action,string,7,进入动作：点击、上下滑动、重新进入、自动进入或未知。,,False
 klm3_dev_ods,ods_live_interaction,is_auto_play,string,8,是否自动播放进入直播。,,False
@@ -420,7 +420,7 @@ klm3_dev_ods,ods_photo_interaction,source_revision,string,17,来源版本,,False
 klm3_dev_ods,ods_photo_meta,author_id,bigint,0,匿名创作者／主播 ID。,,False
 klm3_dev_ods,ods_photo_meta,photo_id,bigint,1,匿名短视频 ID。,,False
 klm3_dev_ods,ods_photo_meta,duration,double,2,短视频时长，毫秒。,,False
-klm3_dev_ods,ods_photo_meta,display_type,bigint,3,展示形式编码，含义在接入时核对。,,False
+klm3_dev_ods,ods_photo_meta,display_type,bigint,3,来源展示形式编码。,,False
 klm3_dev_ods,ods_photo_meta,cover_title,string,4,封面标题文本。,,False
 klm3_dev_ods,ods_photo_meta,video_texts,string,5,视频内文本，包括 OCR 和字幕。,,False
 klm3_dev_ods,ods_photo_meta,source_record_id,string,6,来源记录编号,,False

@@ -1,0 +1,9 @@
+{
+  "file": "photo_play.parquet",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 111329814,
+  "parts": 853,
+  "schema": "user_id: int64\nphoto_id: int64\nauthor_id: double\nenter_timestamp: timestamp[us]\nleave_timestamp: timestamp[us]\nenter_play_type: string\nis_complete_play: int64\nlike_status_type: int64\nis_follow_before_play: int64\nis_follow_after_play: int64\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1360",
+  "parse_failures": 0,
+  "seconds": 81.48
+}

@@ -1,0 +1,9 @@
+{
+  "file": "photo_interaction.csv",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 55870760,
+  "parts": 185,
+  "schema": "user_id: string\nphoto_id: string\nauthor_id: string\nshow_cnt: string\ncomplete_play_cnt: string\nplay_progress: string\nlike_cnt: string\ncancel_like_cnt: string\ndirect_comment_cnt: string\nreply_comment_cnt: string\ncomment_stay_duration: string\nfollow_cnt: string\ncancel_follow_cnt: string\nshare_cnt: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+  "parse_failures": 0,
+  "seconds": 51.51
+}

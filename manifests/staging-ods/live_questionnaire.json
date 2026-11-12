@@ -1,0 +1,9 @@
+{
+  "file": "live_questionnaire.csv",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 25403,
+  "parts": 1,
+  "schema": "author_id: string\nlive_stream_id: string\nuser_id: string\nselect_option: string\nsecond_select_option: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+  "parse_failures": 0,
+  "seconds": 0.15
+}

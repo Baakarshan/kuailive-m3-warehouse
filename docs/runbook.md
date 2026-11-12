@@ -11,3 +11,7 @@
 开发集保留固定哈希抽出的完整用户行为。`tests/check_reproducibility.py` 对业务字段计算数量和哈希，忽略运行编号与接入时间，支持重跑前后比较。`tests/check_window_boundaries.py` 覆盖24小时、7天和观察不足。`tests/check_dashboard.py`、`tests/check_dashboard_filters.py` 使用 ADS 核对五个页面和三类周期。浏览器实际导出的五份 CSV 放入 `.build/downloads` 后，可运行 `tests/check_downloads.py` 再次对账。
 
 完整字段与类型见 `artifacts/catalog/full-fields.csv`，实际建表 SQL 在 `sql`。来源字段转换及约束见 `config/table-contracts.json` 和 `src/warehouse/pipeline.py`。设计图、统计图与截图分别在 `artifacts/design`、`artifacts/figures/full`、`artifacts/screenshots`，其中 SVG 和绘图脚本用于后续编辑。飞书开发过程的本地副本保存在 `docs/development`。
+
+表定义导出执行 `bin/spark.sh bin/export_table_sql.py --profile full`，字段字典导出执行 `.venv/bin/python bin/export_catalog.py --profile full`。前者从实际 Spark 目录导出全部 46 张表的 DDL，后者从 Metastore 导出字段、类型、分区与中文说明。来源到明细的主要转换见 `docs/data-mapping.md`。
+
+提交课程网站前，填写报告封面的姓名、学号与分工，以及 PPT 的成员信息；交付压缩包按老师要求改为各成员姓名，用连字符连接。小组最多四人。

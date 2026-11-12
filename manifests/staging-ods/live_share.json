@@ -1,0 +1,9 @@
+{
+  "file": "live_share.csv",
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "rows": 221334,
+  "parts": 1,
+  "schema": "user_id: string\nlive_id: string\nauthor_id: string\nshare_timestamp: string\nis_share_success: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+  "parse_failures": 0,
+  "seconds": 0.3
+}
