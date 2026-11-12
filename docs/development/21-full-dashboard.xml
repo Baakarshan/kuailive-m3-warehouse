@@ -1,0 +1,8 @@
+<h1>核对五个展示页面与下载结果</h1>
+<p>整体概况、用户行为、内容与创作者、跨域行为和数据质量五个页面均读取同一全量发布快照。完整区间、单日与自然周分别核对人数、观看次数、时长和跨域结果。浏览器实际下载的五份 CSV 与对应 ADS 逐行一致，检查记录在 manifests/dashboard-tests.json、dashboard-filter-tests.json 和 download-tests.json。</p>
+<p>完整区间活跃用户21,938人，两域共同用户21,936人，累计有效观看147,009,893次。24小时和7天完整观察起点的后续直播观看比例分别为1.76%与3.99%，观察不足单列。真实操作录屏覆盖周期筛选、观看时段、创作者排行与散点、跨域窗口和质量检查。提交6a2a04f，视频在 deliverables/关键操作-分析展示.mp4。</p>
+<img path="@artifacts/screenshots/14-full-overview.jpg" width="1600"/>
+<img path="@artifacts/screenshots/15-full-behavior.jpg" width="1600"/>
+<img path="@artifacts/screenshots/20-full-live-creators.jpg" width="1600"/>
+<img path="@artifacts/screenshots/17-full-cross-domain.jpg" width="1600"/>
+<source path="@deliverables/关键操作-分析展示.mp4" name="关键操作-分析展示.mp4"/>

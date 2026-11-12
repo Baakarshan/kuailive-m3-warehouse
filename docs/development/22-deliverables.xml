@@ -1,0 +1,10 @@
+<h1>完成课程报告、答辩 PPT 与交付验收</h1>
+<p>报告沿用课程模板的八章结构及6.1至6.5小节，共17页；答辩 PPT 共23页。两者使用发布版本20261112T065055Z-dc613c，包含事实与维度关联、软件连接、硬件部署、Spark执行、ETL、分层和实际统计图。图表统一蓝、橙、紫配色，保留 SVG、PDF 与生成脚本。逐页检查后，将硬件图的全量重建磁盘预留更新为350 GB，并修正创作者排行的横轴刻度。</p>
+<p>验收结果汇总在 docs/acceptance.md 和 manifests/final-acceptance.json，覆盖来源对账、事实粒度、维度关联、异常追踪、跨层统计、服务重启、分区覆盖、发布回退、窗口边界与页面导出。日期重跑和连续计算指纹在固定用户开发集完成；近似分位数引起的差异改为精确计算后，全部业务指纹一致。全量质量检查保留两项非阻断来源覆盖差异。提交0cdcc35。</p>
+<p>下面附报告、可编辑 PPT 和 Spark 执行录屏。完整交付包同时包含代码、依赖锁文件、46张表 SQL、字段字典、运行证据、开发记录与全量 ADS 展示快照。报告和 PPT 中的姓名、学号及小组分工由小组填写。</p>
+<img path="@artifacts/design/hardware-deployment.png" width="1600"/>
+<img path="@artifacts/figures/full/creator-ranking.png" width="1600"/>
+<source path="@deliverables/课程报告.docx" name="课程报告.docx"/>
+<source path="@deliverables/课程报告.pdf" name="课程报告.pdf"/>
+<source path="@deliverables/答辩汇报.pptx" name="答辩汇报.pptx"/>
+<source path="@deliverables/关键操作-Spark执行.mp4" name="关键操作-Spark执行.mp4"/>

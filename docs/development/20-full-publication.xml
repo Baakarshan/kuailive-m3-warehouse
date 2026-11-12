@@ -1,0 +1,5 @@
+<h1>完成完整公开样本的分层加工与发布</h1>
+<p>固定来源版本的15个非嵌入文件共388,597,366条记录，完成 ODS、DIM、DWD、DWS、ADS 共46张表的加工，并导出461个字段的中文说明与完整建表 SQL。有效短视频播放111,203,297次，直播观看35,806,596次；各层观看次数和时长完成对账。全量计算耗时6,690.74秒。</p>
+<p>质量检查107项，阻断失败0项，隔离记录126,548条。短视频播放中有17,945条未关联视频元数据、937,263条未关联创作者档案，作为两项非阻断来源覆盖差异保留，关联状态随明细存储。发布版本为20261112T065055Z-dc613c，运行与资源记录在 manifests/run-20261112T065055Z-dc613c.json 和 manifests/execution-20261112T065033Z.json。提交 d665d16。</p>
+<img path="@artifacts/screenshots/19-pycharm-full-tables.png" width="1600"/>
+<img path="@artifacts/screenshots/18-full-quality.jpg" width="1600"/>
