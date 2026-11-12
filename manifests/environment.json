@@ -1,0 +1,153 @@
+{
+  "checked_at": "2026-11-12T05:39:49.597359+00:00",
+  "host_architecture": "arm64",
+  "python": "3.11.16",
+  "docker": "Docker version 29.8.2, build 7fc2dff",
+  "compose": "Docker Compose version v5.5.0",
+  "services": [
+    {
+      "Command": "\"/opt/project/infra/…\"",
+      "CreatedAt": "2026-11-12 13:36:22 +0800 CST",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "",
+      "ID": "4284779ebd18",
+      "Image": "klm3-runtime:v1",
+      "Labels": "com.docker.compose.container-number=1,com.docker.compose.depends_on=namenode:service_started:false,com.docker.compose.image=sha256:048343671c2053692f0db14d5755a771ff8d69ad33aeb142458c3f22d574dcfe,com.docker.compose.project=klm3,com.docker.compose.service=datanode,com.docker.compose.config-hash=e5bba501a74082689be955b7b8309c2bc15faee428c746495b8184f3ded23e91,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/Users/baakarshan/Developer/products/kuailive-m3-warehouse/compose.yaml,com.docker.compose.project.working_dir=/Users/baakarshan/Developer/products/kuailive-m3-warehouse,com.docker.compose.version=5.5.0",
+      "LocalVolumes": "0",
+      "Mounts": "/Users/baakars…,/Users/baakars…",
+      "Name": "klm3-datanode-1",
+      "Names": "klm3-datanode-1",
+      "Networks": "klm3-warehouse",
+      "Ports": "",
+      "Project": "klm3",
+      "Publishers": [],
+      "RunningFor": "3 minutes ago",
+      "Service": "datanode",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up About a minute"
+    },
+    {
+      "Command": "\"/opt/project/infra/…\"",
+      "CreatedAt": "2026-11-12 13:36:22 +0800 CST",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "",
+      "ID": "87c99dd42d0d",
+      "Image": "klm3-runtime:v1",
+      "Labels": "com.docker.compose.config-hash=baa82b5616107c14dfb3a3eb0900b8dc2366db83cdcfe514343278f2937cdd53,com.docker.compose.depends_on=mysql:service_healthy:false,namenode:service_started:false,com.docker.compose.image=sha256:048343671c2053692f0db14d5755a771ff8d69ad33aeb142458c3f22d574dcfe,com.docker.compose.oneoff=False,com.docker.compose.project=klm3,com.docker.compose.project.working_dir=/Users/baakarshan/Developer/products/kuailive-m3-warehouse,com.docker.compose.version=5.5.0,com.docker.compose.container-number=1,com.docker.compose.project.config_files=/Users/baakarshan/Developer/products/kuailive-m3-warehouse/compose.yaml,com.docker.compose.service=metastore",
+      "LocalVolumes": "0",
+      "Mounts": "/Users/baakars…",
+      "Name": "klm3-metastore-1",
+      "Names": "klm3-metastore-1",
+      "Networks": "klm3-warehouse",
+      "Ports": "",
+      "Project": "klm3",
+      "Publishers": [],
+      "RunningFor": "3 minutes ago",
+      "Service": "metastore",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up 36 seconds"
+    },
+    {
+      "Command": "\"docker-entrypoint.s…\"",
+      "CreatedAt": "2026-11-12 13:39:07 +0800 CST",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "healthy",
+      "ID": "9048368728d2",
+      "Image": "mysql:8.4@sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902",
+      "Labels": "com.docker.compose.replace=mysql-1,com.docker.compose.version=5.5.0,com.docker.compose.container-number=1,com.docker.compose.oneoff=False,com.docker.compose.project=klm3,com.docker.compose.project.working_dir=/Users/baakarshan/Developer/products/kuailive-m3-warehouse,com.docker.compose.service=mysql,com.docker.compose.config-hash=6c42fca4a221ef1ea572b6779dc1f0eb883471974d45c9adfdf11671d3a8c09c,com.docker.compose.depends_on=,com.docker.compose.image=sha256:f4539b86c82f2c168fc95b439448bde3b9f48e8460344ce41e39081867d2b58e,com.docker.compose.project.config_files=/Users/baakarshan/Developer/products/kuailive-m3-warehouse/compose.yaml",
+      "LocalVolumes": "0",
+      "Mounts": "/Users/baakars…",
+      "Name": "klm3-mysql-1",
+      "Names": "klm3-mysql-1",
+      "Networks": "klm3-warehouse",
+      "Ports": "33060/tcp, 127.0.0.1:13306->3306/tcp",
+      "Project": "klm3",
+      "Publishers": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 3306,
+          "PublishedPort": 13306,
+          "Protocol": "tcp"
+        },
+        {
+          "URL": "",
+          "TargetPort": 33060,
+          "PublishedPort": 0,
+          "Protocol": "tcp"
+        }
+      ],
+      "RunningFor": "42 seconds ago",
+      "Service": "mysql",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up 41 seconds (healthy)"
+    },
+    {
+      "Command": "\"/opt/project/infra/…\"",
+      "CreatedAt": "2026-11-12 13:36:22 +0800 CST",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "",
+      "ID": "b8e4e18504c0",
+      "Image": "klm3-runtime:v1",
+      "Labels": "com.docker.compose.config-hash=28b7967942cd225021a289edd62f551a65ab49f54466c97e3fa72b4158546325,com.docker.compose.image=sha256:048343671c2053692f0db14d5755a771ff8d69ad33aeb142458c3f22d574dcfe,com.docker.compose.oneoff=False,com.docker.compose.project=klm3,com.docker.compose.project.config_files=/Users/baakarshan/Developer/products/kuailive-m3-warehouse/compose.yaml,com.docker.compose.project.working_dir=/Users/baakarshan/Developer/products/kuailive-m3-warehouse,com.docker.compose.service=namenode,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.version=5.5.0",
+      "LocalVolumes": "0",
+      "Mounts": "/Users/baakars…,/Users/baakars…",
+      "Name": "klm3-namenode-1",
+      "Names": "klm3-namenode-1",
+      "Networks": "klm3-warehouse",
+      "Ports": "127.0.0.1:9870->9870/tcp",
+      "Project": "klm3",
+      "Publishers": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 9870,
+          "PublishedPort": 9870,
+          "Protocol": "tcp"
+        }
+      ],
+      "RunningFor": "3 minutes ago",
+      "Service": "namenode",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up About a minute"
+    },
+    {
+      "Command": "\"/opt/project/infra/…\"",
+      "CreatedAt": "2026-11-12 13:36:22 +0800 CST",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "",
+      "ID": "741f6d04b0f6",
+      "Image": "klm3-runtime:v1",
+      "Labels": "com.docker.compose.depends_on=datanode:service_started:false,metastore:service_started:false,com.docker.compose.oneoff=False,com.docker.compose.project=klm3,com.docker.compose.project.config_files=/Users/baakarshan/Developer/products/kuailive-m3-warehouse/compose.yaml,com.docker.compose.project.working_dir=/Users/baakarshan/Developer/products/kuailive-m3-warehouse,com.docker.compose.version=5.5.0,com.docker.compose.config-hash=ff06b16aa4cc4ee3ac45aa645bcacd8b1cabbf2b8e55364fccc9a04901068ee0,com.docker.compose.container-number=1,com.docker.compose.image=sha256:048343671c2053692f0db14d5755a771ff8d69ad33aeb142458c3f22d574dcfe,com.docker.compose.service=spark",
+      "LocalVolumes": "0",
+      "Mounts": "/Users/baakars…",
+      "Name": "klm3-spark-1",
+      "Names": "klm3-spark-1",
+      "Networks": "klm3-warehouse",
+      "Ports": "127.0.0.1:4040->4040/tcp",
+      "Project": "klm3",
+      "Publishers": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 4040,
+          "PublishedPort": 4040,
+          "Protocol": "tcp"
+        }
+      ],
+      "RunningFor": "3 minutes ago",
+      "Service": "spark",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up 3 minutes"
+    }
+  ],
+  "runtime_image": "sha256:c865d25d472359481aa2263d677a188fa9dff0e045875a1d77f808d448a31fff",
+  "mysql_image": "arm64 [\"mysql@sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902\"]"
+}

@@ -1,0 +1,8 @@
+{
+  "rows": 6564013,
+  "unique_live_ids": 6564013,
+  "source_timestamp_type": "timestamp_ntz",
+  "source_time": "2026-03-19 06:39:26.822000",
+  "converted_time": "2026-03-19 06:39:26.822000",
+  "passed": true
+}

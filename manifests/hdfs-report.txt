@@ -1,0 +1,43 @@
+2026-11-12 05:30:50,604 WARN  [main] util.NativeCodeLoader (NativeCodeLoader.java:<clinit>(60)) - Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Configured Capacity: 994610155520 (926.30 GB)
+Present Capacity: 326333413008 (303.92 GB)
+DFS Remaining: 323412217856 (301.20 GB)
+DFS Used: 2921195152 (2.72 GB)
+DFS Used%: 0.90%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 192.168.107.3:9866 (klm3-datanode-1.klm3_warehouse)
+Hostname: datanode
+Decommission Status : Normal
+Configured Capacity: 994610155520 (926.30 GB)
+DFS Used: 2921195152 (2.72 GB)
+Non DFS Used: 668276742512 (622.38 GB)
+DFS Remaining: 323412217856 (301.20 GB)
+DFS Used%: 0.29%
+DFS Remaining%: 32.52%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Thu Nov 12 05:30:48 UTC 2026
+Last Block Report: Thu Nov 12 05:29:00 UTC 2026
+Num of Blocks: 108
+
+

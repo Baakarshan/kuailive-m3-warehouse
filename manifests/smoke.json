@@ -1,0 +1,7 @@
+{
+  "spark": "3.5.8",
+  "rows": 1,
+  "hdfs_write": true,
+  "hive_catalog": true,
+  "partition_overwrite": true
+}

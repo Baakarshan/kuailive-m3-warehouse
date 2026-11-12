@@ -1,0 +1,15 @@
+{
+  "test": "window_boundaries",
+  "passed": true,
+  "cases": [
+    "same_time_excluded",
+    "24h_inclusive",
+    "7d_inclusive",
+    "outside_window",
+    "different_author",
+    "different_user",
+    "first_subsequent_view",
+    "censoring",
+    "zero_denominator"
+  ]
+}

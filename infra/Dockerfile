@@ -9,4 +9,5 @@ COPY data/downloads/spark-3.5.8-bin-hadoop3.tgz /tmp/spark.tgz
 COPY data/downloads/apache-hive-3.1.3-bin.tar.gz /tmp/hive.tar.gz
 RUN mkdir /opt/hadoop /opt/spark /opt/hive && tar xf /tmp/hadoop.tar.gz -C /opt/hadoop --strip-components=1 && tar xf /tmp/spark.tgz -C /opt/spark --strip-components=1 && tar xf /tmp/hive.tar.gz -C /opt/hive --strip-components=1 && rm /tmp/hadoop.tar.gz /tmp/spark.tgz /tmp/hive.tar.gz
 COPY data/downloads/mysql-connector-j-8.4.0.jar /opt/hive/lib/
+RUN cp /opt/spark/jars/commons-collections-3.2.2.jar /opt/hive/lib/
 WORKDIR /opt/project

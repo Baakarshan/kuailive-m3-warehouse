@@ -1,0 +1,65 @@
+[
+  {
+    "file": "photo_id_set.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6741159,
+    "parts": 4,
+    "schema": "photo_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 4.07
+  },
+  {
+    "file": "live_share.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 221334,
+    "parts": 1,
+    "schema": "user_id: string\nlive_id: string\nauthor_id: string\nshare_timestamp: string\nis_share_success: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 0.3
+  },
+  {
+    "file": "live_room_meta.parquet",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6564013,
+    "parts": 51,
+    "schema": "author_id: int64\nlive_id: int64\nlive_name: string\nstart_timestamp: timestamp[us]\nend_timestamp: timestamp[us]\nlive_duration: double\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 940",
+    "parse_failures": 0,
+    "seconds": 5.44
+  },
+  {
+    "file": "live_questionnaire.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 25403,
+    "parts": 1,
+    "schema": "author_id: string\nlive_stream_id: string\nuser_id: string\nselect_option: string\nsecond_select_option: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 0.15
+  },
+  {
+    "file": "live_room_set.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 6564013,
+    "parts": 4,
+    "schema": "live_id: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 3.99
+  },
+  {
+    "file": "live_comment.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 8281923,
+    "parts": 30,
+    "schema": "live_stream_id: string\nuser_id: string\nauthor_id: string\ncontent: string\ncomment_ts: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 6.65
+  },
+  {
+    "file": "author_profile.csv",
+    "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+    "rows": 2184047,
+    "parts": 4,
+    "schema": "author_id: string\nis_photo_author: string\nis_live_author: string\ngender: string\nage_segment: string\nfans_user_num: string\nsource_record_id: string\nsource_locator: string\nsource_file: string\nsource_revision: string",
+    "parse_failures": 0,
+    "seconds": 2.16
+  }
+]

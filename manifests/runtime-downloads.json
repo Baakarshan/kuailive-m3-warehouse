@@ -1,0 +1,26 @@
+[
+  {
+    "file": "hadoop-3.4.2.tar.gz",
+    "url": "https://archive.apache.org/dist/hadoop/common/hadoop-3.4.2/hadoop-3.4.2.tar.gz",
+    "sha256": "fe5cb5b4fd4fd0f8dad3a96eb2fdac077a619d74c018bc358ff5608815a2d40a",
+    "bytes": 1065831750
+  },
+  {
+    "file": "spark-3.5.8-bin-hadoop3.tgz",
+    "url": "https://archive.apache.org/dist/spark/spark-3.5.8/spark-3.5.8-bin-hadoop3.tgz",
+    "sha256": "24c24fec87ab3e1187bba320844f283ceff6036efd8108d3ae17d6911e3f6895",
+    "bytes": 401378872
+  },
+  {
+    "file": "apache-hive-3.1.3-bin.tar.gz",
+    "url": "https://archive.apache.org/dist/hive/hive-3.1.3/apache-hive-3.1.3-bin.tar.gz",
+    "sha256": "0c9b6a6359a7341b6029cc9347435ee7b379f93846f779d710b13f795b54bb16",
+    "bytes": 326940667
+  },
+  {
+    "file": "mysql-connector-j-8.4.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.4.0/mysql-connector-j-8.4.0.jar",
+    "sha256": "d77962877d010777cff997015da90ee689f0f4bb76848340e1488f2b83332af5",
+    "bytes": 2533399
+  }
+]

@@ -17,6 +17,17 @@ s=pathlib.Path('/opt/project/infra/hive/hive-site.xml').read_text().replace('ENV
 pathlib.Path('/tmp/hiveconf/hive-site.xml').write_text(s)
 PY
   export HIVE_CONF_DIR=/tmp/hiveconf
+  python3 - <<'READY'
+import socket,time
+for _ in range(60):
+    try:
+        with socket.create_connection(("mysql",3306),timeout=2):
+            break
+    except OSError:
+        time.sleep(2)
+else:
+    raise RuntimeError("MySQL 3306 未就绪")
+READY
   if ! /opt/hive/bin/schematool -dbType mysql -info; then /opt/hive/bin/schematool -dbType mysql -initSchema; fi
   exec /opt/hive/bin/hive --service metastore ;;
 spark) exec sleep infinity ;;

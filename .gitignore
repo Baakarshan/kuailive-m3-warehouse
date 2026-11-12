@@ -6,3 +6,6 @@ __pycache__/
 data/
 logs/
 .DS_Store
+
+.ruff_cache/
+spark-warehouse/
