@@ -1,0 +1,12 @@
+{
+  "profile": "dev",
+  "layout": "slides",
+  "version": "20261112T064849Z-8a7cd5",
+  "output": "artifacts/figures/dev/slides",
+  "figures": [
+    "daily-activity",
+    "hourly-activity",
+    "creator-ranking",
+    "cross-domain-followup"
+  ]
+}

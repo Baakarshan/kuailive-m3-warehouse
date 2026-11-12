@@ -13,3 +13,6 @@ spark-warehouse/
 .build/
 
 .chart-data-*/
+
+deliverables/*.zip
+deliverables/交付校验清单.json

@@ -6,10 +6,12 @@ from pathlib import Path
 
 import requests
 
-R = Path("/Users/baakarshan/Developer/products/kuailive-m3-warehouse")
+R = Path(__file__).resolve().parents[1]
 spec = json.loads((R / "config/source-manifest.json").read_text())
 rev = spec["revision"]
 folder = R / "data/raw" / rev
+folder.mkdir(parents=True, exist_ok=True)
+(R / "manifests").mkdir(exist_ok=True)
 pending = [f for f in spec["files"] if not (folder / f["path"]).exists()]
 tasks = []
 for f in pending:
@@ -84,6 +86,9 @@ def assemble(f):
 
 
 remaining = {f["path"]: sum(1 for t in tasks if t[0] is f) for f in pending}
+for f in pending:
+    if remaining[f["path"]] == 0:
+        assemble(f)
 with ThreadPoolExecutor(max_workers=24) as pool:
     futures = [pool.submit(fetch, t) for t in tasks]
     for fut in as_completed(futures):

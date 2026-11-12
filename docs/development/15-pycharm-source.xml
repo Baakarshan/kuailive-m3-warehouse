@@ -1,0 +1,4 @@
+<h1>补齐 PyCharm 的 Spark 代码解析</h1>
+<p>PyCharm 使用项目 Python 3.11 解释器，从已经校验的 Spark 3.5.8 发行包提取 PySpark 和 Py4J 库，编辑器可以解析容器任务中的导入和类型。Python 导入验证得到 PySpark 3.5.8、Py4J 0.10.9.7，业务加工继续通过容器入口执行。发布函数先检查阻断规则，再导出展示快照，最后切换 current.json。</p>
+<p>提交 a376194。配置脚本为 bin/configure_ide.py，代码截图保存在 artifacts/screenshots/13-pycharm-publication-code.png。上一项展示筛选和 Spark 操作证据对应提交 3b0113e。</p>
+<img path="@artifacts/screenshots/13-pycharm-publication-code.png" width="1600"/>
