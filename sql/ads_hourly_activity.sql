@@ -1,4 +1,4 @@
-CREATE TABLE spark_catalog.klm3_dev_ads.ads_hourly_activity (
+CREATE TABLE spark_catalog.klm3_full_ads.ads_hourly_activity (
   event_hour INT COMMENT 'event_hour',
   domain STRING COMMENT 'domain',
   view_count BIGINT COMMENT 'view_count',
@@ -11,7 +11,7 @@ CREATE TABLE spark_catalog.klm3_dev_ads.ads_hourly_activity (
   event_date DATE)
 USING PARQUET
 PARTITIONED BY (event_date)
-LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/ads/ads_hourly_activity/versions/20261112T063319Z-a468cb'
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/full/ads/ads_hourly_activity/versions/20261112T065055Z-dc613c'
 TBLPROPERTIES (
   'bucketing_version' = '2')
 ;

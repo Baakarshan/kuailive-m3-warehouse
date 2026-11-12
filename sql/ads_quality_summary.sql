@@ -1,13 +1,13 @@
-CREATE TABLE spark_catalog.klm3_dev_ads.ads_quality_summary (
-  table_name STRING COMMENT 'table_name',
-  rule STRING COMMENT 'rule',
+CREATE TABLE spark_catalog.klm3_full_ads.ads_quality_summary (
   actual STRING COMMENT 'actual',
   blocking BOOLEAN COMMENT 'blocking',
   expected STRING COMMENT 'expected',
   passed BOOLEAN COMMENT 'passed',
-  run_id STRING COMMENT '????')
+  rule STRING COMMENT 'rule',
+  run_id STRING COMMENT '????',
+  table_name STRING COMMENT 'table_name')
 USING PARQUET
-LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/ads/ads_quality_summary/versions/20261112T064849Z-8a7cd5'
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/full/ads/ads_quality_summary/versions/20261112T065055Z-dc613c'
 TBLPROPERTIES (
   'bucketing_version' = '2')
 ;

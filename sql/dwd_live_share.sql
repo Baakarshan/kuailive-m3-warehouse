@@ -1,4 +1,4 @@
-CREATE TABLE spark_catalog.klm3_dev_dwd.dwd_live_share (
+CREATE TABLE spark_catalog.klm3_full_dwd.dwd_live_share (
   user_id BIGINT COMMENT '????',
   live_id BIGINT COMMENT '??????',
   author_id BIGINT COMMENT '????',
@@ -18,7 +18,7 @@ CREATE TABLE spark_catalog.klm3_dev_dwd.dwd_live_share (
   event_date DATE)
 USING PARQUET
 PARTITIONED BY (event_date)
-LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/dwd/dwd_live_share/versions/20261112T063319Z-a468cb'
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/full/dwd/dwd_live_share/versions/20261112T065055Z-dc613c'
 TBLPROPERTIES (
   'bucketing_version' = '2')
 ;

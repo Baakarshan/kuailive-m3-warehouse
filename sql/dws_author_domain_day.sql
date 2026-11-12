@@ -1,4 +1,4 @@
-CREATE TABLE spark_catalog.klm3_dev_dws.dws_author_domain_day (
+CREATE TABLE spark_catalog.klm3_full_dws.dws_author_domain_day (
   domain STRING COMMENT 'domain',
   author_id BIGINT COMMENT '???????? ID?',
   view_count BIGINT COMMENT 'view_count',
@@ -11,7 +11,7 @@ CREATE TABLE spark_catalog.klm3_dev_dws.dws_author_domain_day (
   stat_date DATE)
 USING PARQUET
 PARTITIONED BY (stat_date)
-LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/dws/dws_author_domain_day/versions/20261112T063319Z-a468cb'
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/full/dws/dws_author_domain_day/versions/20261112T065055Z-dc613c'
 TBLPROPERTIES (
   'bucketing_version' = '2')
 ;

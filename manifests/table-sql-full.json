@@ -1,0 +1,232 @@
+[
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_author_profile",
+    "file": "sql/ods_author_profile.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_comment",
+    "file": "sql/ods_live_comment.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_interaction",
+    "file": "sql/ods_live_interaction.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_like",
+    "file": "sql/ods_live_like.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_questionnaire",
+    "file": "sql/ods_live_questionnaire.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_room_meta",
+    "file": "sql/ods_live_room_meta.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_room_set",
+    "file": "sql/ods_live_room_set.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_share",
+    "file": "sql/ods_live_share.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_live_show",
+    "file": "sql/ods_live_show.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_photo_id_set",
+    "file": "sql/ods_photo_id_set.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_photo_interaction",
+    "file": "sql/ods_photo_interaction.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_photo_meta",
+    "file": "sql/ods_photo_meta.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_photo_play",
+    "file": "sql/ods_photo_play.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_photo_tag",
+    "file": "sql/ods_photo_tag.sql"
+  },
+  {
+    "database": "klm3_full_ods",
+    "table": "ods_user_id_set",
+    "file": "sql/ods_user_id_set.sql"
+  },
+  {
+    "database": "klm3_full_dim",
+    "table": "bridge_photo_category",
+    "file": "sql/bridge_photo_category.sql"
+  },
+  {
+    "database": "klm3_full_dim",
+    "table": "dim_author",
+    "file": "sql/dim_author.sql"
+  },
+  {
+    "database": "klm3_full_dim",
+    "table": "dim_category",
+    "file": "sql/dim_category.sql"
+  },
+  {
+    "database": "klm3_full_dim",
+    "table": "dim_date",
+    "file": "sql/dim_date.sql"
+  },
+  {
+    "database": "klm3_full_dim",
+    "table": "dim_live_room",
+    "file": "sql/dim_live_room.sql"
+  },
+  {
+    "database": "klm3_full_dim",
+    "table": "dim_photo",
+    "file": "sql/dim_photo.sql"
+  },
+  {
+    "database": "klm3_full_dim",
+    "table": "dim_user",
+    "file": "sql/dim_user.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_live_comment",
+    "file": "sql/dwd_live_comment.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_live_exposure",
+    "file": "sql/dwd_live_exposure.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_live_like",
+    "file": "sql/dwd_live_like.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_live_questionnaire",
+    "file": "sql/dwd_live_questionnaire.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_live_share",
+    "file": "sql/dwd_live_share.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_live_view",
+    "file": "sql/dwd_live_view.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_photo_interaction_source",
+    "file": "sql/dwd_photo_interaction_source.sql"
+  },
+  {
+    "database": "klm3_full_dwd",
+    "table": "dwd_photo_play",
+    "file": "sql/dwd_photo_play.sql"
+  },
+  {
+    "database": "klm3_full_dws",
+    "table": "dws_author_domain_day",
+    "file": "sql/dws_author_domain_day.sql"
+  },
+  {
+    "database": "klm3_full_dws",
+    "table": "dws_category_day",
+    "file": "sql/dws_category_day.sql"
+  },
+  {
+    "database": "klm3_full_dws",
+    "table": "dws_domain_day",
+    "file": "sql/dws_domain_day.sql"
+  },
+  {
+    "database": "klm3_full_dws",
+    "table": "dws_live_room_day",
+    "file": "sql/dws_live_room_day.sql"
+  },
+  {
+    "database": "klm3_full_dws",
+    "table": "dws_photo_day",
+    "file": "sql/dws_photo_day.sql"
+  },
+  {
+    "database": "klm3_full_dws",
+    "table": "dws_user_domain_day",
+    "file": "sql/dws_user_domain_day.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_category_rank",
+    "file": "sql/ads_category_rank.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_creator_rank",
+    "file": "sql/ads_creator_rank.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_cross_domain_followup_day",
+    "file": "sql/ads_cross_domain_followup_day.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_cross_domain_period",
+    "file": "sql/ads_cross_domain_period.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_followup_lag_hist",
+    "file": "sql/ads_followup_lag_hist.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_hourly_activity",
+    "file": "sql/ads_hourly_activity.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_overview_day",
+    "file": "sql/ads_overview_day.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_quality_summary",
+    "file": "sql/ads_quality_summary.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_watch_distribution",
+    "file": "sql/ads_watch_distribution.sql"
+  },
+  {
+    "database": "klm3_full_ads",
+    "table": "ads_watch_quantiles",
+    "file": "sql/ads_watch_quantiles.sql"
+  }
+]

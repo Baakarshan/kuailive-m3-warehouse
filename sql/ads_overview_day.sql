@@ -1,4 +1,4 @@
-CREATE TABLE spark_catalog.klm3_dev_ads.ads_overview_day (
+CREATE TABLE spark_catalog.klm3_full_ads.ads_overview_day (
   domain STRING COMMENT 'domain',
   view_count BIGINT COMMENT 'view_count',
   viewer_count BIGINT COMMENT 'viewer_count',
@@ -10,7 +10,7 @@ CREATE TABLE spark_catalog.klm3_dev_ads.ads_overview_day (
   stat_date DATE)
 USING PARQUET
 PARTITIONED BY (stat_date)
-LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/ads/ads_overview_day/versions/20261112T063319Z-a468cb'
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/full/ads/ads_overview_day/versions/20261112T065055Z-dc613c'
 TBLPROPERTIES (
   'bucketing_version' = '2')
 ;

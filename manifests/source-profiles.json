@@ -1094,12 +1094,12 @@
     "analysis_start": "2026-03-04",
     "analysis_end": "2026-03-31"
   },
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
   "time_config": {
     "naive_source_timezone": "UTC",
     "business_timezone": "Asia/Shanghai",
     "full_partition_mismatch": 0,
     "coverage_start": "2026-03-04",
     "coverage_end_exclusive": "2026-04-01"
-  },
-  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30"
+  }
 }

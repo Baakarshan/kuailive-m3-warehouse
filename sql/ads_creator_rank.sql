@@ -1,4 +1,4 @@
-CREATE TABLE spark_catalog.klm3_dev_ads.ads_creator_rank (
+CREATE TABLE spark_catalog.klm3_full_ads.ads_creator_rank (
   period_id STRING COMMENT 'period_id',
   domain STRING COMMENT 'domain',
   author_id BIGINT COMMENT '???????? ID?',
@@ -10,7 +10,7 @@ CREATE TABLE spark_catalog.klm3_dev_ads.ads_creator_rank (
   interaction_view_count BIGINT COMMENT 'interaction_view_count',
   interaction_valid_view_count BIGINT COMMENT 'interaction_valid_view_count')
 USING PARQUET
-LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/ads/ads_creator_rank/versions/20261112T063319Z-a468cb'
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/full/ads/ads_creator_rank/versions/20261112T065055Z-dc613c'
 TBLPROPERTIES (
   'bucketing_version' = '2')
 ;

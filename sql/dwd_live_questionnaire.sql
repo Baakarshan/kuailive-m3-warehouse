@@ -1,7 +1,7 @@
-CREATE TABLE spark_catalog.klm3_dev_dwd.dwd_live_questionnaire (
+CREATE TABLE spark_catalog.klm3_full_dwd.dwd_live_questionnaire (
   live_id BIGINT COMMENT '??????',
-  user_id BIGINT COMMENT '?????',
   author_id BIGINT COMMENT '????',
+  user_id BIGINT COMMENT '?????',
   select_option_raw STRING COMMENT '???????',
   second_select_option_raw STRING COMMENT '???????',
   source_record_id STRING COMMENT '??????',
@@ -20,7 +20,7 @@ CREATE TABLE spark_catalog.klm3_dev_dwd.dwd_live_questionnaire (
   ingest_batch STRING)
 USING PARQUET
 PARTITIONED BY (ingest_batch)
-LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/dev/dwd/dwd_live_questionnaire/versions/20261112T063319Z-a468cb'
+LOCATION 'hdfs://namenode:8020/warehouse/kuailive_m3/full/dwd/dwd_live_questionnaire/versions/20261112T065055Z-dc613c'
 TBLPROPERTIES (
   'bucketing_version' = '2')
 ;
