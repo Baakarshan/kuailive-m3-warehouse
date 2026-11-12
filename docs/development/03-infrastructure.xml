@@ -1,0 +1,1 @@
+<h1>配置 ARM64 服务与来源追踪</h1><p>完成 HDFS、Metastore、MySQL 和 Spark 的 Compose 配置，各服务使用独立持久化目录与项目网络。控制台仅绑定本机地址。OrbStack 内存预算调整为 24 GiB，Java 8、Java 11、Python 3.11 的 ARM64 官方基础镜像已下载并保存摘要。提交：7e25841。</p><p>Docker Hub 直连出现超时，使用本机现有 7897 代理后完成下载。原始数据固定到已确认的源版本，下载程序支持断点续传和 SHA-256 校验。ODS 流式转换为 Parquet，记录 CSV 解析记录序号及 Parquet 行组、行偏移，供后续重跑和来源对账使用。</p>

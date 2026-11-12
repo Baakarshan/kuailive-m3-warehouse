@@ -1,0 +1,64 @@
+"""读取同一发布版本的 ADS 快照，展示公开样本内的运营分析。"""
+from pathlib import Path
+import json
+import pandas as pd
+import plotly.express as px
+import streamlit as st
+R=Path(__file__).resolve().parents[1];COLORS={'photo':'#3274A1','live':'#D9824B'};PURPLE='#8172B3'
+st.set_page_config(page_title='短视频与直播行为分析',page_icon='📊',layout='wide')
+st.markdown('''<style>.stApp{background:#fff} h1,h2,h3{color:#243447} [data-testid="stMetric"]{background:#f6f8fb;border-top:3px solid #8172B3;padding:16px;border-radius:5px} </style>''',unsafe_allow_html=True)
+st.title('短视频与直播用户行为分析')
+profile=st.sidebar.selectbox('数据范围',['full','dev'],format_func=lambda x:'完整公开样本' if x=='full' else '固定 10% 用户')
+pointer=R/'data/publish'/profile/'current.json'
+if not pointer.exists():st.info('该范围的统计结果尚未发布。完成加工与验收后即可查看。');st.stop()
+version=json.loads(pointer.read_text())['version'];base=pointer.parent/version;manifest=json.loads((base/'manifest.json').read_text())
+st.caption(f'KuaiLive-M3 公开样本  |  发布版本 {version}  |  数据源 {manifest["source_revision"][:12]}')
+@st.cache_data
+def load(version,profile,name):return pd.read_parquet(R/'data/publish'/profile/version/(name+'.parquet'))
+def table(name):return load(version,profile,name)
+def chart(fig):
+ fig.update_layout(template='plotly_white',font=dict(family='PingFang SC, Microsoft YaHei, sans-serif',size=15),margin=dict(l=25,r=25,t=50,b=35),legend_title_text='内容类型');st.plotly_chart(fig,width='stretch')
+page=st.sidebar.radio('分析主题',['整体概况','用户行为','内容与创作者','跨域行为','数据质量'])
+overview=table('ads_overview_day');overview['stat_date']=pd.to_datetime(overview.stat_date)
+periods=sorted(table('ads_cross_domain_period').period_id.unique());kinds={'完整区间':'all','单日':'day','自然周':'week'};kind=st.sidebar.selectbox('统计周期',list(kinds));choices=[x for x in periods if x.startswith(kinds[kind]+':')];period=st.sidebar.selectbox('日期范围',choices,format_func=lambda x:' 至 '.join(x.split(':')[1:]));_,lo,hi=period.split(':');q=overview[overview.stat_date.between(lo,hi)];st.sidebar.caption('人数按所选周期重新去重；观察不足单独展示。')
+def download(df,name):st.download_button('下载当前结果',df.to_csv(index=False).encode('utf-8-sig'),name+'.csv','text/csv')
+if page=='整体概况':
+ overlap=table('ads_cross_domain_period');u=overlap[(overlap.period_id==period)&(overlap.entity=='user_id')].iloc[0]
+ c=st.columns(4);c[0].metric('活跃用户',f'{int(u.union_count):,}');c[1].metric('观看次数',f'{int(q.view_count.sum()):,}');c[2].metric('观看时长（小时）',f'{q.watch_ms.sum()/3600000:,.1f}');c[3].metric('两域共同用户',f'{int(u.intersection_count):,}')
+ chart(px.line(q,x='stat_date',y='viewer_count',color='domain',color_discrete_map=COLORS,markers=True,title='两域每日活跃用户',labels={'stat_date':'日期','viewer_count':'用户数','domain':'内容类型'}))
+ c=st.columns(2)
+ with c[0]:chart(px.line(q,x='stat_date',y='view_count',color='domain',color_discrete_map=COLORS,title='每日观看次数',labels={'stat_date':'日期','view_count':'次数'}))
+ with c[1]:chart(px.line(q.assign(hours=q.watch_ms/3600000),x='stat_date',y='hours',color='domain',color_discrete_map=COLORS,title='每日观看总时长',labels={'stat_date':'日期','hours':'小时'}))
+ download(q,'整体概况')
+elif page=='用户行为':
+ hourly=table('ads_hourly_activity');hourly['event_date']=pd.to_datetime(hourly.event_date);hourly=hourly[hourly.event_date.between(lo,hi)];hourly['weekday']=hourly.event_date.dt.dayofweek
+ for domain,label in [('photo','短视频'),('live','直播')]:
+  h=hourly[hourly.domain==domain];grid=h.pivot_table(index='weekday',columns='event_hour',values='view_count',aggfunc='mean').reindex(index=range(7),columns=range(24),fill_value=0)
+  chart(px.imshow(grid,aspect='auto',color_continuous_scale=['#f3f5fa',COLORS[domain]],title=label+'星期与小时平均观看次数',labels=dict(x='小时',y='星期（0 为周一）',color='平均次数')))
+ distpath=base/'ads_watch_distribution.parquet'
+ if distpath.exists():
+  d=pd.read_parquet(distpath);d=d[d.period_id==period];chart(px.bar(d,x='bucket',y='view_count',color='domain',barmode='group',color_discrete_map=COLORS,title='观看时长分布',labels={'bucket':'观看时长','view_count':'次数'}))
+ qtable=table('ads_watch_quantiles');qtable=qtable[qtable.period_id==period].copy();st.subheader('观看时长分位数');st.dataframe(qtable,width='stretch');download(hourly,'观看时段')
+elif page=='内容与创作者':
+ creators=table('ads_creator_rank');creators=creators[creators.period_id==period].copy();creators['互动观看比例']=creators.interaction_view_count.div(creators.interaction_valid_view_count.replace(0,float('nan')))
+ domain=st.selectbox('内容类型',['photo','live'],format_func=lambda x:'短视频' if x=='photo' else '直播');c=creators[creators.domain==domain];top=c.nlargest(20,'view_count').sort_values('view_count');top['author_id']=top.author_id.astype(str)
+ chart(px.bar(top,x='view_count',y='author_id',orientation='h',title='创作者观看次数排行',color_discrete_sequence=[COLORS[domain]],labels={'view_count':'次数','author_id':'创作者编号'}))
+ if domain=='live':
+  eligible=c[(c.interaction_valid_view_count>=30)&c['互动观看比例'].notna()];chart(px.scatter(eligible,x='viewer_count',y='互动观看比例',hover_data=['author_id','view_count'],title='创作者观众规模与互动',color_discrete_sequence=[COLORS[domain]],labels={'viewer_count':'去重观众数'}))
+ else:
+  ranks=table('ads_category_rank');level=st.selectbox('类别层级',[1,2,3,4]);ranks=ranks[(ranks.period_id==period)&(ranks.level==level)];top=ranks.nlargest(15,'view_count').sort_values('view_count');chart(px.bar(top,x='view_count',y='category_path',orientation='h',title='类别观看次数排行',color_discrete_sequence=[COLORS['photo']],labels={'view_count':'次数','category_path':'类别路径'}))
+ st.caption('页面提供每个周期观看次数前 5,000 名创作者，完整结果保存在数仓。');st.dataframe(c,width='stretch');download(c,'创作者表现')
+elif page=='跨域行为':
+ overlap=table('ads_cross_domain_period');overlap=overlap[overlap.period_id==period]
+ for entity,label in [('user_id','用户'),('author_id','创作者')]:
+  row=overlap[overlap.entity==entity].iloc[0];c=st.columns(4);c[0].metric('短视频'+label,f'{int(row.photo_count):,}');c[1].metric('直播'+label,f'{int(row.live_count):,}');c[2].metric('共同'+label,f'{int(row.intersection_count):,}');c[3].metric(label+'重合比例',f'{row.intersection_count/row.union_count:.2%}' if row.union_count else '无记录')
+ follow=table('ads_cross_domain_followup_day');follow['anchor_date']=pd.to_datetime(follow.anchor_date);follow=follow[follow.anchor_date.between(lo,hi)]
+ total=follow.groupby('window_hours')[['eligible_anchor_count','matched_anchor_count','censored_anchor_count']].sum();c=st.columns(2)
+ for col,hours in zip(c,[24,168]):
+  if hours in total.index:
+   row=total.loc[hours];col.metric('24 小时后续观看比例' if hours==24 else '7 天后续观看比例',f'{row.matched_anchor_count/row.eligible_anchor_count:.2%}' if row.eligible_anchor_count else '无可观察记录');col.caption(f'完整观察 {int(row.eligible_anchor_count):,}  匹配 {int(row.matched_anchor_count):,}  观察不足 {int(row.censored_anchor_count):,}')
+ chart(px.line(follow,x='anchor_date',y='followup_ratio',color='window_hours',markers=True,title='每日短视频起点的后续直播观看比例',labels={'anchor_date':'起点日期','followup_ratio':'比例','window_hours':'窗口（小时）'}))
+ hist=table('ads_followup_lag_hist');hist['anchor_date']=pd.to_datetime(hist.anchor_date);hist=hist[hist.anchor_date.between(lo,hi)];hist=hist.groupby(['window_hours','lag_bucket'],as_index=False)['count'].sum();chart(px.bar(hist,x='lag_bucket',y='count',color='window_hours',barmode='group',title='首次后续直播观看间隔',labels={'lag_bucket':'间隔','count':'起点数'}));download(follow,'后续直播观看')
+else:
+ quality=table('ads_quality_summary');st.metric('阻断检查失败数',len(quality[(quality.blocking)&(~quality.passed)]));st.dataframe(quality,width='stretch');download(quality,'数据质量检查')
+ with st.expander('发布版本'):st.json(manifest)

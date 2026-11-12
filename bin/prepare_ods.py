@@ -19,6 +19,8 @@ for f in spec['files']:
   global count,part,schema
   t=pa.Table.from_batches([batch]) if isinstance(batch,pa.RecordBatch) else batch
   length=len(t)
+  for i,field in enumerate(t.schema):
+   if pa.types.is_timestamp(field.type) and field.type.unit=='ns':t=t.set_column(i,field.name,t.column(i).cast(pa.timestamp('us',tz=field.type.tz)))
   ids=[hashlib.sha256(f'{rev}|{name}|{x}'.encode()).hexdigest() for x in locator]
   for key,val in [('source_record_id',ids),('source_locator',locator),('source_file',[name]*length),('source_revision',[rev]*length)]:t=t.append_column(key,pa.array(val,pa.string()))
   pq.write_table(t,out/f'part-{part:06d}.parquet',compression='snappy');part+=1;count+=length;schema=str(t.schema)

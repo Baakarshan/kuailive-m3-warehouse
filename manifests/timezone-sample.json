@@ -1,0 +1,12 @@
+{
+  "source_file": "live_interaction.csv",
+  "sample_rows": 200000,
+  "sample_rule": "first 200000 parsed records",
+  "partition_matches": {
+    "-8": 0.412255,
+    "0": 0.697115,
+    "8": 1.0
+  },
+  "interpretation": "timezone-free source values use UTC; business dates use Asia/Shanghai",
+  "full_check": "pending"
+}

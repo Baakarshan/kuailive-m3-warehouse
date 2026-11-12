@@ -14,5 +14,5 @@ def download(f):
   for chunk in iter(lambda:fh.read(8*1024*1024),b''):h.update(chunk)
  actual=h.hexdigest();assert not expected or expected==actual,(name,'checksum mismatch')
  result={'file':name,'bytes':dest.stat().st_size,'sha256':actual,'seconds':round(time.time()-start,2),'source_revision':spec['revision']};(R/'manifests'/f'download-{name}.json').write_text(json.dumps(result,indent=2));print(json.dumps(result),flush=True);return result
-with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:results=list(pool.map(download,spec['files']))
+with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:results=list(pool.map(download,spec['files']))
 (R/'manifests/downloads.json').write_text(json.dumps(results,indent=2));print('Verified',len(results),'files',sum(f['bytes'] for f in results),'bytes',flush=True)
