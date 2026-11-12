@@ -9,6 +9,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator, FuncFormatter
 import pandas as pd
 
 R = Path(__file__).resolve().parents[1]
@@ -134,7 +135,9 @@ for ax, domain in zip(axes, ["photo", "live"]):
         .sort_values("view_count")
     )
     ax.barh(q.author_id.astype(str), q.view_count, color=C[domain], height=0.6)
-    ax.set_xlabel("观看次数")
+    ax.xaxis.set_major_locator(MaxNLocator(nbins=4))
+    ax.xaxis.set_major_formatter(FuncFormatter(lambda value, pos: f"{value / 10000:g}"))
+    ax.set_xlabel("观看次数（万次）")
     ax.set_ylabel("创作者编号")
     ax.set_title(N[domain], loc="left")
     ax.grid(axis="x", color="#edf0f4")

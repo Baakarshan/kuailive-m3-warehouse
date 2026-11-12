@@ -1,0 +1,20 @@
+{
+  "report_pages": 17,
+  "presentation_slides": 23,
+  "review": "渲染后逐页检查，修正硬件图磁盘预留与排行刻度；修改页重新检查。",
+  "files": {
+    "deliverables/课程报告.docx": "446da6778f69505254433015f4a831ace19049296668f3aaa9f23a8860d60ded",
+    "deliverables/课程报告.pdf": "5fc376153cc36833ab00969991c55f08687c6d1cc0247f4b5db744ebce4199b1",
+    "deliverables/答辩汇报.pptx": "02be723a6401bc0d31e2512ffe8655052675eda56e5066028419dc07af89104b"
+  },
+  "recordings": [
+    {
+      "file": "deliverables/关键操作-分析展示.mp4",
+      "seconds": 271.12,
+      "frames_captured": 51
+    },
+    {
+      "file": "deliverables/关键操作-Spark执行.mp4"
+    }
+  ]
+}

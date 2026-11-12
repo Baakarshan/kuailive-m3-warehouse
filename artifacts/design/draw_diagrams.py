@@ -138,7 +138,7 @@ for i,(a,b,c) in enumerate([('HDFS','数据块',BLUE),('MySQL','元数据',PURPL
  xx=487+i*300;s.db(xx,733,125,74,c);s.t(xx+62,840,a,23,True,anchor='middle');s.t(xx+62,869,b,20,color=MUTED,anchor='middle')
 s.path('M290,687 C340,687 340,712 410,712 L1250,712',BLUE,2)
 for xx in [549,849,1149]:s.path(f'M{xx},712 L{xx},719',BLUE,1.8,True)
-s.t(49,859,'运行前保留至少 120 GiB 可用磁盘',19,color=MUTED)
+s.t(49,859,'全量重建预留 350 GB 可用磁盘',19,color=MUTED)
 s.save('hardware-deployment')
 # SQL RUNTIME: trace a real warehouse query through an operator tree into task partitions.
 s=S('Spark SQL 开发与运行机制',1060)

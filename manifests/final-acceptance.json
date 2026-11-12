@@ -1,0 +1,16 @@
+{
+  "version": "20261112T065055Z-dc613c",
+  "source_files": 15,
+  "source_rows": 388597366,
+  "tables": 46,
+  "fields": 461,
+  "quality_checks": 107,
+  "blocking_failures": 0,
+  "nonblocking_differences": 2,
+  "window_cases": 9,
+  "pages": 5,
+  "periods": 3,
+  "csv_exports": 5,
+  "baseline_revision": 112,
+  "passed": true
+}

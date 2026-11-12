@@ -1,0 +1,12 @@
+{
+  "profile": "full",
+  "layout": "report",
+  "version": "20261112T065055Z-dc613c",
+  "output": "artifacts/figures/full",
+  "figures": [
+    "daily-activity",
+    "hourly-activity",
+    "creator-ranking",
+    "cross-domain-followup"
+  ]
+}
