@@ -59,7 +59,8 @@ def chart(fig):
         margin={"l": 25, "r": 25, "t": 50, "b": 35},
         legend_title_text=legend_title,
     )
-    fig.update_xaxes(tickformat="%m-%d", selector={"type": "date"})
+    if fig.layout.xaxis.title.text in ["日期", "起点日期"]:
+        fig.update_xaxes(type="date", tickformat="%m-%d")
     if fig.layout.yaxis.title.text == "比例":
         fig.update_yaxes(tickformat=".1%")
     st.plotly_chart(fig, width="stretch")

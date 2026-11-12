@@ -11,3 +11,5 @@ logs/
 spark-warehouse/
 
 .build/
+
+.chart-data-*/

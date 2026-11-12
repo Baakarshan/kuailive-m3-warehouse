@@ -110,7 +110,7 @@ finish(f, "hourly-activity", "一周内的观看时段分布")
 d = load("ads_creator_rank")
 period = next(x for x in d.period_id if x.startswith("all:"))
 f, axes = plt.subplots(1, 2, figsize=(9.5, 7))
-f.subplots_adjust(left=0.12, right=0.94, top=0.83, bottom=0.13, wspace=0.5)
+f.subplots_adjust(left=0.17, right=0.94, top=0.83, bottom=0.15, wspace=0.9)
 for ax, domain in zip(axes, ["photo", "live"]):
     q = (
         d[(d.period_id == period) & (d.domain == domain)]
