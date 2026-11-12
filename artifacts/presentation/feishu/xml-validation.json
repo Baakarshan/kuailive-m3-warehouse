@@ -1,0 +1,250 @@
+{
+  "schema_version": "2.0",
+  "tool": "xml_lint",
+  "file": ".build/redesign/slides/feishu-readback.xml",
+  "slide_size": {
+    "width": 960,
+    "height": 540
+  },
+  "summary": {
+    "slide_count": 25,
+    "error_count": 0,
+    "warning_count": 0,
+    "info_count": 0,
+    "status": "passed",
+    "release_ready": true,
+    "screenshot_review_required": false
+  },
+  "document": {
+    "errors": [],
+    "warnings": [],
+    "infos": []
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "status": "passed",
+      "element_count": 6,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 2,
+      "status": "passed",
+      "element_count": 9,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 3,
+      "status": "passed",
+      "element_count": 3,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 4,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 5,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 6,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 7,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 8,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 9,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 10,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 11,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 12,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 13,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 14,
+      "status": "passed",
+      "element_count": 9,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 15,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 16,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 17,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 18,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 19,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 20,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 21,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 22,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 23,
+      "status": "passed",
+      "element_count": 5,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 24,
+      "status": "passed",
+      "element_count": 4,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    },
+    {
+      "slide_number": 25,
+      "status": "passed",
+      "element_count": 9,
+      "errors": [],
+      "warnings": [],
+      "infos": [],
+      "issues": []
+    }
+  ]
+}

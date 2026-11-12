@@ -142,7 +142,11 @@ mapping = {
     "live_share": "直播分享",
     "photo_interaction": "短视频汇总",
 }
-ss = [x for x in src if x["file"].split(".")[0] in mapping]
+ss = sorted(
+    [x for x in src if x["file"].split(".")[0] in mapping],
+    key=lambda x: x["rows"],
+    reverse=True,
+)
 chart(
     "6.系统实现",
     "6.2 数据来源",
@@ -416,10 +420,29 @@ def text(x, y, w, h, s, size=20, c="#243447", bold=False, align="left"):
 
 
 def chartxml(q):
+    # 飞书横条图按数组顺序自上而下排列，本地 PPT 按相反方向排列。
+    categories = q["categories"]
+    data_series = q["series"]
+    if q["type"] == "bar":
+        categories = list(reversed(categories))
+        data_series = [
+            {**series, "values": list(reversed(series["values"]))}
+            for series in data_series
+        ]
+    axis_max = ""
+    if q["type"] == "line" and q["unit"] == "万人":
+        axis_max = ' min="0" max="3"'
+    elif q["type"] == "line" and q["unit"] == "万次":
+        axis_max = ' min="0" max="500"'
+    elif len(categories) == 2 and categories == ["24小时", "7天"]:
+        axis_max = ' min="0" max="5"'
+    grid = '<chartGridLine color="rgb(235,239,244)"/>'
+    x_grid = grid if q["type"] == "bar" else ""
+    y_grid = "" if q["type"] == "bar" else grid
     col = "".join(f'<color value="{color(s["color"])}"/>' for s in q["series"])
     f = (
         '<chartField name="类别">'
-        + ",".join(e(str(x)) for x in q["categories"])
+        + ",".join(e(str(x)) for x in categories)
         + "</chartField>"
     )
     series = "".join(
@@ -428,10 +451,10 @@ def chartxml(q):
         + '">'
         + ",".join(str(v) for v in x["values"])
         + "</chartField>"
-        for x in q["series"]
+        for x in data_series
     )
     return (
-        f'<chart topLeftX="60" topLeftY="132" width="840" height="318"><chartPlotArea><chartPlot type="{q["type"]}"><chartExtra/></chartPlot><chartAxes><chartAxis type="x"><chartLabel fontSize="14"/></chartAxis><chartAxis type="y" position="left"><chartGridLine color="rgb(235,239,244)"/><chartLabel fontSize="14"/></chartAxis></chartAxes></chartPlotArea>'
+        f'<chart topLeftX="60" topLeftY="132" width="840" height="318"><chartPlotArea><chartPlot type="{q["type"]}"><chartExtra/></chartPlot><chartAxes><chartAxis type="x">{x_grid}<chartLabel fontSize="14"/></chartAxis><chartAxis type="y" position="left"{axis_max}>{y_grid}<chartLabel fontSize="14"/></chartAxis></chartAxes></chartPlotArea>'
         + (
             '<chartLegend position="top" fontSize="16"/>'
             if len(q["series"]) > 1

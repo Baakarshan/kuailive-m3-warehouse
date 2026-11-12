@@ -1,0 +1,173 @@
+{
+  "presentation": "VEaxsD0julT1v8dlXgXcZYJFneh",
+  "url": "https://bqjzl1v768o.feishu.cn/wiki/XmQ5w7Gtti84EnkgvGKc9Lyxncg",
+  "revision_id": 33,
+  "elements": {
+    "slide": 25,
+    "chart": 8,
+    "table": 6,
+    "img": 7
+  },
+  "xml_validation": {
+    "slide_count": 25,
+    "error_count": 0,
+    "warning_count": 0,
+    "info_count": 0,
+    "status": "passed",
+    "release_ready": true,
+    "screenshot_review_required": false
+  },
+  "visual_review": "逐页检查实际渲染，排行按降序排列，图表、表格与图片显示完整。",
+  "pages": [
+    {
+      "slide_number": 1,
+      "slide_id": "poo",
+      "path": "artifacts/presentation/feishu/page-01.jpg",
+      "sha256": "b9556b27ab8354dc8cef5944ea32aa22838047694b805473bbfc8f4b985a3dc5"
+    },
+    {
+      "slide_number": 2,
+      "slide_id": "poL",
+      "path": "artifacts/presentation/feishu/page-02.jpg",
+      "sha256": "43cbba1c5d0a133cda410870a14d519d1c94cfd9659b1a4973d9e346f57b982f"
+    },
+    {
+      "slide_number": 3,
+      "slide_id": "poS",
+      "path": "artifacts/presentation/feishu/page-03.jpg",
+      "sha256": "69fa3c72c36b0d8ffb09dcf1968fa2b012405dff186580ab501cc40364d9b9e7"
+    },
+    {
+      "slide_number": 4,
+      "slide_id": "pok",
+      "path": "artifacts/presentation/feishu/page-04.jpg",
+      "sha256": "568c9ca76d558aa6e1f87ae8799449bd7862659f2c3a0ab9da179f89874d80ed"
+    },
+    {
+      "slide_number": 5,
+      "slide_id": "poP",
+      "path": "artifacts/presentation/feishu/page-05.jpg",
+      "sha256": "5c4102fc55bf044235689c636b7733c08aec0cc98bee36339ed40c6738b15650"
+    },
+    {
+      "slide_number": 6,
+      "slide_id": "poC",
+      "path": "artifacts/presentation/feishu/page-06.jpg",
+      "sha256": "0eed25c0eb85c82fb6f4e48ed622f6ef4346f41e33c4b103da3531213bbba3ee"
+    },
+    {
+      "slide_number": 7,
+      "slide_id": "poA",
+      "path": "artifacts/presentation/feishu/page-07.jpg",
+      "sha256": "7ef237280a3828fd8c414670345a9a734794f39c3ded795b5916187d592e3a0a"
+    },
+    {
+      "slide_number": 8,
+      "slide_id": "pop",
+      "path": "artifacts/presentation/feishu/page-08.jpg",
+      "sha256": "8f430666ae2ed54544e7b40a9db7a8c599a852a10d2b7220c08c68bf8b3c6c86"
+    },
+    {
+      "slide_number": 9,
+      "slide_id": "pol",
+      "path": "artifacts/presentation/feishu/page-09.jpg",
+      "sha256": "7c0f749b77997fef6068d52039b4f0aa13e8d9dc0c3de17395a2618b17b1002b"
+    },
+    {
+      "slide_number": 10,
+      "slide_id": "pof",
+      "path": "artifacts/presentation/feishu/page-10.jpg",
+      "sha256": "26bd6d1f4850c8e2c1ec88207216417e1b1de483a547be3f1ea89a0a0e98cf61"
+    },
+    {
+      "slide_number": 11,
+      "slide_id": "poT",
+      "path": "artifacts/presentation/feishu/page-11.jpg",
+      "sha256": "3a5e239bb415e6c1b63fa4423925b02f1bef74028087cd7dafec680502e035ee"
+    },
+    {
+      "slide_number": 12,
+      "slide_id": "poi",
+      "path": "artifacts/presentation/feishu/page-12.jpg",
+      "sha256": "a9a534baae0ddee38aec2b69862a0524e91deb28dcd26b0ccbe36aaefeab9134"
+    },
+    {
+      "slide_number": 13,
+      "slide_id": "poW",
+      "path": "artifacts/presentation/feishu/page-13.jpg",
+      "sha256": "7f2afd39eb2e0abdfca986137bdc7730cafd13d10295a4a1e5c11801241de866"
+    },
+    {
+      "slide_number": 14,
+      "slide_id": "poJ",
+      "path": "artifacts/presentation/feishu/page-14.jpg",
+      "sha256": "12699e978b3738b084c59fb8feeb308c09c733414cee40d9197bab3fc235e6c3"
+    },
+    {
+      "slide_number": 15,
+      "slide_id": "poG",
+      "path": "artifacts/presentation/feishu/page-15.jpg",
+      "sha256": "a63447ed708cd7611136c234891a5c86fc79348affb20f4b455c15f8a8124207"
+    },
+    {
+      "slide_number": 16,
+      "slide_id": "poF",
+      "path": "artifacts/presentation/feishu/page-16.jpg",
+      "sha256": "14b45240198860c9a31b95d22966cc1dae69aab8670602ae2296181ea0bf1869"
+    },
+    {
+      "slide_number": 17,
+      "slide_id": "por",
+      "path": "artifacts/presentation/feishu/page-17.jpg",
+      "sha256": "58ef472347d4f7af6e4c8200fde426e61c9100ff07043faa3afc32667405d900"
+    },
+    {
+      "slide_number": 18,
+      "slide_id": "pou",
+      "path": "artifacts/presentation/feishu/page-18.jpg",
+      "sha256": "b5fe5e3504d73dbf8d945b2de148ab293b47e819d166a56927edd8d09378daf1"
+    },
+    {
+      "slide_number": 19,
+      "slide_id": "poO",
+      "path": "artifacts/presentation/feishu/page-19.jpg",
+      "sha256": "3112012d3f4b5153c073c814d052de4a4a5fd5708f5d8aa40415c3bbdf057e0f"
+    },
+    {
+      "slide_number": 20,
+      "slide_id": "pob",
+      "path": "artifacts/presentation/feishu/page-20.jpg",
+      "sha256": "0e87db6bc73da4f2cf9c1ba5a44af6d8d85b71629fe62cdca93e6aec52552ce3"
+    },
+    {
+      "slide_number": 21,
+      "slide_id": "poX",
+      "path": "artifacts/presentation/feishu/page-21.jpg",
+      "sha256": "3c6143207924ee091211a664478032a4b404f02649b326fcec739feb250c677c"
+    },
+    {
+      "slide_number": 22,
+      "slide_id": "poe",
+      "path": "artifacts/presentation/feishu/page-22.jpg",
+      "sha256": "02d58fc8e0efdd4ddf04c5a92d8cf14f7db10aed3f953898d965b9af4ce235af"
+    },
+    {
+      "slide_number": 23,
+      "slide_id": "poh",
+      "path": "artifacts/presentation/feishu/page-23.jpg",
+      "sha256": "5ae00b75932fea79671b51b0754090b7c273ef05a2532c36982fc16546514d79"
+    },
+    {
+      "slide_number": 24,
+      "slide_id": "pon",
+      "path": "artifacts/presentation/feishu/page-24.jpg",
+      "sha256": "2f2295e622a10cd3dd5315ce668f524aed5cb3cbc710a5c5d245934a3435c206"
+    },
+    {
+      "slide_number": 25,
+      "slide_id": "poq",
+      "path": "artifacts/presentation/feishu/page-25.jpg",
+      "sha256": "d7ac1cba22ff8a07525828d8fe706fff1bbff675b8a1efa1155718a0bd359568"
+    }
+  ]
+}

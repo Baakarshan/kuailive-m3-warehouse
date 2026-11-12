@@ -1,17 +1,21 @@
 {
   "data_release": "20261112T065055Z-dc613c",
-  "feishu_process_revision": 53,
+  "feishu_process_revision": 56,
   "slides": 25,
   "report_pages": 30,
   "native_charts": 8,
   "native_tables": 6,
   "report_pdf_sha256": "2ea7d17dc0404f1d1e085cec170ffde4124115bb4b28b073b446577d922b4aeb",
-  "presentation_sha256": "ca50e042496602991e3ffc437220739e0efc211ba72fc9cd5c157a55cd3977bf",
+  "presentation_sha256": "0f4f128bab7fce2147ce8e52c7956c8b07ba86991570fbd257c27a0e86f2efa3",
   "pptx_package_check": "pass",
   "pptx_geometry_check": "pass",
   "xml_pages_checked": 25,
   "xml_errors": 0,
   "xml_warnings": 0,
-  "feishu_slides_written": false,
-  "feishu_slides_blocker": "missing slides:presentation:read user scope"
+  "feishu_slides_written": true,
+  "feishu_slides_url": "https://bqjzl1v768o.feishu.cn/wiki/XmQ5w7Gtti84EnkgvGKc9Lyxncg",
+  "feishu_native_pages": 25,
+  "feishu_screenshot_pages_checked": 25,
+  "feishu_evidence": "artifacts/presentation/feishu/verification.json",
+  "preview_pdf_source": "飞书幻灯片实际渲染"
 }
