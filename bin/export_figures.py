@@ -59,6 +59,8 @@ def finish(f, name):
             ax.tick_params(length=0, pad=10)
     for ext in ["png", "svg", "pdf"]:
         f.savefig(out / (name + "." + ext), dpi=240, facecolor="white")
+    svg = out / (name + ".svg")
+    svg.write_text("\n".join(line.rstrip() for line in svg.read_text().splitlines()) + "\n")
     plt.close(f)
 
 
