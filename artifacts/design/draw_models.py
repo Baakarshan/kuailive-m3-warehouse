@@ -31,8 +31,8 @@ class Fig:
  def save(self,name):
   defs='<defs>'+''.join(f'<marker id="a{c[1:]}" markerWidth="9" markerHeight="9" refX="2" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 L2,4.5 z" fill="{c}"/></marker>' for c in [BLUE,ORANGE,PURPLE,GRAY])+'</defs>'
   svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" viewBox="0 0 {self.w} {self.h}"><style>text{{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif}}</style>{defs}<rect width="{self.w}" height="{self.h}" fill="white"/>'+''.join(self.bg+self.edges+self.fg)+'</svg>'
-  p=R/'assets'/f'{name}.svg';p.write_text(svg)
-  subprocess.run(['rsvg-convert','-w',str(int(self.w*1.7)),'-o',str(R/'previews'/f'{name}.png'),str(p)],check=True)
+  p=R/f'{name}.svg';p.write_text(svg)
+  subprocess.run(['rsvg-convert','-w',str(int(self.w*1.7)),'-o',str(R/f'{name}.png'),str(p)],check=True)
   subprocess.run(['rsvg-convert','-f','pdf','-o',str(p.with_suffix('.pdf')),str(p)],check=True)
   return self.nodes
 # Full business model. Reference badges avoid drawing 23 crossing shared-key edges.

@@ -261,7 +261,7 @@ para(
 )
 image(
     Path("artifacts/design/software-topology.png"),
-    "软件组件与访问关系，实际容器网络为 klm3-warehouse",
+    "软件组件与访问关系",
 )
 para(
     "Parquet 使用 Snappy 压缩，单文件最多 1,000,000 条记录，写入前按分区字段重分布。每次加工写入独立版本目录，写入数量检查通过后切换表登记。页面读取发布快照，全部检查通过后原子更新 current.json。旧版本文件保留，便于追踪与恢复。"
@@ -273,7 +273,7 @@ para(
 )
 image(
     Path("artifacts/design/hardware-deployment.png"),
-    "本机容器与持久化存储部署，图中容器引擎由 OrbStack 承载",
+    "本机容器与持久化存储部署",
 )
 table(
     ["组件", "实际使用版本", "用途"],

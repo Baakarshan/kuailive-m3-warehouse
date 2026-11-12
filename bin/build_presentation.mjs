@@ -62,7 +62,7 @@ s=slide('4.逻辑设计','维度与标识保持一致，保留来源记录编号
 table(s,[['维度与关联表','关键标识','内容'],['dim_user','user_id','公开用户'],['dim_author','author_id','创作者档案'],['dim_photo','photo_id','视频元数据'],['dim_live_room','room_key','直播场次与时间区间'],['dim_category / dim_date','category_key / event_date','类别路径与日期'],['bridge_photo_category','photo_id / category_key','视频和类别的关联']],[480,360,320],158,440);
 s=slide('5.物理设计','Spark 通过元数据定位 HDFS 文件，实际容器网络为 klm3-warehouse');
 await img(s,'artifacts/design/software-topology.png');
-s=slide('6.系统实现','6.1开发工具和部署平台  图中容器引擎由 OrbStack 承载');
+s=slide('6.系统实现','6.1开发工具和部署平台');
 await img(s,'artifacts/design/hardware-deployment.png',60,145,810,495);
 text(s,'OrbStack Linux ARM64\n\nSpark local[6]\n驱动内存 10 GB\n\nMySQL 8.4.13\nHive Metastore 3.1.3\n\nHDFS 3.4.2\nSpark 3.5.8',920,175,310,420,24);
 s=slide('6.系统实现','6.1开发工具和部署平台  Spark 执行过程');
@@ -109,5 +109,6 @@ for(const [i,sl] of P.slides.items.entries()){
 }
 const candidate=path.join(R,'.build/presentation/candidate.pptx');await(await PresentationFile.exportPptx(P)).save(candidate);
 const {finalizePresentation}=await import(pathToFileURL(path.join(SKILL,'container_tools/artifact_tool_utils.mjs')).href);
+await fs.rm(path.join(R,'.build/presentation/validation.json'),{force:true});
 const res=await finalizePresentation({workspaceDir:R,candidatePath:candidate,finalPath:path.join(R,'deliverables/答辩汇报.pptx'),pythonExecutable:PY,integrityValidatorPath:path.join(SKILL,'container_tools/inspect_presentation_package_integrity.py'),layoutValidatorPath:path.join(SKILL,'container_tools/inspect_presentation_layout_geometry.py'),layoutArgs:['--expected-slide-size-emu','12192000,6858000','--validate-heading-fit',...[3,5,6,13,17,19].flatMap(n=>['--require-native-table-slide',String(n)])],fontPolicy:{basis:'design',families:[FONT]},requiredNativeChartOwnerSlides:[10,14],requiredNativeTableOwnerSlides:[3,5,6,13,17,19],materializeLiteralChartWorkbooks:true,verifyArtifactToolImport:true,receiptPath:path.join(R,'.build/presentation/validation.json')});
 console.log(res);

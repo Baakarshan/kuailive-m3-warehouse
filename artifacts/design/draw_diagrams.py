@@ -61,12 +61,12 @@ class S:
   colors=[LINE,BLUE,PURPLE,MUTED,ORANGE]
   defs='<defs>'+''.join(f'<marker id="a-{c[1:]}" markerWidth="10" markerHeight="10" refX="3" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 L3,5 z" fill="{c}"/></marker>' for c in colors)+'</defs>'
   svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="{self.h}" viewBox="0 0 1440 {self.h}"><style>text{{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif}}</style>{defs}<rect width="1440" height="{self.h}" fill="white"/>'+''.join(self.bg+self.lines+self.fg)+'</svg>'
-  p=R/'assets'/f'{name}.svg';p.write_text(svg)
-  subprocess.run(['rsvg-convert','-w','2160','-o',str(R/'previews'/f'{name}.png'),str(p)],check=True)
+  p=R/f'{name}.svg';p.write_text(svg)
+  subprocess.run(['rsvg-convert','-w','2160','-o',str(R/f'{name}.png'),str(p)],check=True)
   subprocess.run(['rsvg-convert','-f','pdf','-o',str(p.with_suffix('.pdf')),str(p)],check=True)
 # SERVICE TOPOLOGY: metadata and block data are separate paths.
 s=S('软件部署与服务连接',950)
-s.group(25,82,1390,628,'Docker 容器网络  warehouse-net',MUTED,'#FDFDFE')
+s.group(25,82,1390,628,'Docker 容器网络  klm3-warehouse',MUTED,'#FDFDFE')
 s.group(510,130,870,225,'表与分区元数据',PURPLE,'#FBFAFD')
 s.group(510,385,870,275,'HDFS 文件与数据块',BLUE,'#F8FBFD')
 # launch client terminal
@@ -82,7 +82,7 @@ s.cube(556,197,.65);s.rect(604,192,155,74,'white',PURPLE,3)
 for j in range(1,4):s.path(f'M604,{192+j*18} L759,{192+j*18}',PURPLE,1.2,layer='fg')
 for xx in [645,700]:s.path(f'M{xx},192 L{xx},266',PURPLE,1.2,layer='fg')
 s.title(668,302,'Hive Metastore','3.1.3  /  :9083')
-s.db(1115,180,155,100);s.title(1193,307,'MySQL 8.4','元数据库  /  :3306')
+s.db(1115,180,155,100);s.title(1193,307,'MySQL 8.4.13','元数据库  /  :3306')
 s.path('M785,228 L1100,228',PURPLE,2,True);s.t(945,208,'JDBC',20,color=PURPLE,anchor='middle')
 # NN directory icon and DN block rack
 s.server(590,438,160,94);s.t(670,568,'NameNode',25,True,BLUE,'middle');s.t(670,596,'目录与块位置  /  :8020',19,color=MUTED,anchor='middle')
@@ -112,7 +112,7 @@ s.chip(104,208,150,130,'ARM64');s.title(180,387,'Apple Silicon','Spark 使用 6 
 s.ram(78,453,205);s.title(180,563,'48 GB 统一内存')
 s.ssd(78,641,205,90);s.title(180,777,'本地 SSD','数据与发布文件持久化')
 # physical-to-virtual boundary
-s.group(365,153,1015,465,'Docker Desktop 的 Linux ARM64 虚拟机',PURPLE,'#FBFAFD')
+s.group(365,153,1015,465,'OrbStack 的 Linux ARM64 虚拟机',PURPLE,'#FBFAFD')
 s.t(394,214,'Docker Engine',24,True,PURPLE);s.path('M394,231 L1350,231',PURPLE,1.4,layer='fg')
 # container silhouettes as actual nested cubes, not paragraphs
 names=[('Spark','14 GiB'),('Metastore','2 GiB'),('MySQL','2 GiB'),('NameNode','1 GiB'),('DataNode','2 GiB')]

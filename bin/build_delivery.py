@@ -13,10 +13,20 @@ files = {R / name for name in tracked if name}
 files |= set((R / "data/publish/full" / version).rglob("*"))
 files.add(R / "data/publish/full/current.json")
 files |= set((R / "deliverables").glob("*"))
+for pattern in [
+    "pipeline-*.log",
+    "*tests.log",
+    "dashboard-filters.log",
+    "download-final-check.log",
+    "fingerprint-*.log",
+]:
+    files |= set((R / "logs").glob(pattern))
 files = sorted(
     p
     for p in files
-    if p.is_file() and p.suffix != ".zip" and p.name != "交付校验清单.json"
+    if p.is_file()
+    and p != R / "deliverables/课程项目交付.zip"
+    and p.name != "交付校验清单.json"
 )
 for p in files:
     relative = p.relative_to(R)
