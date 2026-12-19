@@ -1,0 +1,527 @@
+[
+  {
+    "file": "README.md",
+    "bytes": 4719,
+    "sha256": "2a2245dcdeaf423d907ccbd735b8d65f862cab6c62c7767ef3a568f6395bee48"
+  },
+  {
+    "file": "analysis/analyze.py",
+    "bytes": 5544,
+    "sha256": "ee9bb2c1d1fb37287c689ea94187aa60baa1423748442b3cef835fe39af26ddf"
+  },
+  {
+    "file": "analysis/draw.py",
+    "bytes": 3636,
+    "sha256": "ef6aaf399e52dbced21635ae1f7879431432941025db6c900a6b6212c7ab2479"
+  },
+  {
+    "file": "data/ads/ads_category_rank.csv",
+    "bytes": 5521299,
+    "sha256": "aee5d49391250b49e4cd36e94db54d6252a15dbc5439fed326e20397f9e1d63a"
+  },
+  {
+    "file": "data/ads/ads_creator_rank.csv",
+    "bytes": 22104358,
+    "sha256": "3550c089c1e16584c35ee1bc0356295e86d9eec4251053fe39d49856be123cc5"
+  },
+  {
+    "file": "data/ads/ads_cross_domain_followup_day.csv",
+    "bytes": 2792,
+    "sha256": "46b97cf4663957615a0e9c68179a1655663bcec629f6a4b475a4c60e16e912bb"
+  },
+  {
+    "file": "data/ads/ads_cross_domain_period.csv",
+    "bytes": 4208,
+    "sha256": "a3ca18a77f1fb110d2c44116bfe49a05f6cab225802d3ad95be0496acd1c47a8"
+  },
+  {
+    "file": "data/ads/ads_followup_lag_hist.csv",
+    "bytes": 5392,
+    "sha256": "242fa24972290bd94e8bae2b565d34ba47c72fbb36268162fb1525b0e1968393"
+  },
+  {
+    "file": "data/ads/ads_hourly_activity.csv",
+    "bytes": 78095,
+    "sha256": "8d7587b643cbbb6538e84c2f11f2fb6553a36cafde70cb1d46eda0a52004f98d"
+  },
+  {
+    "file": "data/ads/ads_overview_day.csv",
+    "bytes": 3622,
+    "sha256": "9ae4e9de1ec10f6ff2bd3b941fe523905eb53099d0e01d5bbd803b95c8d2a353"
+  },
+  {
+    "file": "data/ads/ads_quality_summary.csv",
+    "bytes": 9268,
+    "sha256": "7c2f534cad603dffd0ef4a301ff849868faad3cf5e3620651c28be22563dfdf8"
+  },
+  {
+    "file": "data/ads/ads_watch_distribution.csv",
+    "bytes": 18328,
+    "sha256": "24b8338598b660ec6537d366199de31de3c4dbc85db003be332ae3d2e60fed88"
+  },
+  {
+    "file": "data/ads/ads_watch_quantiles.csv",
+    "bytes": 5100,
+    "sha256": "3552a17d6cfe8e1fd9449add06cff15952beac094b75f51b8d29f40a9dfe23fc"
+  },
+  {
+    "file": "data/ads/dim_category.csv",
+    "bytes": 88777,
+    "sha256": "f312f0bdf5ed7be5ddf7013450190c36e04110154cb481202946debf6d566d05"
+  },
+  {
+    "file": "data/ads-manifest.json",
+    "bytes": 2999,
+    "sha256": "b66e597f9bd1e03bcdbeccdd8949d8319d36aebb4c065ebccea7a21955923cfa"
+  },
+  {
+    "file": "data/chart-ready/一级类别表现.csv",
+    "bytes": 4723,
+    "sha256": "6cabd4534a2208a60f2ce07223386138d6f1464e64e7b2252fef5ee8332d4c50"
+  },
+  {
+    "file": "data/chart-ready/创作者散点图.csv",
+    "bytes": 871166,
+    "sha256": "decf6421e5ca45c34a79754a46a8f27ca219587adcca7293330d7b3cd7308a43"
+  },
+  {
+    "file": "data/chart-ready/后续直播观看_共同分母.csv",
+    "bytes": 230,
+    "sha256": "c533c4bd93b0302c1a3b6d0fcdf1b382060caf21384c34a62a3ad773f015362d"
+  },
+  {
+    "file": "data/chart-ready/整体指标.csv",
+    "bytes": 161,
+    "sha256": "e732b36603eff4374ec5fc9e3f3ea5ff805d6d53abf6cd9aa408281411d26b78"
+  },
+  {
+    "file": "data/chart-ready/每日活跃与观看.csv",
+    "bytes": 3041,
+    "sha256": "9ecfaabc6d1015c97f96fc2b55d122cd9e36f6c6af5f515de8c1a245e14f0a4f"
+  },
+  {
+    "file": "data/chart-ready/直播入口对比.csv",
+    "bytes": 550,
+    "sha256": "24cf035f5ce98b53ad8ca914dae89c4b6e1625a7feed3c3614f6af7ce23720e9"
+  },
+  {
+    "file": "data/chart-ready/直播时段热力图.csv",
+    "bytes": 2207,
+    "sha256": "e24b1e11b5ba4e83ed50d6a80229b4ebae7c57954f6e7c0dd6b6b257aa72d4e5"
+  },
+  {
+    "file": "data/chart-ready/短视频时段热力图.csv",
+    "bytes": 2326,
+    "sha256": "5f71edbe16415d7fb5899dd6554084f39edd6e2b424092e270cb3f462b18e417"
+  },
+  {
+    "file": "data/chart-ready/观看时长分布.csv",
+    "bytes": 891,
+    "sha256": "d5d9221c90fbf5b23fb0bd0e6d350dbe083a87039f5e9e2a409f81e252361b16"
+  },
+  {
+    "file": "data/revised/analysis-checks.json",
+    "bytes": 758,
+    "sha256": "161f45241d19d429e8be43dc04c3b414ebb7de9b5d65a7abd324238009b0c428"
+  },
+  {
+    "file": "data/revised/category-level1.csv",
+    "bytes": 4723,
+    "sha256": "6cabd4534a2208a60f2ce07223386138d6f1464e64e7b2252fef5ee8332d4c50"
+  },
+  {
+    "file": "data/revised/figure-checks.json",
+    "bytes": 170,
+    "sha256": "b0f4a6b99ed0982a2209b2a41bb09858453ba262eacbc79b6cbc1479409f868d"
+  },
+  {
+    "file": "data/revised/followup-common-window.csv",
+    "bytes": 143,
+    "sha256": "35d4d23d048e1d5d3194757f1da8124308ed69764dae959481bf70848f2c43b5"
+  },
+  {
+    "file": "data/revised/live-creators-top5000.csv",
+    "bytes": 797574,
+    "sha256": "27f5d2a8f99b9d18c0f476d7812e48220f578b435129f02a35d116644876c1b0"
+  },
+  {
+    "file": "data/revised/live-groups.csv",
+    "bytes": 2468,
+    "sha256": "73717475182861c742128fb9160325093f68726d156d024eed9c17a70a08d041"
+  },
+  {
+    "file": "data/完整字段字典.csv",
+    "bytes": 45275,
+    "sha256": "c47ac137b60c4da597e312373afb1ddcea363ef504c361b95d46bfbfbc3a6adf"
+  },
+  {
+    "file": "figures/analysis/category-ranking.pdf",
+    "bytes": 17986,
+    "sha256": "2985321182d71aed47157a09029d6b0480d8099378586634f39f9dbaa7a8347b"
+  },
+  {
+    "file": "figures/analysis/category-ranking.png",
+    "bytes": 114271,
+    "sha256": "96a436b958f05c6e0e5f2b238754910d840d7c3149897107d3e02dcf887cbce1"
+  },
+  {
+    "file": "figures/analysis/category-ranking.svg",
+    "bytes": 10146,
+    "sha256": "6d09947124f9dcd147a5fd6e0af3d6fcf0cb77a7fc5b2ce059c25f9681f33c19"
+  },
+  {
+    "file": "figures/analysis/creator-coverage-interaction.pdf",
+    "bytes": 92344,
+    "sha256": "b69ec8ada9ba645d3f4e64ef07132fa4cd0361c86f61535cc6ea705dd2aadf4f"
+  },
+  {
+    "file": "figures/analysis/creator-coverage-interaction.png",
+    "bytes": 409449,
+    "sha256": "14e9b4b3d7715d620b2d02a2ddebf256a27fbcf2fed95a8484b349bc12ecf278"
+  },
+  {
+    "file": "figures/analysis/creator-coverage-interaction.svg",
+    "bytes": 814730,
+    "sha256": "cf7460160426095fd24f93d6548d4f467d89cf9d328204da8074a5e1934e841b"
+  },
+  {
+    "file": "figures/analysis/creator-ranking.pdf",
+    "bytes": 15276,
+    "sha256": "ae83101c7c959af49b3a5a949180ac922d24c192792ff772d20642d25a1b2f97"
+  },
+  {
+    "file": "figures/analysis/creator-ranking.png",
+    "bytes": 123576,
+    "sha256": "a2b190aa68cb0e2831028e9f37096385a53f776d8ef1251a3a8738cb89f19666"
+  },
+  {
+    "file": "figures/analysis/creator-ranking.svg",
+    "bytes": 10979,
+    "sha256": "58320486ccbdbb7c9c0f37c69a86697d0e7137f2a7ae1929776d048c87e90e55"
+  },
+  {
+    "file": "figures/analysis/creators-live.pdf",
+    "bytes": 15283,
+    "sha256": "050f6b4424092ba0a5413de4b4303dcbac2bae5dca7c2b0dafb85195952e6ca1"
+  },
+  {
+    "file": "figures/analysis/creators-live.png",
+    "bytes": 110301,
+    "sha256": "612645f2c7c71f95c4afc5d3813a19ab0d7f144700327bad9ace00e6cd383ceb"
+  },
+  {
+    "file": "figures/analysis/creators-live.svg",
+    "bytes": 10955,
+    "sha256": "0597f901a018b2185940eb65b08a345ba3dfd1f0c1911894a9af2011c2b99d22"
+  },
+  {
+    "file": "figures/analysis/creators-photo.pdf",
+    "bytes": 15276,
+    "sha256": "ae83101c7c959af49b3a5a949180ac922d24c192792ff772d20642d25a1b2f97"
+  },
+  {
+    "file": "figures/analysis/creators-photo.png",
+    "bytes": 123576,
+    "sha256": "a2b190aa68cb0e2831028e9f37096385a53f776d8ef1251a3a8738cb89f19666"
+  },
+  {
+    "file": "figures/analysis/creators-photo.svg",
+    "bytes": 10979,
+    "sha256": "58320486ccbdbb7c9c0f37c69a86697d0e7137f2a7ae1929776d048c87e90e55"
+  },
+  {
+    "file": "figures/analysis/cross-domain-followup.pdf",
+    "bytes": 14242,
+    "sha256": "e2eefb582f70cad921e59dac723fb19ed147d13da6bacc84f207755599f2ece7"
+  },
+  {
+    "file": "figures/analysis/cross-domain-followup.png",
+    "bytes": 121826,
+    "sha256": "d30ad7f56897bdea187da3966f991cc172e0bca8cac25dff3bc52b562e2ab8fe"
+  },
+  {
+    "file": "figures/analysis/cross-domain-followup.svg",
+    "bytes": 9315,
+    "sha256": "49199d2eb56e94a0691c3d49c3f00b8063779610627073df3101bec013526543"
+  },
+  {
+    "file": "figures/analysis/daily-activity.pdf",
+    "bytes": 14069,
+    "sha256": "97ad810ff7165b278f05aaa3b81a76e95aef6fc15253fab0679b307448f8f28a"
+  },
+  {
+    "file": "figures/analysis/daily-activity.png",
+    "bytes": 115910,
+    "sha256": "16ffb5231f55cc33c2c239a1a88a78a16c574af5f3117595cfcfbd931bc9886f"
+  },
+  {
+    "file": "figures/analysis/daily-activity.svg",
+    "bytes": 11369,
+    "sha256": "b2c7fd57b77fac278bac014c0317ffc2f74861be255ee7b05bcfcd04a5a96b84"
+  },
+  {
+    "file": "figures/analysis/daily-users.pdf",
+    "bytes": 14069,
+    "sha256": "97ad810ff7165b278f05aaa3b81a76e95aef6fc15253fab0679b307448f8f28a"
+  },
+  {
+    "file": "figures/analysis/daily-users.png",
+    "bytes": 115910,
+    "sha256": "16ffb5231f55cc33c2c239a1a88a78a16c574af5f3117595cfcfbd931bc9886f"
+  },
+  {
+    "file": "figures/analysis/daily-users.svg",
+    "bytes": 11369,
+    "sha256": "b2c7fd57b77fac278bac014c0317ffc2f74861be255ee7b05bcfcd04a5a96b84"
+  },
+  {
+    "file": "figures/analysis/daily-views.pdf",
+    "bytes": 14225,
+    "sha256": "bd80ebcc6e37faafc8d520a10b4cd6a1b2b20da0a1473d3fb88b5994cd80c94b"
+  },
+  {
+    "file": "figures/analysis/daily-views.png",
+    "bytes": 138154,
+    "sha256": "9ade3af660761587d33d0b25c0381ecd306293a5fcecdcb55b859b5f3a45c56e"
+  },
+  {
+    "file": "figures/analysis/daily-views.svg",
+    "bytes": 9361,
+    "sha256": "871d23f2a9db98a5acda0b3d7eeddf6701d3be378bd0fceeeccd7bf95729e9db"
+  },
+  {
+    "file": "figures/analysis/daily-watch.pdf",
+    "bytes": 13302,
+    "sha256": "41227f0f92e73019e38b1e3083737e1ce4c38e371f8f5961a7b93d7cda80857d"
+  },
+  {
+    "file": "figures/analysis/daily-watch.png",
+    "bytes": 125307,
+    "sha256": "66c421db759a6febaf5b610be84114b97068f5dc588e0247ef4cd9ffa4201d9b"
+  },
+  {
+    "file": "figures/analysis/daily-watch.svg",
+    "bytes": 9346,
+    "sha256": "e3b4aeb1e9439a823c5679f04c151ee0c1a20ad6e8a31eaa57f13bcc55426133"
+  },
+  {
+    "file": "figures/analysis/followup-common-window.pdf",
+    "bytes": 13501,
+    "sha256": "ad5aa108cfc4ad2a026c3038d42b63319cd97b0ff7ffad9276edc1754feaec15"
+  },
+  {
+    "file": "figures/analysis/followup-common-window.png",
+    "bytes": 82433,
+    "sha256": "1921562ac66353b5802f1aad5bc6de92064893a9b38aef9ca86b0b94dc6dae00"
+  },
+  {
+    "file": "figures/analysis/followup-common-window.svg",
+    "bytes": 7684,
+    "sha256": "75a9458bd72f13e869fe000d03edbe04944dac76413af9356e0ef78d92b943c9"
+  },
+  {
+    "file": "figures/analysis/followup-comparison.pdf",
+    "bytes": 17282,
+    "sha256": "a349a4b321662a1beba18c4b0e81e3978ea589df9c7abb456ea01d7969782d44"
+  },
+  {
+    "file": "figures/analysis/followup-comparison.png",
+    "bytes": 65060,
+    "sha256": "3b5a6186ffceba22aa3bfa296ce79f1b911f7187206b9861122b286602b9a16f"
+  },
+  {
+    "file": "figures/analysis/followup-comparison.svg",
+    "bytes": 6371,
+    "sha256": "84f66abee8aaa60ca31453ed2d30e45eaeabf59779c5df2c826c800bc8119da1"
+  },
+  {
+    "file": "figures/analysis/hourly-activity.pdf",
+    "bytes": 35182,
+    "sha256": "694a1d87c949f1e491dba5eda6754c107e585c28791208ac6b421a2ed2b79abc"
+  },
+  {
+    "file": "figures/analysis/hourly-activity.png",
+    "bytes": 86644,
+    "sha256": "1106256686e850a43bd91948be1c5adb8213229f1a91cd687e162c597753680d"
+  },
+  {
+    "file": "figures/analysis/hourly-activity.svg",
+    "bytes": 32144,
+    "sha256": "4293f597ad480d771d2377a6a3b9fcf3c1ed731acc1cac053281f4340eba335d"
+  },
+  {
+    "file": "figures/analysis/hourly-live.pdf",
+    "bytes": 34036,
+    "sha256": "0f1588b95a5e8a8722325f4ed4347c289877300b928293ae72d69bb62709f91a"
+  },
+  {
+    "file": "figures/analysis/hourly-live.png",
+    "bytes": 86976,
+    "sha256": "3963f0cc32c1529e00904c99620cedbf2b1c98124377e0ee58dcc85164488382"
+  },
+  {
+    "file": "figures/analysis/hourly-live.svg",
+    "bytes": 32287,
+    "sha256": "8d62da319f5aa8160c68fd392a08ca8facc5d6a613ee8016bb7587be13e56ee8"
+  },
+  {
+    "file": "figures/analysis/hourly-photo.pdf",
+    "bytes": 35182,
+    "sha256": "694a1d87c949f1e491dba5eda6754c107e585c28791208ac6b421a2ed2b79abc"
+  },
+  {
+    "file": "figures/analysis/hourly-photo.png",
+    "bytes": 86644,
+    "sha256": "1106256686e850a43bd91948be1c5adb8213229f1a91cd687e162c597753680d"
+  },
+  {
+    "file": "figures/analysis/hourly-photo.svg",
+    "bytes": 32144,
+    "sha256": "4293f597ad480d771d2377a6a3b9fcf3c1ed731acc1cac053281f4340eba335d"
+  },
+  {
+    "file": "figures/analysis/live-entry-comparison.pdf",
+    "bytes": 19408,
+    "sha256": "9931ded2e8789d156c59cffb7111dbf604f5ae29dd1f07515f0ecd4c9b71aa20"
+  },
+  {
+    "file": "figures/analysis/live-entry-comparison.png",
+    "bytes": 157005,
+    "sha256": "c75276020d958f72bf2a443de919e4f7a257d65d56c7f6c1e8c45e52f12e10aa"
+  },
+  {
+    "file": "figures/analysis/live-entry-comparison.svg",
+    "bytes": 14712,
+    "sha256": "06ddf97035e82724436b9cdb527d728ee353f19dbe7d5e9514ad3b4b19ae723c"
+  },
+  {
+    "file": "figures/analysis/source-record-counts.pdf",
+    "bytes": 31065,
+    "sha256": "698c61a7d24d6b5826c2bb7b5da3271fabd9364818b74120ea835c94ef766b22"
+  },
+  {
+    "file": "figures/analysis/source-record-counts.png",
+    "bytes": 149111,
+    "sha256": "51bd01eecfe28e6c0fe3b824c401ffe58839d992956725e674bdcf65d76cba5b"
+  },
+  {
+    "file": "figures/analysis/source-record-counts.svg",
+    "bytes": 13305,
+    "sha256": "a8cbdbd29f9da6c316077f2428545a077b4b7410b170d50d12d324090b658168"
+  },
+  {
+    "file": "figures/analysis/watch-distribution.pdf",
+    "bytes": 16496,
+    "sha256": "a6c1c4813ed80906f7ad3dbe00616d34b7b135958f35bc3e4ff3f0e4f531d6b2"
+  },
+  {
+    "file": "figures/analysis/watch-distribution.png",
+    "bytes": 131111,
+    "sha256": "de8952bef7e42d209a3ffab3083a224d090789965bf24a8c4984f78fac444e1d"
+  },
+  {
+    "file": "figures/analysis/watch-distribution.svg",
+    "bytes": 12926,
+    "sha256": "97abf6abe417596ed2c06694f1cdc379a79c3d60de700670a46a9a2b3a1613ef"
+  },
+  {
+    "file": "figures/design/architecture.png",
+    "bytes": 183410,
+    "sha256": "c15380d5cd718860aad973d2da2cbb8135dda8ff78670ab404032b1fcda58292"
+  },
+  {
+    "file": "figures/design/architecture.svg",
+    "bytes": 12571,
+    "sha256": "16c2678162dd362ce9483bbb9c6182c323a44ca867e36137df145370acca325d"
+  },
+  {
+    "file": "figures/design/complete-business-model.png",
+    "bytes": 773746,
+    "sha256": "9fd10b99ac36ba749c9c30881d2d1580538ccf2ac357e7722bcf103b572c9dff"
+  },
+  {
+    "file": "figures/design/complete-business-model.svg",
+    "bytes": 36315,
+    "sha256": "db9f1bc187aaf3df4f15ff4948930701fc2437c9d6fb693aa58a906ae1b401e5"
+  },
+  {
+    "file": "figures/design/entities.png",
+    "bytes": 227237,
+    "sha256": "f50495fe2bd819d022a0acca500c23d230df3d8bad8b323f7288a0d894a9c68f"
+  },
+  {
+    "file": "figures/design/entities.svg",
+    "bytes": 15208,
+    "sha256": "6b7f5e4dcc5ad8580857f06d373bb1d8e7857840062dbae60c10e518cce7578e"
+  },
+  {
+    "file": "figures/design/hardware-deployment.png",
+    "bytes": 228588,
+    "sha256": "f48ff6ae1e1c7a6e7397320af8b53091d6cd045af05e86db786eaf03ea0c9ffa"
+  },
+  {
+    "file": "figures/design/hardware-deployment.svg",
+    "bytes": 16136,
+    "sha256": "994588d2687df85caad53171b2013b39cdd72cc685654689643d207dc7b365cb"
+  },
+  {
+    "file": "figures/design/processing.png",
+    "bytes": 84227,
+    "sha256": "1a7162292f90d7ee701286b0fe34e2fccc8db818aa3fef7b5e1aefd50c977d0d"
+  },
+  {
+    "file": "figures/design/processing.svg",
+    "bytes": 6781,
+    "sha256": "3862e1bb8936e69aa71c43ff57f0d3139093a782c336823d83c6d0ae52dc101b"
+  },
+  {
+    "file": "figures/design/software-topology.png",
+    "bytes": 240331,
+    "sha256": "c8f9e9d3bcb51235bf35a51fd449e663ad386aeec7d16e71674b13c23c9f7bc3"
+  },
+  {
+    "file": "figures/design/software-topology.svg",
+    "bytes": 12100,
+    "sha256": "f0d3664b8404f2400b49db1252c4658ec477f43f8b7540fd99b02bab659f4901"
+  },
+  {
+    "file": "figures/design/spark-runtime.png",
+    "bytes": 279659,
+    "sha256": "0571b6a64df30a0e1d48938c8be1642e453ed2cfa257baa0270329975b90f7ba"
+  },
+  {
+    "file": "figures/design/spark-runtime.svg",
+    "bytes": 14650,
+    "sha256": "6204280d91317c8de4bec7231fcb28b56f8a63ec42c0bc53fe7f7cab81ab1e9e"
+  },
+  {
+    "file": "figures/design/warehouse-table-lineage.png",
+    "bytes": 793654,
+    "sha256": "4dc1925ddc15636fb762e63fc6ad16aa5d99ea5a0aa7d43e48af46e8871a4081"
+  },
+  {
+    "file": "figures/design/warehouse-table-lineage.svg",
+    "bytes": 25151,
+    "sha256": "e958d00045c5fbc9eed6c61c3dafe9cb3a6008e35f2b48d3deb1990dbd1fa01d"
+  },
+  {
+    "file": "presentation/汇报35页预览.pdf",
+    "bytes": 5100478,
+    "sha256": "f5bf740a0a2ba6f2bd3327d90839cf0ae72cdd807e50317ce2e8368e01f810e1"
+  },
+  {
+    "file": "presentation/答辩发言稿.md",
+    "bytes": 5850,
+    "sha256": "346c759cffb5ded0855361dd9152112e0cb7a0eeb2664608fef8e29f0160ed13"
+  },
+  {
+    "file": "presentation/预览页序.json",
+    "bytes": 3593,
+    "sha256": "e8af146ebf85a4a0fda5cd3078e74783d51ed6406fa471acb192b96dac1d8ca8"
+  },
+  {
+    "file": "presentation/飞书35页快照.xml",
+    "bytes": 113885,
+    "sha256": "558f009bae19add363d3313ad36ded57e57cdcb4e1f1e5b470a6358448445d2a"
+  }
+]

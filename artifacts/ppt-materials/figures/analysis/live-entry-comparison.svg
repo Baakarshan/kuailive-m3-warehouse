@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="907.2pt" height="345.6pt" viewBox="0 0 907.2 345.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-16T11:57:55.394976</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 345.6 
+L 907.2 345.6 
+L 907.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 86.184 283.392 
+L 450.912527 283.392 
+L 450.912527 20.736 
+L 86.184 20.736 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 86.184 283.392 
+L 86.184 20.736 
+" clip-path="url(#p44a5e1a4da)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="ma50bc6f2e7" d="M 0 0 
+L 0 3.5 
+" style="stroke: #536171; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="86.184" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="86.184" y="304.152" transform="rotate(-0 86.184 304.152)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 193.489721 283.392 
+L 193.489721 20.736 
+" clip-path="url(#p44a5e1a4da)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="193.489721" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="193.489721" y="304.152" transform="rotate(-0 193.489721 304.152)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 300.795441 283.392 
+L 300.795441 20.736 
+" clip-path="url(#p44a5e1a4da)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="300.795441" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="300.795441" y="304.152" transform="rotate(-0 300.795441 304.152)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 408.101162 283.392 
+L 408.101162 20.736 
+" clip-path="url(#p44a5e1a4da)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="408.101162" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="408.101162" y="304.152" transform="rotate(-0 408.101162 304.152)">60%</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 18px; font-family: 'PingFang SC'; text-anchor: middle; fill: #243447" x="268.548263" y="333.872" transform="rotate(-0 268.548263 333.872)">占全部直播观看的比例</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_6">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: end; fill: #536171" x="82.684" y="50.801708" transform="rotate(-0 82.684 50.801708)">关注页</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_7">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: end; fill: #536171" x="82.684" y="94.058625" transform="rotate(-0 82.684 94.058625)">精选流</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_8">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: end; fill: #536171" x="82.684" y="137.315542" transform="rotate(-0 82.684 137.315542)">发现流</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_9">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: end; fill: #536171" x="82.684" y="180.572458" transform="rotate(-0 82.684 180.572458)">同城</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+     <g id="text_10">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: end; fill: #536171" x="82.684" y="223.829375" transform="rotate(-0 82.684 223.829375)">其他</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14"/>
+     <g id="text_11">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: end; fill: #536171" x="82.684" y="267.086292" transform="rotate(-0 82.684 267.086292)">搜索</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 86.184 32.674909 
+L 385.141809 32.674909 
+L 385.141809 55.168506 
+L 86.184 55.168506 
+z
+" clip-path="url(#p44a5e1a4da)" style="fill: #d9824b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 86.184 75.931826 
+L 175.780463 75.931826 
+L 175.780463 98.425423 
+L 86.184 98.425423 
+z
+" clip-path="url(#p44a5e1a4da)" style="fill: #d9824b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 86.184 119.188743 
+L 138.531439 119.188743 
+L 138.531439 141.68234 
+L 86.184 141.68234 
+z
+" clip-path="url(#p44a5e1a4da)" style="fill: #d9824b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 86.184 162.44566 
+L 117.191783 162.44566 
+L 117.191783 184.939257 
+L 86.184 184.939257 
+z
+" clip-path="url(#p44a5e1a4da)" style="fill: #d9824b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 86.184 205.702577 
+L 114.110639 205.702577 
+L 114.110639 228.196174 
+L 86.184 228.196174 
+z
+" clip-path="url(#p44a5e1a4da)" style="fill: #d9824b"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 86.184 248.959494 
+L 94.97977 248.959494 
+L 94.97977 271.453091 
+L 86.184 271.453091 
+z
+" clip-path="url(#p44a5e1a4da)" style="fill: #d9824b"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 86.184 283.392 
+L 450.912527 283.392 
+" style="fill: none; stroke: #aab4c0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="392.615754" y="50.041708" transform="rotate(-0 392.615754 50.041708)">55.7%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="183.254408" y="93.298625" transform="rotate(-0 183.254408 93.298625)">16.7%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="146.005384" y="136.555542" transform="rotate(-0 146.005384 136.555542)">9.8%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="124.665729" y="179.812458" transform="rotate(-0 124.665729 179.812458)">5.8%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="121.584584" y="223.069375" transform="rotate(-0 121.584584 223.069375)">5.2%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="102.453715" y="266.326292" transform="rotate(-0 102.453715 266.326292)">1.6%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 557.899561 283.392 
+L 861.84 283.392 
+L 861.84 20.736 
+L 557.899561 20.736 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_15">
+      <path d="M 557.899561 283.392 
+L 557.899561 20.736 
+" clip-path="url(#p97b3038802)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="557.899561" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="557.899561" y="304.152" transform="rotate(-0 557.899561 304.152)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_17">
+      <path d="M 641.790216 283.392 
+L 641.790216 20.736 
+" clip-path="url(#p97b3038802)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="641.790216" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="641.790216" y="304.152" transform="rotate(-0 641.790216 304.152)">4%</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_19">
+      <path d="M 725.68087 283.392 
+L 725.68087 20.736 
+" clip-path="url(#p97b3038802)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="725.68087" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="725.68087" y="304.152" transform="rotate(-0 725.68087 304.152)">8%</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_21">
+      <path d="M 809.571525 283.392 
+L 809.571525 20.736 
+" clip-path="url(#p97b3038802)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.2; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#ma50bc6f2e7" x="809.571525" y="283.392" style="fill: #536171; stroke: #536171; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 16px; font-family: 'PingFang SC'; text-anchor: middle; fill: #536171" x="809.571525" y="304.152" transform="rotate(-0 809.571525 304.152)">12%</text>
+     </g>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 18px; font-family: 'PingFang SC'; text-anchor: middle; fill: #243447" x="709.869781" y="333.872" transform="rotate(-0 709.869781 333.872)">发生正向互动的观看比例</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_23"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_24"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_25"/>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_26"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_27"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_28"/>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 557.899561 32.674909 
+L 729.068422 32.674909 
+L 729.068422 55.168506 
+L 557.899561 55.168506 
+z
+" clip-path="url(#p97b3038802)" style="fill: #8172b3"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 557.899561 75.931826 
+L 658.092926 75.931826 
+L 658.092926 98.425423 
+L 557.899561 98.425423 
+z
+" clip-path="url(#p97b3038802)" style="fill: #8172b3"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 557.899561 119.188743 
+L 651.138774 119.188743 
+L 651.138774 141.68234 
+L 557.899561 141.68234 
+z
+" clip-path="url(#p97b3038802)" style="fill: #8172b3"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 557.899561 162.44566 
+L 632.465928 162.44566 
+L 632.465928 184.939257 
+L 557.899561 184.939257 
+z
+" clip-path="url(#p97b3038802)" style="fill: #8172b3"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 557.899561 205.702577 
+L 807.031068 205.702577 
+L 807.031068 228.196174 
+L 557.899561 228.196174 
+z
+" clip-path="url(#p97b3038802)" style="fill: #8172b3"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 557.899561 248.959494 
+L 766.144197 248.959494 
+L 766.144197 271.453091 
+L 557.899561 271.453091 
+z
+" clip-path="url(#p97b3038802)" style="fill: #8172b3"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 557.899561 283.392 
+L 861.84 283.392 
+" style="fill: none; stroke: #aab4c0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="735.296709" y="50.041708" transform="rotate(-0 735.296709 50.041708)">8.2%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="664.321214" y="93.298625" transform="rotate(-0 664.321214 93.298625)">4.8%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="657.367062" y="136.555542" transform="rotate(-0 657.367062 136.555542)">4.4%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="638.694216" y="179.812458" transform="rotate(-0 638.694216 179.812458)">3.6%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="813.259356" y="223.069375" transform="rotate(-0 813.259356 223.069375)">11.9%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 17px; font-family: 'PingFang SC'; text-anchor: start; fill: #243447" x="772.372485" y="266.326292" transform="rotate(-0 772.372485 266.326292)">9.9%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p44a5e1a4da">
+   <rect x="86.184" y="20.736" width="364.728527" height="262.656"/>
+  </clipPath>
+  <clipPath id="p97b3038802">
+   <rect x="557.899561" y="20.736" width="303.940439" height="262.656"/>
+  </clipPath>
+ </defs>
+</svg>

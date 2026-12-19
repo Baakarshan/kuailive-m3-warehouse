@@ -1,0 +1,25 @@
+{
+  "source_revision": "417923d442a793b3e92cc7e079dd4b73fe706c30",
+  "ads_version": "20261112T065055Z-dc613c",
+  "live_count": 35806596,
+  "live_watch_ms": 4290063535550,
+  "median_seconds": 6.168,
+  "short_view_ratio": 0.5887991419234602,
+  "positive_view_ratio": 0.07193691352286043,
+  "creator_scope": "已发布快照中完整观察期观看次数前5000名直播创作者",
+  "common_anchor_last_date": "2026-03-24",
+  "common_followup": [
+    {
+      "window_hours": 24,
+      "eligible_anchor_count": 60299033,
+      "matched_anchor_count": 1048803,
+      "ratio": 0.01739336350551426
+    },
+    {
+      "window_hours": 168,
+      "eligible_anchor_count": 60299033,
+      "matched_anchor_count": 2408199,
+      "ratio": 0.03993760563291288
+    }
+  ]
+}

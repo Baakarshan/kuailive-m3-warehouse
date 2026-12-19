@@ -2,6 +2,10 @@
 
 使用 KuaiLive-M3 建设 ODS、DWD、DWS、ADS 和共享维度，完成内容运营分析与交互展示。设计基线为飞书《数据仓库》第 112 版，快照和附件保存在 `docs/baseline-v1`。项目为后续跨域推荐保留原始标识、时间和来源关系。
 
+## 队友制作 PPT
+
+[打开 PPT 制作材料](artifacts/ppt-materials/README.md)：包含全量汇总 CSV、按页画图数据、完整设计图、运营图表和35页发言稿。下载后可直接使用。原始数据与数仓持久化目录通过 `.gitignore` 留在本机。
+
 ## 本机环境
 
 OrbStack 承载 Linux ARM64 容器，运行 HDFS 3.4.2、Spark 3.5.8、Hive Metastore 3.1.3 和 MySQL 8.4.13。Python 使用项目的 3.11 环境，依赖锁定在 `uv.lock`。镜像摘要、运行包官方校验值和服务信息保存在 `manifests`。

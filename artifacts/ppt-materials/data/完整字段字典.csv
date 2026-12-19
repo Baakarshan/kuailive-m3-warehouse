@@ -1,0 +1,462 @@
+﻿database_name,table_name,field_name,field_type,position,description,rule,partition
+klm3_full_ads,ads_category_rank,period_id,string,0,统计周期编号，包含单日、自然周或完整区间及起止日期。,,False
+klm3_full_ads,ads_category_rank,level,int,1,类别层级，1 至 4。,,False
+klm3_full_ads,ads_category_rank,category_path,string,2,从一级到当前层级的完整类别路径。,,False
+klm3_full_ads,ads_category_rank,view_count,bigint,3,有效观看记录数。,,False
+klm3_full_ads,ads_category_rank,viewer_count,bigint,4,当前分组内去重观看用户数。,,False
+klm3_full_ads,ads_category_rank,watch_ms,bigint,5,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_ads,ads_category_rank,complete_play_count,bigint,6,完整播放标记为 1 的观看记录数。,,False
+klm3_full_ads,ads_category_rank,complete_flag_count,bigint,7,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_ads,ads_category_rank,interaction_view_count,bigint,8,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_ads,ads_category_rank,interaction_valid_view_count,bigint,9,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_ads,ads_creator_rank,period_id,string,0,统计周期编号，包含单日、自然周或完整区间及起止日期。,,False
+klm3_full_ads,ads_creator_rank,domain,string,1,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_ads,ads_creator_rank,author_id,bigint,2,匿名创作者／主播 ID。,,False
+klm3_full_ads,ads_creator_rank,view_count,bigint,3,有效观看记录数。,,False
+klm3_full_ads,ads_creator_rank,viewer_count,bigint,4,当前分组内去重观看用户数。,,False
+klm3_full_ads,ads_creator_rank,watch_ms,bigint,5,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_ads,ads_creator_rank,complete_play_count,bigint,6,完整播放标记为 1 的观看记录数。,,False
+klm3_full_ads,ads_creator_rank,complete_flag_count,bigint,7,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_ads,ads_creator_rank,interaction_view_count,bigint,8,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_ads,ads_creator_rank,interaction_valid_view_count,bigint,9,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_ads,ads_cross_domain_followup_day,eligible_anchor_count,bigint,0,可完整观察的起点数,窗口结束不晚于共同覆盖结束边界,False
+klm3_full_ads,ads_cross_domain_followup_day,matched_anchor_count,bigint,1,出现后续直播的起点数,同用户同创作者，严格晚于起点且在窗口内,False
+klm3_full_ads,ads_cross_domain_followup_day,censored_anchor_count,bigint,2,观察不足的起点数,窗口跨过共同覆盖结束边界,False
+klm3_full_ads,ads_cross_domain_followup_day,window_hours,int,3,观察窗口小时数,24 或 168,False
+klm3_full_ads,ads_cross_domain_followup_day,followup_ratio,double,4,后续直播观看比例,matched_anchor_count／eligible_anchor_count；零分母为NULL,False
+klm3_full_ads,ads_cross_domain_period,period_id,string,0,统计周期编号，包含单日、自然周或完整区间及起止日期。,,False
+klm3_full_ads,ads_cross_domain_period,photo_count,bigint,1,短视频场景中去重实体数，实体由 entity 字段指定。,,False
+klm3_full_ads,ads_cross_domain_period,live_count,bigint,2,直播场景中去重实体数，实体由 entity 字段指定。,,False
+klm3_full_ads,ads_cross_domain_period,intersection_count,bigint,3,同时出现在两个内容场景的实体数。,,False
+klm3_full_ads,ads_cross_domain_period,union_count,bigint,4,两个内容场景合并去重后的实体数。,,False
+klm3_full_ads,ads_cross_domain_period,entity,string,5,统计实体，user_id 为用户，author_id 为创作者。,,False
+klm3_full_ads,ads_followup_lag_hist,lag_bucket,string,0,短视频结束至后续首次直播观看的间隔分箱。,,False
+klm3_full_ads,ads_followup_lag_hist,count,bigint,1,当前间隔分箱内的匹配起点数。,,False
+klm3_full_ads,ads_followup_lag_hist,window_hours,int,2,后续直播观察窗口长度，24 或 168 小时。,,False
+klm3_full_ads,ads_hourly_activity,event_hour,int,0,北京时间下的行为发生小时，0 至 23。,,False
+klm3_full_ads,ads_hourly_activity,domain,string,1,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_ads,ads_hourly_activity,view_count,bigint,2,有效观看记录数。,,False
+klm3_full_ads,ads_hourly_activity,viewer_count,bigint,3,当前分组内去重观看用户数。,,False
+klm3_full_ads,ads_hourly_activity,watch_ms,bigint,4,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_ads,ads_hourly_activity,complete_play_count,bigint,5,完整播放标记为 1 的观看记录数。,,False
+klm3_full_ads,ads_hourly_activity,complete_flag_count,bigint,6,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_ads,ads_hourly_activity,interaction_view_count,bigint,7,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_ads,ads_hourly_activity,interaction_valid_view_count,bigint,8,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_ads,ads_overview_day,domain,string,0,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_ads,ads_overview_day,view_count,bigint,1,有效观看记录数。,,False
+klm3_full_ads,ads_overview_day,viewer_count,bigint,2,当前分组内去重观看用户数。,,False
+klm3_full_ads,ads_overview_day,watch_ms,bigint,3,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_ads,ads_overview_day,complete_play_count,bigint,4,完整播放标记为 1 的观看记录数。,,False
+klm3_full_ads,ads_overview_day,complete_flag_count,bigint,5,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_ads,ads_overview_day,interaction_view_count,bigint,6,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_ads,ads_overview_day,interaction_valid_view_count,bigint,7,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_ads,ads_quality_summary,actual,string,0,质量检查实际值，文本保存。,,False
+klm3_full_ads,ads_quality_summary,blocking,boolean,1,是否为阻断发布的质量规则。,,False
+klm3_full_ads,ads_quality_summary,expected,string,2,质量规则期望值或记录方式。,,False
+klm3_full_ads,ads_quality_summary,passed,boolean,3,当前质量规则是否通过。,,False
+klm3_full_ads,ads_quality_summary,rule,string,4,质量检查规则名称。,,False
+klm3_full_ads,ads_quality_summary,run_id,string,5,运行编号,,False
+klm3_full_ads,ads_quality_summary,table_name,string,6,质量检查对应的数据表。,,False
+klm3_full_ads,ads_watch_distribution,period_id,string,0,统计周期编号，包含单日、自然周或完整区间及起止日期。,,False
+klm3_full_ads,ads_watch_distribution,domain,string,1,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_ads,ads_watch_distribution,bucket,string,2,观看时长分箱。,,False
+klm3_full_ads,ads_watch_distribution,view_count,bigint,3,有效观看记录数。,,False
+klm3_full_ads,ads_watch_quantiles,period_id,string,0,统计周期编号，包含单日、自然周或完整区间及起止日期。,,False
+klm3_full_ads,ads_watch_quantiles,domain,string,1,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_ads,ads_watch_quantiles,quantiles_ms,array<double>,2,按中位数、90% 和 99% 顺序排列的精确观看时长分位数，毫秒。,,False
+klm3_full_dim,bridge_photo_category,photo_id,bigint,0,视频编号,关联 dim_photo.photo_id,False
+klm3_full_dim,bridge_photo_category,category_key,string,1,类别键,关联 dim_category.category_key；与 photo_id 组成唯一组合,False
+klm3_full_dim,dim_author,author_id,bigint,0,创作者编号,唯一键,False
+klm3_full_dim,dim_author,is_photo_author,int,1,是否发布短视频,保留源标志,False
+klm3_full_dim,dim_author,is_live_author,int,2,是否进行直播,保留源标志,False
+klm3_full_dim,dim_author,gender,string,3,创作者性别,M、F、U,False
+klm3_full_dim,dim_author,age_segment,string,4,创作者年龄段,保留源分组,False
+klm3_full_dim,dim_author,fans_user_num,string,5,粉丝数量桶,保留分桶字符串,False
+klm3_full_dim,dim_author,source_record_id,string,6,来源记录编号,,False
+klm3_full_dim,dim_author,source_locator,string,7,来源记录位置,,False
+klm3_full_dim,dim_author,source_file,string,8,来源文件,,False
+klm3_full_dim,dim_author,source_revision,string,9,来源版本,,False
+klm3_full_dim,dim_category,category_key,string,0,类别键,四级路径的确定性哈希值,False
+klm3_full_dim,dim_category,level_1,string,1,一级类别,来源 first_level_category_name,False
+klm3_full_dim,dim_category,level_2,string,2,二级类别,来源 second_level_category_name,False
+klm3_full_dim,dim_category,level_3,string,3,三级类别,来源 third_level_category_name,False
+klm3_full_dim,dim_category,level_4,string,4,四级类别,来源 fourth_level_category_name,False
+klm3_full_dim,dim_date,event_date,date,0,业务日期,唯一键；Asia/Shanghai,False
+klm3_full_dim,dim_date,year,int,1,年份,从业务日期提取,False
+klm3_full_dim,dim_date,month,int,2,月份,从业务日期提取,False
+klm3_full_dim,dim_date,day,int,3,日,从业务日期提取,False
+klm3_full_dim,dim_date,weekday,int,4,星期,周一为1，周日为7,False
+klm3_full_dim,dim_date,week_start,date,5,周起始日期,周一,False
+klm3_full_dim,dim_date,is_weekend,boolean,6,是否周末,周六或周日,False
+klm3_full_dim,dim_live_room,author_id,bigint,0,主播编号,关联 dim_author.author_id,False
+klm3_full_dim,dim_live_room,live_id,bigint,1,原始直播编号,保留来源编号,False
+klm3_full_dim,dim_live_room,live_name,string,2,直播标题,可为空,False
+klm3_full_dim,dim_live_room,start_ts,timestamp,3,场次开始时刻,业务时区,False
+klm3_full_dim,dim_live_room,end_ts,timestamp,4,场次结束时刻,尚未结束可为空,False
+klm3_full_dim,dim_live_room,live_duration_ms,bigint,5,直播时长,毫秒；跨日分段按实际源记录保存,False
+klm3_full_dim,dim_live_room,source_record_id,string,6,来源记录编号,,False
+klm3_full_dim,dim_live_room,source_locator,string,7,来源记录位置,,False
+klm3_full_dim,dim_live_room,source_file,string,8,来源文件,,False
+klm3_full_dim,dim_live_room,source_revision,string,9,来源版本,,False
+klm3_full_dim,dim_live_room,room_key,string,10,场次键,唯一键；源 live_id 与场次时间生成,False
+klm3_full_dim,dim_photo,author_id,bigint,0,创作者编号,关联 dim_author.author_id,False
+klm3_full_dim,dim_photo,photo_id,bigint,1,视频编号,唯一键,False
+klm3_full_dim,dim_photo,duration_ms,bigint,2,视频时长,毫秒；来源 duration,False
+klm3_full_dim,dim_photo,display_type,int,3,展示形式,保留源编码,False
+klm3_full_dim,dim_photo,cover_title,string,4,封面标题,保留原文,False
+klm3_full_dim,dim_photo,video_texts,string,5,视频文本,保留 OCR 和字幕文本,False
+klm3_full_dim,dim_photo,source_record_id,string,6,来源记录编号,,False
+klm3_full_dim,dim_photo,source_locator,string,7,来源记录位置,,False
+klm3_full_dim,dim_photo,source_file,string,8,来源文件,,False
+klm3_full_dim,dim_photo,source_revision,string,9,来源版本,,False
+klm3_full_dim,dim_user,user_id,bigint,0,用户编号,唯一键；来源 user_id_set.csv,False
+klm3_full_dwd,dwd_live_comment,live_id,bigint,0,原始直播编号,来源 live_stream_id,False
+klm3_full_dwd,dwd_live_comment,user_id,bigint,1,用户编号,关联用户表,False
+klm3_full_dwd,dwd_live_comment,author_id,bigint,2,主播编号,关联创作者表,False
+klm3_full_dwd,dwd_live_comment,comment_content,string,3,评论内容,来源 content,False
+klm3_full_dwd,dwd_live_comment,comment_ts,timestamp,4,评论时刻,来源 comment_ts；Unix毫秒转换,False
+klm3_full_dwd,dwd_live_comment,source_record_id,string,5,评论记录编号,唯一键,False
+klm3_full_dwd,dwd_live_comment,source_locator,string,6,来源记录位置,,False
+klm3_full_dwd,dwd_live_comment,source_file,string,7,来源文件,,False
+klm3_full_dwd,dwd_live_comment,source_revision,string,8,来源版本,,False
+klm3_full_dwd,dwd_live_comment,event_hour,int,9,北京时间下的行为发生小时，0 至 23。,,False
+klm3_full_dwd,dwd_live_comment,ingest_batch,string,10,接入批次,,False
+klm3_full_dwd,dwd_live_comment,run_id,string,11,运行编号,,False
+klm3_full_dwd,dwd_live_comment,rule_version,string,12,清洗规则版本,,False
+klm3_full_dwd,dwd_live_comment,ingest_ts,timestamp,13,接入时刻,,False
+klm3_full_dwd,dwd_live_comment,quality_flags,array<string>,14,数据质量标记,,False
+klm3_full_dwd,dwd_live_comment,is_duplicate_candidate,boolean,15,重复候选标记,,False
+klm3_full_dwd,dwd_live_exposure,live_id,bigint,0,原始直播编号,关联直播场次时核对唯一性,False
+klm3_full_dwd,dwd_live_exposure,user_id,bigint,1,用户编号,关联用户表,False
+klm3_full_dwd,dwd_live_exposure,author_id,bigint,2,主播编号,关联创作者表,False
+klm3_full_dwd,dwd_live_exposure,show_ts,timestamp,3,曝光时刻,来源 show_timestamp,False
+klm3_full_dwd,dwd_live_exposure,source_record_id,string,4,曝光记录编号,唯一键,False
+klm3_full_dwd,dwd_live_exposure,source_locator,string,5,来源记录位置,,False
+klm3_full_dwd,dwd_live_exposure,source_file,string,6,来源文件,,False
+klm3_full_dwd,dwd_live_exposure,source_revision,string,7,来源版本,,False
+klm3_full_dwd,dwd_live_exposure,event_hour,int,8,北京时间下的行为发生小时，0 至 23。,,False
+klm3_full_dwd,dwd_live_exposure,ingest_batch,string,9,接入批次,,False
+klm3_full_dwd,dwd_live_exposure,run_id,string,10,运行编号,,False
+klm3_full_dwd,dwd_live_exposure,rule_version,string,11,清洗规则版本,,False
+klm3_full_dwd,dwd_live_exposure,ingest_ts,timestamp,12,接入时刻,,False
+klm3_full_dwd,dwd_live_exposure,quality_flags,array<string>,13,数据质量标记,,False
+klm3_full_dwd,dwd_live_exposure,is_duplicate_candidate,boolean,14,重复候选标记,,False
+klm3_full_dwd,dwd_live_like,live_id,bigint,0,原始直播编号,保留源编号,False
+klm3_full_dwd,dwd_live_like,user_id,bigint,1,用户编号,关联用户表,False
+klm3_full_dwd,dwd_live_like,like_ts,timestamp,2,点赞时刻,来源 like_timestamp,False
+klm3_full_dwd,dwd_live_like,source_record_id,string,3,点赞记录编号,唯一键,False
+klm3_full_dwd,dwd_live_like,source_locator,string,4,来源记录位置,,False
+klm3_full_dwd,dwd_live_like,source_file,string,5,来源文件,,False
+klm3_full_dwd,dwd_live_like,source_revision,string,6,来源版本,,False
+klm3_full_dwd,dwd_live_like,event_hour,int,7,北京时间下的行为发生小时，0 至 23。,,False
+klm3_full_dwd,dwd_live_like,author_id,bigint,8,主播编号,由唯一场次映射补齐并标明来源,False
+klm3_full_dwd,dwd_live_like,ingest_batch,string,9,接入批次,,False
+klm3_full_dwd,dwd_live_like,run_id,string,10,运行编号,,False
+klm3_full_dwd,dwd_live_like,rule_version,string,11,清洗规则版本,,False
+klm3_full_dwd,dwd_live_like,ingest_ts,timestamp,12,接入时刻,,False
+klm3_full_dwd,dwd_live_like,quality_flags,array<string>,13,数据质量标记,,False
+klm3_full_dwd,dwd_live_like,is_duplicate_candidate,boolean,14,重复候选标记,,False
+klm3_full_dwd,dwd_live_questionnaire,live_id,bigint,0,原始直播编号,来源 live_stream_id,False
+klm3_full_dwd,dwd_live_questionnaire,author_id,bigint,1,主播编号,核对与直播间一致,False
+klm3_full_dwd,dwd_live_questionnaire,user_id,bigint,2,回答者编号,关联用户表,False
+klm3_full_dwd,dwd_live_questionnaire,select_option_raw,string,3,第一题原始回答,原始 JSON 字符串,False
+klm3_full_dwd,dwd_live_questionnaire,second_select_option_raw,string,4,第二题原始回答,原始 JSON 字符串,False
+klm3_full_dwd,dwd_live_questionnaire,source_record_id,string,5,回答记录编号,唯一键,False
+klm3_full_dwd,dwd_live_questionnaire,source_locator,string,6,来源记录位置,,False
+klm3_full_dwd,dwd_live_questionnaire,source_file,string,7,来源文件,,False
+klm3_full_dwd,dwd_live_questionnaire,source_revision,string,8,来源版本,,False
+klm3_full_dwd,dwd_live_questionnaire,select_options,array<string>,9,第一题选项,解析后的选项数组,False
+klm3_full_dwd,dwd_live_questionnaire,second_select_options,array<string>,10,第二题选项,解析后的选项数组,False
+klm3_full_dwd,dwd_live_questionnaire,response_status,string,11,回答检查结果,有效、多答、冲突或解析失败,False
+klm3_full_dwd,dwd_live_questionnaire,link_status,string,12,观看关联结果,唯一关联、无匹配或多个候选,False
+klm3_full_dwd,dwd_live_questionnaire,run_id,string,13,运行编号,,False
+klm3_full_dwd,dwd_live_questionnaire,rule_version,string,14,清洗规则版本,,False
+klm3_full_dwd,dwd_live_questionnaire,ingest_ts,timestamp,15,接入时刻,,False
+klm3_full_dwd,dwd_live_questionnaire,quality_flags,array<string>,16,数据质量标记,,False
+klm3_full_dwd,dwd_live_questionnaire,is_duplicate_candidate,boolean,17,重复候选标记,,False
+klm3_full_dwd,dwd_live_share,user_id,bigint,0,用户编号,关联用户表,False
+klm3_full_dwd,dwd_live_share,live_id,bigint,1,原始直播编号,保留源编号,False
+klm3_full_dwd,dwd_live_share,author_id,bigint,2,主播编号,关联创作者表,False
+klm3_full_dwd,dwd_live_share,share_ts,timestamp,3,分享时刻,来源 share_timestamp,False
+klm3_full_dwd,dwd_live_share,is_share_success,int,4,是否分享成功,保留源结果,False
+klm3_full_dwd,dwd_live_share,source_record_id,string,5,分享记录编号,唯一键,False
+klm3_full_dwd,dwd_live_share,source_locator,string,6,来源记录位置,,False
+klm3_full_dwd,dwd_live_share,source_file,string,7,来源文件,,False
+klm3_full_dwd,dwd_live_share,source_revision,string,8,来源版本,,False
+klm3_full_dwd,dwd_live_share,event_hour,int,9,北京时间下的行为发生小时，0 至 23。,,False
+klm3_full_dwd,dwd_live_share,ingest_batch,string,10,接入批次,,False
+klm3_full_dwd,dwd_live_share,run_id,string,11,运行编号,,False
+klm3_full_dwd,dwd_live_share,rule_version,string,12,清洗规则版本,,False
+klm3_full_dwd,dwd_live_share,ingest_ts,timestamp,13,接入时刻,,False
+klm3_full_dwd,dwd_live_share,quality_flags,array<string>,14,数据质量标记,,False
+klm3_full_dwd,dwd_live_share,is_duplicate_candidate,boolean,15,重复候选标记,,False
+klm3_full_dwd,dwd_live_view,user_id,bigint,0,用户编号,关联 dim_user.user_id,False
+klm3_full_dwd,dwd_live_view,author_id,bigint,1,主播编号,关联 dim_author.author_id,False
+klm3_full_dwd,dwd_live_view,live_id,bigint,2,原始直播编号,保留源编号,False
+klm3_full_dwd,dwd_live_view,start_ts,timestamp,3,观看开始时刻,来源 live_play_start_timestamp,False
+klm3_full_dwd,dwd_live_view,end_ts,timestamp,4,观看结束时刻,来源 live_play_end_timestamp,False
+klm3_full_dwd,dwd_live_view,source_p_date,string,5,原始日期分区,保留 p_date,False
+klm3_full_dwd,dwd_live_view,live_source_category,string,6,进入页面来源,关注、搜索、广场等源编码,False
+klm3_full_dwd,dwd_live_view,enter_live_action,string,7,进入动作,点击、滑动、自动等源编码,False
+klm3_full_dwd,dwd_live_view,is_auto_play,int,8,是否自动进入,保留源标志,False
+klm3_full_dwd,dwd_live_view,is_follow_enter,int,9,进入时是否关注主播,保留源标志,False
+klm3_full_dwd,dwd_live_view,is_follow_leave,int,10,离开时是否关注主播,保留源标志,False
+klm3_full_dwd,dwd_live_view,play_duration_ms,bigint,11,原始观看时长,毫秒；来源 play_duration,False
+klm3_full_dwd,dwd_live_view,like_cnt,bigint,12,本次观看点赞次数,与点赞事件表分别统计,False
+klm3_full_dwd,dwd_live_view,comment_cnt,bigint,13,本次观看评论次数,包含语音评论,False
+klm3_full_dwd,dwd_live_view,send_gift_cnt,bigint,14,赠礼操作次数,按次数统计,False
+klm3_full_dwd,dwd_live_view,send_gift_num,bigint,15,礼物数量,按数量统计,False
+klm3_full_dwd,dwd_live_view,follow_author_cnt,bigint,16,关注次数,保留源计数,False
+klm3_full_dwd,dwd_live_view,cancel_follow_author_cnt,bigint,17,取消关注次数,保留源计数,False
+klm3_full_dwd,dwd_live_view,share_cnt,bigint,18,分享次数,保留源计数,False
+klm3_full_dwd,dwd_live_view,report_live_cnt,bigint,19,举报次数,保留源计数,False
+klm3_full_dwd,dwd_live_view,source_record_id,string,20,观看记录编号,唯一键；标识一条原始观看,False
+klm3_full_dwd,dwd_live_view,source_locator,string,21,来源记录位置,,False
+klm3_full_dwd,dwd_live_view,source_file,string,22,来源文件,,False
+klm3_full_dwd,dwd_live_view,source_revision,string,23,来源版本,,False
+klm3_full_dwd,dwd_live_view,event_hour,int,24,观看开始小时,0—23,False
+klm3_full_dwd,dwd_live_view,elapsed_ms,bigint,25,开始至结束的时间差,毫秒；与原始时长分别保存,False
+klm3_full_dwd,dwd_live_view,room_key,string,26,匹配的场次键,关联 dim_live_room.room_key；匹配不唯一时为空并记录原因,False
+klm3_full_dwd,dwd_live_view,room_link_status,string,27,直播场次关联状态,,False
+klm3_full_dwd,dwd_live_view,ingest_batch,string,28,接入批次,,False
+klm3_full_dwd,dwd_live_view,run_id,string,29,运行编号,,False
+klm3_full_dwd,dwd_live_view,rule_version,string,30,清洗规则版本,,False
+klm3_full_dwd,dwd_live_view,ingest_ts,timestamp,31,接入时刻,,False
+klm3_full_dwd,dwd_live_view,quality_flags,array<string>,32,数据质量标记,,False
+klm3_full_dwd,dwd_live_view,is_duplicate_candidate,boolean,33,重复候选标记,,False
+klm3_full_dwd,dwd_photo_interaction_source,user_id,bigint,0,用户编号,关联用户表,False
+klm3_full_dwd,dwd_photo_interaction_source,photo_id,bigint,1,视频编号,关联短视频表,False
+klm3_full_dwd,dwd_photo_interaction_source,author_id,bigint,2,创作者编号,关联创作者表,False
+klm3_full_dwd,dwd_photo_interaction_source,show_cnt,bigint,3,曝光次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,complete_play_cnt,bigint,4,完整播放次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,play_progress,double,5,平均播放进度,"范围 [0,1]",False
+klm3_full_dwd,dwd_photo_interaction_source,like_cnt,bigint,6,点赞次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,cancel_like_cnt,bigint,7,取消点赞次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,direct_comment_cnt,bigint,8,直接评论次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,reply_comment_cnt,bigint,9,回复评论次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,comment_stay_duration_ms,bigint,10,评论区停留时长,毫秒；来源 comment_stay_duration,False
+klm3_full_dwd,dwd_photo_interaction_source,follow_cnt,bigint,11,关注次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,cancel_follow_cnt,bigint,12,取消关注次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,share_cnt,bigint,13,成功分享次数,保留源计数,False
+klm3_full_dwd,dwd_photo_interaction_source,source_record_id,string,14,来源记录编号,唯一键,False
+klm3_full_dwd,dwd_photo_interaction_source,source_locator,string,15,来源记录位置,,False
+klm3_full_dwd,dwd_photo_interaction_source,source_file,string,16,来源文件,,False
+klm3_full_dwd,dwd_photo_interaction_source,source_revision,string,17,来源版本,,False
+klm3_full_dwd,dwd_photo_interaction_source,run_id,string,18,运行编号,,False
+klm3_full_dwd,dwd_photo_interaction_source,rule_version,string,19,清洗规则版本,,False
+klm3_full_dwd,dwd_photo_interaction_source,ingest_ts,timestamp,20,接入时刻,,False
+klm3_full_dwd,dwd_photo_interaction_source,quality_flags,array<string>,21,数据质量标记,,False
+klm3_full_dwd,dwd_photo_interaction_source,is_duplicate_candidate,boolean,22,重复候选标记,,False
+klm3_full_dwd,dwd_photo_play,user_id,bigint,0,用户编号,关联 dim_user.user_id,False
+klm3_full_dwd,dwd_photo_play,photo_id,bigint,1,视频编号,关联 dim_photo.photo_id,False
+klm3_full_dwd,dwd_photo_play,author_id,bigint,2,创作者编号,关联 dim_author.author_id,False
+klm3_full_dwd,dwd_photo_play,enter_ts,timestamp,3,进入播放页时刻,来源 enter_timestamp,False
+klm3_full_dwd,dwd_photo_play,leave_ts,timestamp,4,离开播放页时刻,来源 leave_timestamp,False
+klm3_full_dwd,dwd_photo_play,enter_play_type,string,5,进入播放的方式,点击、滑动、自动等源编码,False
+klm3_full_dwd,dwd_photo_play,is_complete_play,int,6,是否完整播放,实际有效编码在接入时登记,False
+klm3_full_dwd,dwd_photo_play,like_status_type,int,7,点赞状态变化,新点赞、取消、保持等源编码,False
+klm3_full_dwd,dwd_photo_play,is_follow_before_play,int,8,播放前是否关注,保留源编码,False
+klm3_full_dwd,dwd_photo_play,is_follow_after_play,int,9,播放后是否关注,保留源编码,False
+klm3_full_dwd,dwd_photo_play,source_record_id,string,10,播放记录编号,唯一键；标识一条原始播放,False
+klm3_full_dwd,dwd_photo_play,source_locator,string,11,来源记录位置,,False
+klm3_full_dwd,dwd_photo_play,source_file,string,12,来源文件,,False
+klm3_full_dwd,dwd_photo_play,source_revision,string,13,来源版本,,False
+klm3_full_dwd,dwd_photo_play,event_hour,int,14,播放开始小时,0—23,False
+klm3_full_dwd,dwd_photo_play,watch_ms,bigint,15,观看时长,leave_ts－enter_ts，毫秒,False
+klm3_full_dwd,dwd_photo_play,ingest_batch,string,16,接入批次,,False
+klm3_full_dwd,dwd_photo_play,run_id,string,17,运行编号,,False
+klm3_full_dwd,dwd_photo_play,rule_version,string,18,清洗规则版本,,False
+klm3_full_dwd,dwd_photo_play,ingest_ts,timestamp,19,接入时刻,,False
+klm3_full_dwd,dwd_photo_play,quality_flags,array<string>,20,数据质量标记,,False
+klm3_full_dwd,dwd_photo_play,is_duplicate_candidate,boolean,21,重复候选标记,,False
+klm3_full_dws,dws_author_domain_day,domain,string,0,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_dws,dws_author_domain_day,author_id,bigint,1,匿名创作者／主播 ID。,,False
+klm3_full_dws,dws_author_domain_day,view_count,bigint,2,有效观看记录数。,,False
+klm3_full_dws,dws_author_domain_day,viewer_count,bigint,3,当前分组内去重观看用户数。,,False
+klm3_full_dws,dws_author_domain_day,watch_ms,bigint,4,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_dws,dws_author_domain_day,complete_play_count,bigint,5,完整播放标记为 1 的观看记录数。,,False
+klm3_full_dws,dws_author_domain_day,complete_flag_count,bigint,6,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_dws,dws_author_domain_day,interaction_view_count,bigint,7,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_dws,dws_author_domain_day,interaction_valid_view_count,bigint,8,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_dws,dws_category_day,category_key,string,0,由四级类别路径生成的 SHA-256 标识。,,False
+klm3_full_dws,dws_category_day,view_count,bigint,1,有效观看记录数。,,False
+klm3_full_dws,dws_category_day,viewer_count,bigint,2,当前分组内去重观看用户数。,,False
+klm3_full_dws,dws_category_day,watch_ms,bigint,3,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_dws,dws_category_day,complete_play_count,bigint,4,完整播放标记为 1 的观看记录数。,,False
+klm3_full_dws,dws_category_day,complete_flag_count,bigint,5,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_dws,dws_category_day,interaction_view_count,bigint,6,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_dws,dws_category_day,interaction_valid_view_count,bigint,7,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_dws,dws_domain_day,domain,string,0,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_dws,dws_domain_day,view_count,bigint,1,有效观看记录数。,,False
+klm3_full_dws,dws_domain_day,viewer_count,bigint,2,当前分组内去重观看用户数。,,False
+klm3_full_dws,dws_domain_day,watch_ms,bigint,3,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_dws,dws_domain_day,complete_play_count,bigint,4,完整播放标记为 1 的观看记录数。,,False
+klm3_full_dws,dws_domain_day,complete_flag_count,bigint,5,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_dws,dws_domain_day,interaction_view_count,bigint,6,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_dws,dws_domain_day,interaction_valid_view_count,bigint,7,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_dws,dws_live_room_day,room_key,string,0,由直播编号、创作者和场次开始时刻生成的 SHA-256 场次标识。,,False
+klm3_full_dws,dws_live_room_day,view_count,bigint,1,有效观看记录数。,,False
+klm3_full_dws,dws_live_room_day,viewer_count,bigint,2,当前分组内去重观看用户数。,,False
+klm3_full_dws,dws_live_room_day,watch_ms,bigint,3,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_dws,dws_live_room_day,complete_play_count,bigint,4,完整播放标记为 1 的观看记录数。,,False
+klm3_full_dws,dws_live_room_day,complete_flag_count,bigint,5,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_dws,dws_live_room_day,interaction_view_count,bigint,6,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_dws,dws_live_room_day,interaction_valid_view_count,bigint,7,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_dws,dws_photo_day,photo_id,bigint,0,匿名短视频 ID。,,False
+klm3_full_dws,dws_photo_day,view_count,bigint,1,有效观看记录数。,,False
+klm3_full_dws,dws_photo_day,viewer_count,bigint,2,当前分组内去重观看用户数。,,False
+klm3_full_dws,dws_photo_day,watch_ms,bigint,3,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_dws,dws_photo_day,complete_play_count,bigint,4,完整播放标记为 1 的观看记录数。,,False
+klm3_full_dws,dws_photo_day,complete_flag_count,bigint,5,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_dws,dws_photo_day,interaction_view_count,bigint,6,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_dws,dws_photo_day,interaction_valid_view_count,bigint,7,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_dws,dws_user_domain_day,domain,string,0,内容场景，photo 为短视频，live 为直播。,,False
+klm3_full_dws,dws_user_domain_day,user_id,bigint,1,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_dws,dws_user_domain_day,view_count,bigint,2,有效观看记录数。,,False
+klm3_full_dws,dws_user_domain_day,viewer_count,bigint,3,当前分组内去重观看用户数。,,False
+klm3_full_dws,dws_user_domain_day,watch_ms,bigint,4,有效观看时长，毫秒；汇总表保存分组内合计。,,False
+klm3_full_dws,dws_user_domain_day,complete_play_count,bigint,5,完整播放标记为 1 的观看记录数。,,False
+klm3_full_dws,dws_user_domain_day,complete_flag_count,bigint,6,完整播放标记为 0 或 1 的观看记录数。,,False
+klm3_full_dws,dws_user_domain_day,interaction_view_count,bigint,7,互动字段有效且至少一项互动次数大于 0 的直播观看记录数。,,False
+klm3_full_dws,dws_user_domain_day,interaction_valid_view_count,bigint,8,所需互动次数字段均有效的直播观看记录数。,,False
+klm3_full_ods,ods_author_profile,author_id,string,0,匿名创作者／主播 ID。,,False
+klm3_full_ods,ods_author_profile,is_photo_author,string,1,是否发布短视频：1 是，0 否。,,False
+klm3_full_ods,ods_author_profile,is_live_author,string,2,是否进行直播：1 是，0 否。,,False
+klm3_full_ods,ods_author_profile,gender,string,3,创作者性别：M 男，F 女，U 未知。,,False
+klm3_full_ods,ods_author_profile,age_segment,string,4,创作者年龄段：0—12、12—17、18—23、24—30、31—40、41—49、50+或未知；保留源编码。,,False
+klm3_full_ods,ods_author_profile,fans_user_num,string,5,创作者粉丝数量桶，范围从 0—1k 到 1000w+；不是精确人数。,,False
+klm3_full_ods,ods_author_profile,source_record_id,string,6,来源记录编号,,False
+klm3_full_ods,ods_author_profile,source_locator,string,7,来源记录位置,,False
+klm3_full_ods,ods_author_profile,source_file,string,8,来源文件,,False
+klm3_full_ods,ods_author_profile,source_revision,string,9,来源版本,,False
+klm3_full_ods,ods_live_comment,live_stream_id,string,0,匿名直播间／场次 ID；入仓统一为 live_id。,,False
+klm3_full_ods,ods_live_comment,user_id,string,1,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_ods,ods_live_comment,author_id,string,2,匿名创作者／主播 ID。,,False
+klm3_full_ods,ods_live_comment,content,string,3,评论文本。,,False
+klm3_full_ods,ods_live_comment,comment_ts,string,4,Unix 毫秒时间戳。,,False
+klm3_full_ods,ods_live_comment,source_record_id,string,5,来源记录编号,,False
+klm3_full_ods,ods_live_comment,source_locator,string,6,来源记录位置,,False
+klm3_full_ods,ods_live_comment,source_file,string,7,来源文件,,False
+klm3_full_ods,ods_live_comment,source_revision,string,8,来源版本,,False
+klm3_full_ods,ods_live_interaction,user_id,string,0,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_ods,ods_live_interaction,author_id,string,1,匿名创作者／主播 ID。,,False
+klm3_full_ods,ods_live_interaction,live_id,string,2,匿名直播间／场次 ID。,,False
+klm3_full_ods,ods_live_interaction,live_play_start_timestamp,string,3,直播观看开始时刻，毫秒精度。,,False
+klm3_full_ods,ods_live_interaction,live_play_end_timestamp,string,4,直播观看结束时刻，毫秒精度。,,False
+klm3_full_ods,ods_live_interaction,p_date,string,5,来源日期分区，yyyyMMdd 格式。,,False
+klm3_full_ods,ods_live_interaction,live_source_category,string,6,进入直播间的页面来源，如关注、附近、信息流、搜索、个人页或直播广场。,,False
+klm3_full_ods,ods_live_interaction,enter_live_action,string,7,进入动作：点击、上下滑动、重新进入、自动进入或未知。,,False
+klm3_full_ods,ods_live_interaction,is_auto_play,string,8,是否自动播放进入直播。,,False
+klm3_full_ods,ods_live_interaction,is_follow_enter,string,9,进入时是否关注该主播。,,False
+klm3_full_ods,ods_live_interaction,is_follow_leave,string,10,离开时是否关注该主播。,,False
+klm3_full_ods,ods_live_interaction,play_duration,string,11,直播观看时长，毫秒。,,False
+klm3_full_ods,ods_live_interaction,like_cnt,string,12,点赞次数；live_interaction 中为该次观看内的汇总次数。,,False
+klm3_full_ods,ods_live_interaction,comment_cnt,string,13,评论次数，包括语音评论。,,False
+klm3_full_ods,ods_live_interaction,send_gift_cnt,string,14,赠礼操作次数。,,False
+klm3_full_ods,ods_live_interaction,send_gift_num,string,15,赠送的虚拟礼物数量。,,False
+klm3_full_ods,ods_live_interaction,follow_author_cnt,string,16,本次观看中的关注操作次数。,,False
+klm3_full_ods,ods_live_interaction,cancel_follow_author_cnt,string,17,本次观看中的取消关注操作次数。,,False
+klm3_full_ods,ods_live_interaction,share_cnt,string,18,分享次数；photo_interaction 中为成功分享次数。,,False
+klm3_full_ods,ods_live_interaction,report_live_cnt,string,19,举报直播间的操作次数。,,False
+klm3_full_ods,ods_live_interaction,source_record_id,string,20,来源记录编号,,False
+klm3_full_ods,ods_live_interaction,source_locator,string,21,来源记录位置,,False
+klm3_full_ods,ods_live_interaction,source_file,string,22,来源文件,,False
+klm3_full_ods,ods_live_interaction,source_revision,string,23,来源版本,,False
+klm3_full_ods,ods_live_like,user_id,string,0,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_ods,ods_live_like,live_id,string,1,匿名直播间／场次 ID。,,False
+klm3_full_ods,ods_live_like,like_timestamp,string,2,点赞时刻，毫秒精度。,,False
+klm3_full_ods,ods_live_like,source_record_id,string,3,来源记录编号,,False
+klm3_full_ods,ods_live_like,source_locator,string,4,来源记录位置,,False
+klm3_full_ods,ods_live_like,source_file,string,5,来源文件,,False
+klm3_full_ods,ods_live_like,source_revision,string,6,来源版本,,False
+klm3_full_ods,ods_live_questionnaire,author_id,string,0,匿名创作者／主播 ID。,,False
+klm3_full_ods,ods_live_questionnaire,live_stream_id,string,1,匿名直播间／场次 ID；入仓统一为 live_id。,,False
+klm3_full_ods,ods_live_questionnaire,user_id,string,2,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_ods,ods_live_questionnaire,select_option,string,3,问卷第一道选择题的原始回答。,,False
+klm3_full_ods,ods_live_questionnaire,second_select_option,string,4,问卷第二道选择题的原始回答。,,False
+klm3_full_ods,ods_live_questionnaire,source_record_id,string,5,来源记录编号,,False
+klm3_full_ods,ods_live_questionnaire,source_locator,string,6,来源记录位置,,False
+klm3_full_ods,ods_live_questionnaire,source_file,string,7,来源文件,,False
+klm3_full_ods,ods_live_questionnaire,source_revision,string,8,来源版本,,False
+klm3_full_ods,ods_live_room_meta,col,array<string>,0,来源 Parquet 保留的原始字符串数组字段。,,False
+klm3_full_ods,ods_live_room_set,live_id,string,0,匿名直播间／场次 ID。,,False
+klm3_full_ods,ods_live_room_set,source_record_id,string,1,来源记录编号,,False
+klm3_full_ods,ods_live_room_set,source_locator,string,2,来源记录位置,,False
+klm3_full_ods,ods_live_room_set,source_file,string,3,来源文件,,False
+klm3_full_ods,ods_live_room_set,source_revision,string,4,来源版本,,False
+klm3_full_ods,ods_live_share,user_id,string,0,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_ods,ods_live_share,live_id,string,1,匿名直播间／场次 ID。,,False
+klm3_full_ods,ods_live_share,author_id,string,2,匿名创作者／主播 ID。,,False
+klm3_full_ods,ods_live_share,share_timestamp,string,3,分享时刻，毫秒精度。,,False
+klm3_full_ods,ods_live_share,is_share_success,string,4,分享操作是否成功。,,False
+klm3_full_ods,ods_live_share,source_record_id,string,5,来源记录编号,,False
+klm3_full_ods,ods_live_share,source_locator,string,6,来源记录位置,,False
+klm3_full_ods,ods_live_share,source_file,string,7,来源文件,,False
+klm3_full_ods,ods_live_share,source_revision,string,8,来源版本,,False
+klm3_full_ods,ods_live_show,col,array<string>,0,来源 Parquet 保留的原始字符串数组字段。,,False
+klm3_full_ods,ods_photo_id_set,photo_id,string,0,匿名短视频 ID。,,False
+klm3_full_ods,ods_photo_id_set,source_record_id,string,1,来源记录编号,,False
+klm3_full_ods,ods_photo_id_set,source_locator,string,2,来源记录位置,,False
+klm3_full_ods,ods_photo_id_set,source_file,string,3,来源文件,,False
+klm3_full_ods,ods_photo_id_set,source_revision,string,4,来源版本,,False
+klm3_full_ods,ods_photo_interaction,user_id,string,0,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_ods,ods_photo_interaction,photo_id,string,1,匿名短视频 ID。,,False
+klm3_full_ods,ods_photo_interaction,author_id,string,2,匿名创作者／主播 ID。,,False
+klm3_full_ods,ods_photo_interaction,show_cnt,string,3,曝光次数。,,False
+klm3_full_ods,ods_photo_interaction,complete_play_cnt,string,4,完整播放次数。,,False
+klm3_full_ods,ods_photo_interaction,play_progress,string,5,"平均播放进度，范围 [0,1]。",,False
+klm3_full_ods,ods_photo_interaction,like_cnt,string,6,点赞次数；live_interaction 中为该次观看内的汇总次数。,,False
+klm3_full_ods,ods_photo_interaction,cancel_like_cnt,string,7,取消点赞次数。,,False
+klm3_full_ods,ods_photo_interaction,direct_comment_cnt,string,8,直接评论次数。,,False
+klm3_full_ods,ods_photo_interaction,reply_comment_cnt,string,9,回复其他评论次数。,,False
+klm3_full_ods,ods_photo_interaction,comment_stay_duration,string,10,评论区停留时长，毫秒。,,False
+klm3_full_ods,ods_photo_interaction,follow_cnt,string,11,归属于该短视频的关注创作者次数。,,False
+klm3_full_ods,ods_photo_interaction,cancel_follow_cnt,string,12,归属于该短视频的取消关注次数。,,False
+klm3_full_ods,ods_photo_interaction,share_cnt,string,13,分享次数；photo_interaction 中为成功分享次数。,,False
+klm3_full_ods,ods_photo_interaction,source_record_id,string,14,来源记录编号,,False
+klm3_full_ods,ods_photo_interaction,source_locator,string,15,来源记录位置,,False
+klm3_full_ods,ods_photo_interaction,source_file,string,16,来源文件,,False
+klm3_full_ods,ods_photo_interaction,source_revision,string,17,来源版本,,False
+klm3_full_ods,ods_photo_meta,author_id,bigint,0,匿名创作者／主播 ID。,,False
+klm3_full_ods,ods_photo_meta,photo_id,bigint,1,匿名短视频 ID。,,False
+klm3_full_ods,ods_photo_meta,duration,double,2,短视频时长，毫秒。,,False
+klm3_full_ods,ods_photo_meta,display_type,bigint,3,来源展示形式编码。,,False
+klm3_full_ods,ods_photo_meta,cover_title,string,4,封面标题文本。,,False
+klm3_full_ods,ods_photo_meta,video_texts,string,5,视频内文本，包括 OCR 和字幕。,,False
+klm3_full_ods,ods_photo_meta,source_record_id,string,6,来源记录编号,,False
+klm3_full_ods,ods_photo_meta,source_locator,string,7,来源记录位置,,False
+klm3_full_ods,ods_photo_meta,source_file,string,8,来源文件,,False
+klm3_full_ods,ods_photo_meta,source_revision,string,9,来源版本,,False
+klm3_full_ods,ods_photo_play,col,array<string>,0,来源 Parquet 保留的原始字符串数组字段。,,False
+klm3_full_ods,ods_photo_tag,photo_id,string,0,匿名短视频 ID。,,False
+klm3_full_ods,ods_photo_tag,first_level_category_name,string,1,一级类别名。,,False
+klm3_full_ods,ods_photo_tag,second_level_category_name,string,2,二级类别名。,,False
+klm3_full_ods,ods_photo_tag,third_level_category_name,string,3,三级类别名。,,False
+klm3_full_ods,ods_photo_tag,fourth_level_category_name,string,4,四级类别名。,,False
+klm3_full_ods,ods_photo_tag,source_record_id,string,5,来源记录编号,,False
+klm3_full_ods,ods_photo_tag,source_locator,string,6,来源记录位置,,False
+klm3_full_ods,ods_photo_tag,source_file,string,7,来源文件,,False
+klm3_full_ods,ods_photo_tag,source_revision,string,8,来源版本,,False
+klm3_full_ods,ods_user_id_set,user_id,string,0,匿名用户 ID；问卷中为回答者 ID，评论中为评论者 ID。,,False
+klm3_full_ods,ods_user_id_set,source_record_id,string,1,来源记录编号,,False
+klm3_full_ods,ods_user_id_set,source_locator,string,2,来源记录位置,,False
+klm3_full_ods,ods_user_id_set,source_file,string,3,来源文件,,False
+klm3_full_ods,ods_user_id_set,source_revision,string,4,来源版本,,False
+klm3_full_ads,ads_cross_domain_followup_day,anchor_date,date,0,短视频起点日期,按结束时刻的业务日期,True
+klm3_full_ads,ads_followup_lag_hist,anchor_date,date,0,跨域观察起点所在的北京时间日期。,,True
+klm3_full_ads,ads_hourly_activity,event_date,date,0,行为开始时刻所在的北京时间日期。,,True
+klm3_full_ads,ads_overview_day,stat_date,date,0,按北京时间划分的统计日期。,,True
+klm3_full_dwd,dwd_live_comment,event_date,date,0,评论日期,日期分区,True
+klm3_full_dwd,dwd_live_exposure,event_date,date,0,曝光日期,日期分区,True
+klm3_full_dwd,dwd_live_like,event_date,date,0,点赞日期,日期分区,True
+klm3_full_dwd,dwd_live_questionnaire,ingest_batch,string,0,接入批次,,True
+klm3_full_dwd,dwd_live_share,event_date,date,0,分享日期,日期分区,True
+klm3_full_dwd,dwd_live_view,event_date,date,0,观看开始日期,日期分区；关联 dim_date.event_date,True
+klm3_full_dwd,dwd_photo_interaction_source,ingest_batch,string,0,接入批次,,True
+klm3_full_dwd,dwd_photo_play,event_date,date,0,播放开始日期,日期分区；关联 dim_date.event_date,True
+klm3_full_dws,dws_author_domain_day,stat_date,date,0,按北京时间划分的统计日期。,,True
+klm3_full_dws,dws_category_day,stat_date,date,0,按北京时间划分的统计日期。,,True
+klm3_full_dws,dws_domain_day,stat_date,date,0,按北京时间划分的统计日期。,,True
+klm3_full_dws,dws_live_room_day,stat_date,date,0,按北京时间划分的统计日期。,,True
+klm3_full_dws,dws_photo_day,stat_date,date,0,按北京时间划分的统计日期。,,True
+klm3_full_dws,dws_user_domain_day,stat_date,date,0,按北京时间划分的统计日期。,,True

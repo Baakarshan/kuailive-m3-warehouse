@@ -1,0 +1,145 @@
+{
+  "version": "20261112T065055Z-dc613c",
+  "tables": [
+    {
+      "file": "ads/ads_category_rank.csv",
+      "rows": 57367,
+      "columns": [
+        "period_id",
+        "level",
+        "category_path",
+        "view_count",
+        "viewer_count",
+        "watch_ms",
+        "complete_play_count",
+        "complete_flag_count",
+        "interaction_view_count",
+        "interaction_valid_view_count"
+      ]
+    },
+    {
+      "file": "ads/ads_creator_rank.csv",
+      "rows": 340000,
+      "columns": [
+        "period_id",
+        "domain",
+        "author_id",
+        "view_count",
+        "viewer_count",
+        "watch_ms",
+        "complete_play_count",
+        "complete_flag_count",
+        "interaction_view_count",
+        "interaction_valid_view_count"
+      ]
+    },
+    {
+      "file": "ads/ads_cross_domain_followup_day.csv",
+      "rows": 56,
+      "columns": [
+        "eligible_anchor_count",
+        "matched_anchor_count",
+        "censored_anchor_count",
+        "window_hours",
+        "followup_ratio",
+        "anchor_date"
+      ]
+    },
+    {
+      "file": "ads/ads_cross_domain_period.csv",
+      "rows": 68,
+      "columns": [
+        "period_id",
+        "photo_count",
+        "live_count",
+        "intersection_count",
+        "union_count",
+        "entity"
+      ]
+    },
+    {
+      "file": "ads/ads_followup_lag_hist.csv",
+      "rows": 165,
+      "columns": [
+        "lag_bucket",
+        "count",
+        "window_hours",
+        "anchor_date"
+      ]
+    },
+    {
+      "file": "ads/ads_hourly_activity.csv",
+      "rows": 1344,
+      "columns": [
+        "event_hour",
+        "domain",
+        "view_count",
+        "viewer_count",
+        "watch_ms",
+        "complete_play_count",
+        "complete_flag_count",
+        "interaction_view_count",
+        "interaction_valid_view_count",
+        "event_date"
+      ]
+    },
+    {
+      "file": "ads/ads_overview_day.csv",
+      "rows": 56,
+      "columns": [
+        "domain",
+        "view_count",
+        "viewer_count",
+        "watch_ms",
+        "complete_play_count",
+        "complete_flag_count",
+        "interaction_view_count",
+        "interaction_valid_view_count",
+        "stat_date"
+      ]
+    },
+    {
+      "file": "ads/ads_quality_summary.csv",
+      "rows": 107,
+      "columns": [
+        "actual",
+        "blocking",
+        "expected",
+        "passed",
+        "rule",
+        "run_id",
+        "table_name"
+      ]
+    },
+    {
+      "file": "ads/ads_watch_distribution.csv",
+      "rows": 340,
+      "columns": [
+        "period_id",
+        "domain",
+        "bucket",
+        "view_count"
+      ]
+    },
+    {
+      "file": "ads/ads_watch_quantiles.csv",
+      "rows": 68,
+      "columns": [
+        "period_id",
+        "domain",
+        "quantiles_ms"
+      ]
+    },
+    {
+      "file": "ads/dim_category.csv",
+      "rows": 846,
+      "columns": [
+        "category_key",
+        "level_1",
+        "level_2",
+        "level_3",
+        "level_4"
+      ]
+    }
+  ]
+}

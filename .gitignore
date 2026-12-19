@@ -18,3 +18,7 @@ deliverables/*.zip
 deliverables/交付校验清单.json
 
 .lark-slides/
+
+# PPT material CSVs are small, published aggregates for teammates.
+!artifacts/ppt-materials/data/
+!artifacts/ppt-materials/data/**

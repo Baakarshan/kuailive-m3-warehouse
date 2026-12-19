@@ -1,0 +1,2364 @@
+<presentation id="Ct8os6C9YlxU34d7Ev9cCVeFn1f" xmlns="https://www.larkoffice.com/sml/2.0" width="960" height="540">
+  <title>数据仓库答辩汇报</title>
+  <theme>
+    <textStyles>
+      <headline fontColor="rgba(31, 35, 41, 1)"/>
+      <sub-headline fontColor="rgba(31, 35, 41, 1)"/>
+      <body fontColor="rgba(31, 35, 41, 1)"/>
+      <caption fontColor="rgba(155, 158, 162, 1)" fontSize="14"/>
+    </textStyles>
+  </theme>
+  <slide id="pij">
+    <style>
+      <fill id="fij">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bRv">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>短视频与直播内容运营数仓系统</p>
+        </content>
+      </shape>
+      <shape width="432" height="90" topLeftX="48" topLeftY="215" type="text" id="bRT">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(50, 116, 161, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>2.19万</p>
+        </content>
+      </shape>
+      <shape width="432" height="40" topLeftX="48" topLeftY="312" type="text" id="bRi">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>公开样本用户</p>
+        </content>
+      </shape>
+      <shape width="432" height="90" topLeftX="480" topLeftY="215" type="text" id="bRp">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(217, 130, 75, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>1.47亿</p>
+        </content>
+      </shape>
+      <shape width="432" height="40" topLeftX="480" topLeftY="312" type="text" id="bRK">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>有效观看</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bRa">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>设计与实现 KuaiLive-M3 内容消费与短直联动</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bRR">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。设计与实现 KuaiLive-M3</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piE">
+    <style>
+      <fill id="fiE">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bRt">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>1.项目背景</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bRD">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>为内容与直播运营整理可复用的数据</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="48" topLeftY="215" type="text" id="bRx">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(50, 116, 161, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>28天</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="48" topLeftY="312" type="text" id="bRd">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>观察区间</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="336" topLeftY="215" type="text" id="bRr">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(217, 130, 75, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>15份</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="336" topLeftY="312" type="text" id="bRb">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>来源文件</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="624" topLeftY="215" type="text" id="bRl">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(129, 114, 179, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>3.89亿</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="624" topLeftY="312" type="text" id="bRJ">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>来源记录</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bRY">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>关注观看表现、创作者差异与短直衔接，统一用户、内容和时间关联。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bRH">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。保留用户、创作者、内容和时间关联，支持内容运营分析与后续跨域研究。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piR">
+    <style>
+      <fill id="fiR">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bRB">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>2.需求分析</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bRE">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>从使用者和运营判断确定分析内容</p>
+        </content>
+      </shape>
+      <table id="bRc" width="864" height="300" topLeftX="48" topLeftY="136">
+        <colgroup>
+          <col span="2" width="432"/>
+        </colgroup>
+        <tr height="50">
+          <td id="bRQ">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>使用者 / 主题</p>
+            </content>
+          </td>
+          <td id="bRA">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>需要回答的问题</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bRm">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>内容运营</p>
+            </content>
+          </td>
+          <td id="bRj">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>哪些类别获得观看，观看深度如何？</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bRg">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>直播运营</p>
+            </content>
+          </td>
+          <td id="bRy">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>用户从哪里进入，进入后是否停留？</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bRG">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>创作者运营</p>
+            </content>
+          </td>
+          <td id="bRw">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>哪些创作者覆盖广，哪些互动较多？</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bRu">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>短直联动</p>
+            </content>
+          </td>
+          <td id="bRX">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>看过短视频后，是否观看同一创作者直播？</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bRz">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>数据开发</p>
+            </content>
+          </td>
+          <td id="bRI">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>来源可追溯，关联和各层统计是否一致？</p>
+            </content>
+          </td>
+        </tr>
+      </table>
+    </data>
+    <note id="bRU">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piF">
+    <style>
+      <fill id="fiF">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="bTO">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>3.概念设计</p>
+        </content>
+      </shape>
+      <img id="bTh" src="BcXkbmmw0oN2FtxeTnacp8AGn7g" width="635.455" height="466" topLeftX="162.273" topLeftY="42">
+        <crop type="rect" leftOffset="0" rightOffset="-1.1368683772161603e-13" topOffset="0.00016666666670062114" bottomOffset="0.00016666666664377772"/>
+      </img>
+    </data>
+    <note id="bTZ">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pio">
+    <style>
+      <fill id="fio">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="bRN">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>3.概念设计</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="bTf">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>事实表与维度表</p>
+        </content>
+      </shape>
+      <img id="bRL" src="Ym4gbL91ZoTj2cxlYOUcq25Gnsh" width="589.149" height="425.99999999999994" topLeftX="185.426" topLeftY="82">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.000023076923071130295" bottomOffset="0.000023076923127973714"/>
+      </img>
+    </data>
+    <note id="bRo">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。短视频关联视频元数据；直播观看按开始时间关联直播场次。</p>
+        <p>事实表与维度表。本页使用开发文档完整原图。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piY">
+    <style>
+      <fill id="fiY">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bpK">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>4.逻辑设计</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bpo">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>事实表按真实业务粒度拆分</p>
+        </content>
+      </shape>
+      <table id="bpF" width="864" height="300" topLeftX="48" topLeftY="136">
+        <colgroup>
+          <col span="2" width="432"/>
+        </colgroup>
+        <tr height="43">
+          <td id="bRs">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>事实表</p>
+            </content>
+          </td>
+          <td id="bpR">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>一行代表什么</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bpT">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>短视频播放</p>
+            </content>
+          </td>
+          <td id="bpN">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>一次播放记录</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bpH">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>直播观看</p>
+            </content>
+          </td>
+          <td id="bRM">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>一次观看记录</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bpp">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>直播曝光</p>
+            </content>
+          </td>
+          <td id="bpa">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>一次曝光记录</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bpn">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>点赞 / 评论 / 分享</p>
+            </content>
+          </td>
+          <td id="bpb">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>一条对应互动事件</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bRC">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>直播问卷</p>
+            </content>
+          </td>
+          <td id="bpv">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>一条原始问卷回答</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="42">
+          <td id="bpi">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>短视频互动原始汇总</p>
+            </content>
+          </td>
+          <td id="bpL">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>一条来源汇总记录</p>
+            </content>
+          </td>
+        </tr>
+      </table>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bpr">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>共8张行为事实表；有效重复观看保留独立记录。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bRk">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。共8张行为事实表；有效重复观看保留独立记录。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piC">
+    <style>
+      <fill id="fiC">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bpU">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>4.逻辑设计</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bpE">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>共享维度连接两域行为</p>
+        </content>
+      </shape>
+      <table id="bpq" width="864" height="328" topLeftX="48" topLeftY="136">
+        <colgroup>
+          <col span="3" width="288"/>
+        </colgroup>
+        <tr height="41">
+          <td id="bpu">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>维度或关联表</p>
+            </content>
+          </td>
+          <td id="bpz">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>标识</p>
+            </content>
+          </td>
+          <td id="bpZ">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>主要属性</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="41">
+          <td id="bpx">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>用户</p>
+            </content>
+          </td>
+          <td id="bpy">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>user_id</p>
+            </content>
+          </td>
+          <td id="bpw">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>公开用户集合</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="41">
+          <td id="bpO">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>创作者</p>
+            </content>
+          </td>
+          <td id="bpA">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>author_id</p>
+            </content>
+          </td>
+          <td id="bpj">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>档案、场景标记</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="41">
+          <td id="bph">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>短视频</p>
+            </content>
+          </td>
+          <td id="bpY">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>photo_id</p>
+            </content>
+          </td>
+          <td id="bpB">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>时长、显示类型、发布者</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="41">
+          <td id="bpc">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>直播场次</p>
+            </content>
+          </td>
+          <td id="bpd">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>room_key</p>
+            </content>
+          </td>
+          <td id="bpX">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>直播、主播、起止时间</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="41">
+          <td id="bpI">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>日期</p>
+            </content>
+          </td>
+          <td id="bpt">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>event_date</p>
+            </content>
+          </td>
+          <td id="bpg">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>年月日、星期、自然周</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="41">
+          <td id="bpG">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>类别</p>
+            </content>
+          </td>
+          <td id="bpP">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>category_key</p>
+            </content>
+          </td>
+          <td id="bpl">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>四级分类路径</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="41">
+          <td id="bpQ">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>视频类别关联</p>
+            </content>
+          </td>
+          <td id="bpm">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>photo_id + category_key</p>
+            </content>
+          </td>
+          <td id="bpW">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>视频与分类路径</p>
+            </content>
+          </td>
+        </tr>
+      </table>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bpJ">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>完整字段与类型见报告字段表；中文说明覆盖全部461个字段。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bpD">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。完整字段与类型见报告字段表；中文说明覆盖全部461个字段。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piB">
+    <style>
+      <fill id="fiB">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="bTe">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>4.逻辑设计</p>
+        </content>
+      </shape>
+      <img id="bTS" src="RkVpb807qo1Vd6x5ucCcen7dnje" width="432.53000000000003" height="466" topLeftX="263.735" topLeftY="42">
+        <crop type="rect" leftOffset="0.00019337016578901967" rightOffset="0.00019337016567533283" topOffset="0" bottomOffset="0"/>
+      </img>
+    </data>
+    <note id="bTV">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piz">
+    <style>
+      <fill id="fiz">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="10" type="text" id="bTk">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>4.逻辑设计</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="bap">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>短视频表与来源汇总</p>
+        </content>
+      </shape>
+      <img id="baK" src="BuJVbYzoBoIziXx3WgscUWLvn0d" width="276" height="144.795" topLeftX="40" topLeftY="114.603">
+        <crop type="rect" leftOffset="0.0004126213592030581" rightOffset="0.0004126213592030581" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="bTs" src="USRlbNSdHoA58Ix5ZlicDp13n6e" width="236.576" height="194" topLeftX="361.712" topLeftY="90">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.0001765704584215655" bottomOffset="0.00017657045839314378"/>
+      </img>
+      <img id="bTC" src="ARbNb9H2goH75JxQyQIcXpT5nTg" width="268.861" height="194" topLeftX="647.569" topLeftY="90">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529412893549" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baR" src="GS6fbdW1Ao17tSxP7XpcIePknMb" width="276" height="145.263" topLeftX="40" topLeftY="330.368">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.00007894736836533411" bottomOffset="0.00007894736847902095"/>
+      </img>
+      <img id="bav" src="RVngbHQKBo52rrxd44FcTwIEnFP" width="276" height="117.616" topLeftX="342" topLeftY="344.192">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.00014940577244715314" bottomOffset="0.00014940577251820741"/>
+      </img>
+    </data>
+    <note id="bTM">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piy">
+    <style>
+      <fill id="fiy">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="10" type="text" id="bai">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>4.逻辑设计</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="baN">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>直播场次、观看、曝光与点赞</p>
+        </content>
+      </shape>
+      <img id="baL" src="NdhFbp8rOo9l9kxqqWEccPPdnFf" width="293.176" height="200" topLeftX="105.912" topLeftY="86">
+        <crop type="rect" leftOffset="0.0002352941176582135" rightOffset="0.0002352941176013701" topOffset="0" bottomOffset="-2.842170943040401e-14"/>
+      </img>
+      <img id="baa" src="TKZabBCUXokEbWxxGyxcjOXbnKf" width="264.596" height="200" topLeftX="575.202" topLeftY="86">
+        <crop type="rect" leftOffset="0.00013664596269791218" rightOffset="0.00013664596269791218" topOffset="0" bottomOffset="-2.842170943040401e-14"/>
+      </img>
+      <img id="bao" src="P6VPbgS5Sou6wExPwUtc7Zqmnqb" width="257.971" height="200" topLeftX="123.514" topLeftY="304">
+        <crop type="rect" leftOffset="0.0000072463767963881764" rightOffset="0.000007246376810599031" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="ban" src="XIJXb4ik8oXxKoxp6KAcN35Ensd" width="264.596" height="200" topLeftX="575.202" topLeftY="304">
+        <crop type="rect" leftOffset="0.00013664596269791218" rightOffset="0.00013664596269791218" topOffset="0" bottomOffset="-2.842170943040401e-14"/>
+      </img>
+    </data>
+    <note id="baT">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pic">
+    <style>
+      <fill id="fic">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="10" type="text" id="bab">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>4.逻辑设计</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="bal">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>直播评论、分享与问卷</p>
+        </content>
+      </shape>
+      <img id="baJ" src="T7c1bc8Scoe1GBxvV7ZcavvznQg" width="280" height="63.089" topLeftX="40" topLeftY="94.455">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.00021544715447419094" bottomOffset="0.0002154471544670855"/>
+      </img>
+      <img id="baF" src="YqNMbrMSgooEimxp4MncOytZnth" width="280" height="63.163" topLeftX="340" topLeftY="94.419">
+        <crop type="rect" leftOffset="0.00046391752579211243" rightOffset="0.000463917525735269" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baH" src="JqIjbLNylokPdzx1SsccebYNnib" width="280" height="63.089" topLeftX="640" topLeftY="94.455">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.00021544715447419094" bottomOffset="0.0002154471544670855"/>
+      </img>
+      <img id="bat" src="Tt6pbUuHXos1yMxq16DcQoobnHh" width="280" height="217.079" topLeftX="40" topLeftY="226.461">
+        <crop type="rect" leftOffset="0.00022463768115699168" rightOffset="0.00022463768112856997" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baD" src="Q5IWbALa5o6VIbxRUgwcWi9mnrd" width="280" height="211.64300000000003" topLeftX="340" topLeftY="229.178">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.00009624413141295918" bottomOffset="0.00009624413144138089"/>
+      </img>
+      <img id="bax" src="GLp6bTX30orjM5xRGBDc034WnYc" width="280" height="162.347" topLeftX="640" topLeftY="253.827">
+        <crop type="rect" leftOffset="0.00041294117647794337" rightOffset="0.00041294117642109995" topOffset="0" bottomOffset="-2.842170943040401e-14"/>
+      </img>
+    </data>
+    <note id="bar">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pif">
+    <style>
+      <fill id="fif">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="bRW">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>5.物理设计</p>
+        </content>
+      </shape>
+      <img id="bRZ" src="JT0PbgP0Votk1ixmFincjbAdnnb" width="706.358" height="466.00000000000006" topLeftX="126.821" topLeftY="42">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.000034722222210348264" bottomOffset="0.000034722222153504845"/>
+      </img>
+    </data>
+    <note id="bRP">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。Spark 执行加工，Hive 管理表信息，HDFS 保存各层 Parquet。</p>
+        <p>软件部署与服务连接。本页使用开发文档完整原图。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pip">
+    <style>
+      <fill id="fip">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="bRV">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.1 开发工具和部署平台</p>
+        </content>
+      </shape>
+      <img id="bRS" src="OWCWb0d2goKBrHxqd7OcEhZln2e" width="725.1869999999999" height="465.99999999999994" topLeftX="117.406" topLeftY="42">
+        <crop type="rect" leftOffset="0.00015994236306937637" rightOffset="0.0001599423628704244" topOffset="0" bottomOffset="-1.1368683772161603e-13"/>
+      </img>
+    </data>
+    <note id="bRf">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。本机容器内存预算24 GiB，Spark使用6个执行线程。</p>
+        <p>本机硬件与虚拟化部署。本页使用开发文档完整原图。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piL">
+    <style>
+      <fill id="fiL">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="bpe">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.1 开发工具和部署平台</p>
+        </content>
+      </shape>
+      <img id="bps" src="TzwybxGx6orFJexHvACcxqE9n6b" width="633.0569999999999" height="465.99999999999994" topLeftX="163.472" topLeftY="42">
+        <crop type="rect" leftOffset="0" rightOffset="-1.1368683772161603e-13" topOffset="0.0001458333333630435" bottomOffset="0.00014583333319251324"/>
+      </img>
+    </data>
+    <note id="bpV">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。SQL与PySpark完成加工，Streamlit支持交互分析，独立图表用于报告。</p>
+        <p>Spark SQL 开发与运行机制。本页使用开发文档完整原图。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piu">
+    <style>
+      <fill id="fiu">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bvs">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.系统实现</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bvM">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.2 数据来源</p>
+        </content>
+      </shape>
+      <chart width="840" height="318" topLeftX="60" topLeftY="132" id="bvf">
+        <chartPlotArea>
+          <chartPlot type="bar">
+            <chartExtra/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="y" position="left">
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+            <chartAxis type="x">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartData>
+          <dim1>
+            <chartField name="类别">短视频播放,直播展示未点击,短视频汇总,直播点赞,直播观看,直播评论,直播分享<chartParsedValues>短视频播放</chartParsedValues><chartParsedValues>直播展示未点击</chartParsedValues><chartParsedValues>短视频汇总</chartParsedValues><chartParsedValues>直播点赞</chartParsedValues><chartParsedValues>直播观看</chartParsedValues><chartParsedValues>直播评论</chartParsedValues><chartParsedValues>直播分享</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="来源记录">11132.98,9253.02,5587.08,4954.06,3580.66,828.19,22.13</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(50, 116, 161)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+      <shape width="160" height="22" topLeftX="62" topLeftY="110" type="text" id="bvV">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>万条</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bve">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>3月4日至31日；用户经活跃筛选，短视频记录经下采样。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bvS">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。KuaiLive-M3：2026年3月4日至31日，15个文件约13.89 GB。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piG">
+    <style>
+      <fill id="fiG">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="bvp">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.3 ETL</p>
+        </content>
+      </shape>
+      <img id="bpC" src="PAKfbHz64obXk1xqWLdcJDTendf" width="840.113" height="465.99999999999994" topLeftX="59.944" topLeftY="42">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.00008984374998988187" bottomOffset="0.00008984375006093615"/>
+      </img>
+    </data>
+    <note id="bvR">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。原始记录留存；异常记录保留原因；时间统一为北京时间。</p>
+        <p>数据加工与质量检查。本页使用开发文档完整原图。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pib">
+    <style>
+      <fill id="fib">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bvi">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.系统实现</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bvL">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.4 数据分层</p>
+        </content>
+      </shape>
+      <table id="bvb" width="864" height="300" topLeftX="48" topLeftY="136">
+        <colgroup>
+          <col span="3" width="288"/>
+        </colgroup>
+        <tr height="50">
+          <td id="bvg">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>层次</p>
+            </content>
+          </td>
+          <td id="bvU">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>内容</p>
+            </content>
+          </td>
+          <td id="bvK">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>作用</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bvo">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>ODS</p>
+            </content>
+          </td>
+          <td id="bvF">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>15个来源表</p>
+            </content>
+          </td>
+          <td id="bvt">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>保留原字段与来源位置</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bvx">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>DWD</p>
+            </content>
+          </td>
+          <td id="bvQ">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>8张行为事实表</p>
+            </content>
+          </td>
+          <td id="bvT">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>清洗类型、时间和关联</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bvN">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>DIM</p>
+            </content>
+          </td>
+          <td id="bvr">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>6张维度表和1张关联表</p>
+            </content>
+          </td>
+          <td id="bvl">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>提供一致的维度属性</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bvY">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>DWS</p>
+            </content>
+          </td>
+          <td id="bva">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>6张每日汇总表</p>
+            </content>
+          </td>
+          <td id="bvn">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>复用用户、内容、创作者汇总</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="50">
+          <td id="bvH">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>ADS</p>
+            </content>
+          </td>
+          <td id="bvD">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>10张展示结果表</p>
+            </content>
+          </td>
+          <td id="bvd">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>输出趋势、排行与质量结果</p>
+            </content>
+          </td>
+        </tr>
+      </table>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bvJ">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>共46张表，按行为日期分区保存明细和每日汇总。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bvv">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。共46张表。带事件时间的行为明细按业务日期分区；无日期的短视频原始汇总按导入批次保存。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pit">
+    <style>
+      <fill id="fit">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="12" type="text" id="baA">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.4 数据分层</p>
+        </content>
+      </shape>
+      <img id="baB" src="Dfo5bciPho3O9fxDz8accBpunBc" width="416.426" height="466" topLeftX="271.787" topLeftY="42">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.00026190476191345624" bottomOffset="0.0002619047618281911"/>
+      </img>
+    </data>
+    <note id="bay">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piN">
+    <style>
+      <fill id="fiN">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="10" type="text" id="bad">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.4 数据分层</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="bag">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>原始接入与维度整理</p>
+        </content>
+      </shape>
+      <img id="baQ" src="C8yFb1IbZoqb2Vx7Zjrc2XQgnTe" width="280" height="136.302" topLeftX="40" topLeftY="156.849">
+        <crop type="rect" leftOffset="0.0001162790697719629" rightOffset="0.0001162790698003846" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baU" src="GhyBbcjpNo3bHKx8gl9cMlHhnNe" width="570" height="123.235" topLeftX="350" topLeftY="163.383">
+        <crop type="rect" leftOffset="0.0008397932816706088" rightOffset="0.000839793281556922" topOffset="0" bottomOffset="-1.4210854715202004e-14"/>
+      </img>
+      <img id="bau" src="ECq9b45CtoOhatx4h6QcHGsQnob" width="880" height="66.349" topLeftX="40" topLeftY="411.825">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.00010317460316855431" bottomOffset="0.00010317460316855431"/>
+      </img>
+    </data>
+    <note id="baY">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piv">
+    <style>
+      <fill id="fiv">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="10" type="text" id="baZ">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.4 数据分层</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="bah">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>DWD 行为明细</p>
+        </content>
+      </shape>
+      <img id="baV" src="EsKrbQAODo8Hxxx3IQccjbPznRe" width="351.103" height="95.5" topLeftX="77.949" topLeftY="86">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000008000000008223651" bottomOffset="0.000007999999979801942"/>
+      </img>
+      <img id="bae" src="JufYbQqhCoslUcx16c6ch2fQnie" width="351.103" height="95.5" topLeftX="530.949" topLeftY="86">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000008000000008223651" bottomOffset="0.000007999999979801942"/>
+      </img>
+      <img id="bas" src="LX39bGRuzobmAfxuZsiclpGdnId" width="351.103" height="95.5" topLeftX="77.949" topLeftY="193.5">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000008000000008223651" bottomOffset="0.000007999999979801942"/>
+      </img>
+      <img id="baP" src="X2FJbh3hDolJ6HxaCXVcGRcmnGf" width="351.103" height="95.5" topLeftX="530.949" topLeftY="193.5">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000008000000008223651" bottomOffset="0.000007999999979801942"/>
+      </img>
+      <img id="baq" src="QdtRb2fGqoZZ7oxcX0McuJtLncf" width="351.103" height="95.5" topLeftX="77.949" topLeftY="301">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000007999999979801942" bottomOffset="0.000008000000008223651"/>
+      </img>
+      <img id="baO" src="N9Q7bld9Poa3pLxq9OKcHtZvnPe" width="351.103" height="95.5" topLeftX="530.949" topLeftY="301">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000007999999979801942" bottomOffset="0.000008000000008223651"/>
+      </img>
+      <img id="baf" src="C3FVbbhF6oIfvUxtB4ccdXLynKd" width="351.103" height="95.5" topLeftX="77.949" topLeftY="408.5">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000007999999979801942" bottomOffset="0.000008000000008223651"/>
+      </img>
+      <img id="baS" src="OqL6bRgfDotIhvxk5mhcsXmAnPc" width="351.103" height="95.5" topLeftX="530.949" topLeftY="408.5">
+        <crop type="rect" leftOffset="0" rightOffset="-5.684341886080802e-14" topOffset="0.000007999999979801942" bottomOffset="0.000008000000008223651"/>
+      </img>
+    </data>
+    <note id="baW">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piA">
+    <style>
+      <fill id="fiA">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="10" type="text" id="baj">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.4 数据分层</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="bac">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>DWS 每日汇总</p>
+        </content>
+      </shape>
+      <img id="baX" src="Xyn5bDITpoeB9OxUgvzcBkKVnUj" width="427" height="116.144" topLeftX="40" topLeftY="95.595">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="bam" src="LSo0bpNRuonSWixFum7c4NQXnaf" width="427" height="116.144" topLeftX="493" topLeftY="95.595">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baw" src="DrW5bUHIqos4ChxKXxgccMnsnpm" width="427" height="116.144" topLeftX="40" topLeftY="236.928">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baI" src="VaiJbASHio92tLxrcvkcc7tHnAb" width="427" height="116.144" topLeftX="493" topLeftY="236.928">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baG" src="Cv5ObISqroPhOyxM0Yxc56LQnzG" width="427" height="116.144" topLeftX="40" topLeftY="378.261">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baE" src="DlI0bvOmwoYqUExR5wTcWV1Knzb" width="427" height="116.144" topLeftX="493" topLeftY="378.261">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+    </data>
+    <note id="baz">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piD">
+    <style>
+      <fill id="fiD">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="880" height="24" topLeftX="40" topLeftY="10" type="text" id="bia">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.4 数据分层</p>
+        </content>
+      </shape>
+      <shape width="880" height="38" topLeftX="40" topLeftY="36" type="text" id="bio">
+        <content fontSize="26" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.1" textAlign="left" autoFit="normal-auto-fit">
+          <p>ADS 展示结果</p>
+        </content>
+      </shape>
+      <img id="baM" src="IG1kbRrRBovebLxYMTdcCVSYnbg" width="355.31600000000003" height="95.5" topLeftX="75.842" topLeftY="86">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="bak" src="OLE8bciDao8HFwxfc4Fc3VQ1nqf" width="355.31600000000003" height="95.5" topLeftX="528.842" topLeftY="86">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="bip" src="Vd0XbX5uOoxIEwxtSJmcq8N5nur" width="355.31600000000003" height="95.5" topLeftX="75.842" topLeftY="193.5">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="biT" src="PcsDbBKNCoQrDExXk23cPU9tnOb" width="355.31600000000003" height="95.5" topLeftX="528.842" topLeftY="193.5">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="bii" src="PnVtbnyqBowkFNx2B9lc49Bjnmf" width="355.31600000000003" height="95.5" topLeftX="75.842" topLeftY="301">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="baC" src="TreMbM3qpoaTmfxdRaDcvkexnUb" width="355.31600000000003" height="95.5" topLeftX="528.842" topLeftY="301">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="biR" src="Dyevbh2LBo8fIGxaA75cAnaynrl" width="355.31600000000003" height="95.5" topLeftX="75.842" topLeftY="408.5">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+      <img id="biv" src="F6Kfb0tSyodugIxhlK3c0iy7nVb" width="355.31600000000003" height="95.5" topLeftX="528.842" topLeftY="408.5">
+        <crop type="rect" leftOffset="0.00008823529412893549" rightOffset="0.00008823529407209207" topOffset="0" bottomOffset="0"/>
+      </img>
+    </data>
+    <note id="biK">
+      <content>
+        <p>保留开发文档原图的全部内容，字段与关联详见相邻放大页。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piW">
+    <style>
+      <fill id="fiW">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bvA">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.系统实现</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bvm">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>6.5 KPI</p>
+        </content>
+      </shape>
+      <table id="bvj" width="864" height="300" topLeftX="48" topLeftY="136">
+        <colgroup>
+          <col span="2" width="432"/>
+        </colgroup>
+        <tr height="43">
+          <td id="bvO">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>指标</p>
+            </content>
+          </td>
+          <td id="bvy">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>计算方法</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bvG">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>活跃用户</p>
+            </content>
+          </td>
+          <td id="bvw">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>周期内有效观看用户去重</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bvP">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>观看次数 / 时长</p>
+            </content>
+          </td>
+          <td id="bvZ">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>有效记录计数 / 时长求和</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bvu">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>完整播放比例</p>
+            </content>
+          </td>
+          <td id="bvX">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>完整播放数 ÷ 播放标记有效数</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bvz">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>正向互动观看比例</p>
+            </content>
+          </td>
+          <td id="bvI">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="15" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>点赞、评论、分享、赠礼或关注观看数 ÷ 字段完整观看数</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bvB">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>重合比例</p>
+            </content>
+          </td>
+          <td id="bvE">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>两域交集人数 ÷ 并集人数</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="42">
+          <td id="bvc">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>后续直播观看比例</p>
+            </content>
+          </td>
+          <td id="bvq">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>匹配起点数 ÷ 可完整观察起点数</p>
+            </content>
+          </td>
+        </tr>
+      </table>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bvW">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>短停留按不足10秒分组；真实观看记录继续保留。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bvh">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。单日、自然周和完整区间的人数分别去重。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pii">
+    <style>
+      <fill id="fii">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bvk">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKp">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>公开样本累计产生1.47亿次有效观看</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="48" topLeftY="215" type="text" id="bKK">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(50, 116, 161, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>2.19万</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="48" topLeftY="312" type="text" id="bKa">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>公开样本用户</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="336" topLeftY="215" type="text" id="bKi">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(217, 130, 75, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>1.47亿</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="336" topLeftY="312" type="text" id="bvC">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>有效观看</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="624" topLeftY="215" type="text" id="bKR">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(129, 114, 179, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>352.2万</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="624" topLeftY="312" type="text" id="bKv">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>观看小时</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKT">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>统计覆盖2026年3月4日至31日，分别保留两域观看与互动。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKo">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。2026年3月4日至31日；短视频占观看次数的75.6%。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pig">
+    <style>
+      <fill id="fig">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKx">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKY">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>日活描述入选活跃用户的观看活动</p>
+        </content>
+      </shape>
+      <chart width="840" height="318" topLeftX="60" topLeftY="132" id="bKd">
+        <chartPlotArea>
+          <chartPlot type="line">
+            <chartExtra/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="x">
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+            <chartAxis type="y" position="left" max="3" min="0">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartLegend position="top" fontSize="16"/>
+        <chartData>
+          <dim1>
+            <chartField name="类别">04,05,06,07,08,09,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31<chartParsedValues>04</chartParsedValues><chartParsedValues>05</chartParsedValues><chartParsedValues>06</chartParsedValues><chartParsedValues>07</chartParsedValues><chartParsedValues>08</chartParsedValues><chartParsedValues>09</chartParsedValues><chartParsedValues>10</chartParsedValues><chartParsedValues>11</chartParsedValues><chartParsedValues>12</chartParsedValues><chartParsedValues>13</chartParsedValues><chartParsedValues>14</chartParsedValues><chartParsedValues>15</chartParsedValues><chartParsedValues>16</chartParsedValues><chartParsedValues>17</chartParsedValues><chartParsedValues>18</chartParsedValues><chartParsedValues>19</chartParsedValues><chartParsedValues>20</chartParsedValues><chartParsedValues>21</chartParsedValues><chartParsedValues>22</chartParsedValues><chartParsedValues>23</chartParsedValues><chartParsedValues>24</chartParsedValues><chartParsedValues>25</chartParsedValues><chartParsedValues>26</chartParsedValues><chartParsedValues>27</chartParsedValues><chartParsedValues>28</chartParsedValues><chartParsedValues>29</chartParsedValues><chartParsedValues>30</chartParsedValues><chartParsedValues>31</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="短视频">2.014,2.003,2.022,2.034,2.056,2.01,2.003,2.011,2.013,2.047,2.055,2.054,2.028,2.021,2.024,2.026,2.059,2.055,2.058,2.027,2.019,2.021,2.016,2.046,2.044,2.038,2,1.994</chartField>
+            <chartField name="直播">1.917,1.905,1.942,1.965,1.974,1.927,1.93,1.935,1.94,1.987,1.996,1.997,1.956,1.96,1.969,1.967,2,2.009,2.012,1.966,1.96,1.965,1.957,1.99,1.992,1.985,1.94,1.933</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(50, 116, 161)"/>
+            <color value="rgb(217, 130, 75)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+      <shape width="160" height="22" topLeftX="62" topLeftY="110" type="text" id="bKg">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>万人</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKQ">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>用户入选条件为四周内每周有播放；日活趋势按公开样本解释。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKJ">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。短视频单日活跃峰值2.06万人，直播为2.01万人。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pim">
+    <style>
+      <fill id="fim">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKu">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKy">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>两类内容分别观察每日观看变化</p>
+        </content>
+      </shape>
+      <chart width="840" height="318" topLeftX="60" topLeftY="132" id="bKA">
+        <chartPlotArea>
+          <chartPlot type="line">
+            <chartExtra/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="x">
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+            <chartAxis type="y" position="left" max="500" min="0">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartLegend position="top" fontSize="16"/>
+        <chartData>
+          <dim1>
+            <chartField name="类别">04,05,06,07,08,09,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31<chartParsedValues>04</chartParsedValues><chartParsedValues>05</chartParsedValues><chartParsedValues>06</chartParsedValues><chartParsedValues>07</chartParsedValues><chartParsedValues>08</chartParsedValues><chartParsedValues>09</chartParsedValues><chartParsedValues>10</chartParsedValues><chartParsedValues>11</chartParsedValues><chartParsedValues>12</chartParsedValues><chartParsedValues>13</chartParsedValues><chartParsedValues>14</chartParsedValues><chartParsedValues>15</chartParsedValues><chartParsedValues>16</chartParsedValues><chartParsedValues>17</chartParsedValues><chartParsedValues>18</chartParsedValues><chartParsedValues>19</chartParsedValues><chartParsedValues>20</chartParsedValues><chartParsedValues>21</chartParsedValues><chartParsedValues>22</chartParsedValues><chartParsedValues>23</chartParsedValues><chartParsedValues>24</chartParsedValues><chartParsedValues>25</chartParsedValues><chartParsedValues>26</chartParsedValues><chartParsedValues>27</chartParsedValues><chartParsedValues>28</chartParsedValues><chartParsedValues>29</chartParsedValues><chartParsedValues>30</chartParsedValues><chartParsedValues>31</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="短视频">378.981,361.995,374.998,432.293,427.646,371.197,374.596,374.094,374.907,407.262,464.729,448.677,376.595,382.792,378.696,377.919,400.267,458.241,447.309,376.392,372.001,378.805,379.247,391.857,447.84,442.199,368.135,350.658</chartField>
+            <chartField name="直播">120.323,119.402,117.847,124.416,131.911,121.088,122.435,121.888,124.802,129.395,138.462,134.938,127.361,132.053,133.175,131.41,127.777,131.584,135.597,126.603,127.686,128.217,129.454,126.424,131.205,134.727,126.204,124.274</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(50, 116, 161)"/>
+            <color value="rgb(217, 130, 75)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+      <shape width="160" height="22" topLeftX="62" topLeftY="110" type="text" id="bKB">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>万次</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKX">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>短视频记录经下采样；图中次数用于描述公开记录内的活动。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKU">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。累计短视频播放1.11亿次，直播观看3580.7万次。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piI">
+    <style>
+      <fill id="fiI">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKH">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKb">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>短视频观看在晚间更集中</p>
+        </content>
+      </shape>
+      <img id="bKt" src="JPeTbw82mo9Cb2xkjEfc31b7n9f" width="815.69" height="319.99999999999994" topLeftX="72.16" topLeftY="136">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.0007307692307847447" bottomOffset="0.0007307692308700098"/>
+      </img>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKl">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>21时日均观看25.8万次，为全天最高；每格表示对应星期和小时的日均次数。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKD">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。21时日均观看25.8万次，为全天最高；每格表示对应星期和小时的日均次数。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piO">
+    <style>
+      <fill id="fiO">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKn">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKL">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>直播同样在21时达到观看高峰</p>
+        </content>
+      </shape>
+      <img id="bKF" src="NUXlbqXbQo01QKxikxQc3Xn6neh" width="815.69" height="319.9999999999999" topLeftX="72.16" topLeftY="136">
+        <crop type="rect" leftOffset="0" rightOffset="0" topOffset="0.0007307692307847447" bottomOffset="0.0007307692308700098"/>
+      </img>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKr">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>21时日均观看11.8万次；结合内容类别和进入来源检查晚间表现。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKN">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。21时日均观看11.8万次；可结合星期分布安排开播和活动时段。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piq">
+    <style>
+      <fill id="fiq">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKf">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKV">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>直播58.9%的观看不足10秒</p>
+        </content>
+      </shape>
+      <chart width="840" height="318" topLeftX="60" topLeftY="132" id="bKe">
+        <chartPlotArea>
+          <chartPlot type="column">
+            <chartExtra/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="x">
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+            <chartAxis type="y" position="left">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartLegend position="top" fontSize="16"/>
+        <chartData>
+          <dim1>
+            <chartField name="类别">0–10秒,10–60秒,1–5分钟,5–30分钟,30分钟以上<chartParsedValues>0–10秒</chartParsedValues><chartParsedValues>10–60秒</chartParsedValues><chartParsedValues>1–5分钟</chartParsedValues><chartParsedValues>5–30分钟</chartParsedValues><chartParsedValues>30分钟以上</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="短视频">52.41,33.04,12.02,2.09,0.44</chartField>
+            <chartField name="直播">58.88,22.2,11.47,5.95,1.51</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(50, 116, 161)"/>
+            <color value="rgb(217, 130, 75)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+      <shape width="160" height="22" topLeftX="62" topLeftY="110" type="text" id="bKS">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>%</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKO">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>直播单次观看中位数6.2秒；进一步按入口和关注关系查看停留差异。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKh">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。两类场景均以10秒以内的观看记录占比最高。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piT">
+    <style>
+      <fill id="fiT">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKI">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKP">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>类别观看规模与观看深度结合分析</p>
+        </content>
+      </shape>
+      <chart width="840" height="318" topLeftX="60" topLeftY="132" id="bKW">
+        <chartPlotArea>
+          <chartPlot type="bar">
+            <chartExtra/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="y" position="left">
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+            <chartAxis type="x">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartData>
+          <dim1>
+            <chartField name="类别">影视综,明星娱乐,其他,美食,短剧,游戏,喜剧,民生资讯<chartParsedValues>影视综</chartParsedValues><chartParsedValues>明星娱乐</chartParsedValues><chartParsedValues>其他</chartParsedValues><chartParsedValues>美食</chartParsedValues><chartParsedValues>短剧</chartParsedValues><chartParsedValues>游戏</chartParsedValues><chartParsedValues>喜剧</chartParsedValues><chartParsedValues>民生资讯</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="观看次数">829.8,759.2,730.2,653.9,618.1,618,480,434.7</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(50, 116, 161)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+      <shape width="160" height="22" topLeftX="62" topLeftY="110" type="text" id="bKq">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>万次</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKZ">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>类别排行定位覆盖，再结合完播和视频长度复核；多类别数量分别统计。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKc">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。同一视频可关联不同类别，各类别分别统计。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piK">
+    <style>
+      <fill id="fiK">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKm">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKE">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>结合观众覆盖与互动查看创作者</p>
+        </content>
+      </shape>
+      <img id="bTI" src="MVoxbdImTosQcAxfzF4cIdRpnpf" width="840" height="320" topLeftX="60" topLeftY="132">
+        <crop leftOffset="0" rightOffset="0" topOffset="0" bottomOffset="0"/>
+      </img>
+      <shape width="160" height="22" topLeftX="62" topLeftY="110" type="text" id="bKw">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p/>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bKj">
+        <content fontSize="17" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>样本内观看量前5,000位主播；每点至少100次完整记录，供内容复核。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bKG">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。每点为公开样本中观看次数前5,000位直播创作者之一，至少有100条互动字段完整的观看。横轴为去重观众并使用对数刻度，纵轴为发生正向互动的观看比例。观看次数、观众数、总时长逐位与原发布快照核对。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piZ">
+    <style>
+      <fill id="fiZ">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bKM">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bKC">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>关注页占观看55.7%，入口互动表现有差异</p>
+        </content>
+      </shape>
+      <chart width="414" height="280" topLeftX="54" topLeftY="172" id="bKk">
+        <chartPlotArea>
+          <chartPlot type="bar">
+            <chartExtra/>
+            <chartLabels position="outside" format="0.0&quot;%&quot;" fontSize="15"/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="y" position="left">
+              <chartLabel fontSize="15"/>
+            </chartAxis>
+            <chartAxis type="x" max="75" min="0">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="12" format="0&quot;%&quot;" angle="45"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartData>
+          <dim1>
+            <chartField name="进入来源">关注页,精选流,发现流,同城,其他,搜索<chartParsedValues>关注页</chartParsedValues><chartParsedValues>精选流</chartParsedValues><chartParsedValues>发现流</chartParsedValues><chartParsedValues>同城</chartParsedValues><chartParsedValues>其他</chartParsedValues><chartParsedValues>搜索</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="比例">55.720759,16.699289,9.756691,5.779335,5.205061,1.639385</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(217, 130, 75)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+      <shape width="414" height="28" topLeftX="60" topLeftY="136" type="text" id="bTR">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>占全部直播观看的比例</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bTp">
+        <content fontSize="17" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>互动为点赞、评论、分享、赠礼或关注；结合关注关系复核入口差异。</p>
+        </content>
+      </shape>
+      <shape width="414" height="28" topLeftX="492" topLeftY="136" type="text" id="bTP">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+          <p>发生正向互动的观看比例</p>
+        </content>
+      </shape>
+      <chart width="414" height="280" topLeftX="492" topLeftY="172" id="bTW">
+        <chartPlotArea>
+          <chartPlot type="bar">
+            <chartExtra/>
+            <chartLabels position="outside" format="0.0&quot;%&quot;" fontSize="15"/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="y" position="left">
+              <chartLabel fontSize="15"/>
+            </chartAxis>
+            <chartAxis type="x" max="16" min="0">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="12" format="0&quot;%&quot;" angle="45"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartData>
+          <dim1>
+            <chartField name="进入来源">关注页,精选流,发现流,同城,其他,搜索<chartParsedValues>关注页</chartParsedValues><chartParsedValues>精选流</chartParsedValues><chartParsedValues>发现流</chartParsedValues><chartParsedValues>同城</chartParsedValues><chartParsedValues>其他</chartParsedValues><chartParsedValues>搜索</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="比例">8.161522,4.777331,4.445749999999999,3.5554080000000003,11.878867999999999,9.929337</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(129, 114, 179)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+    </data>
+    <note id="bKs">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。左图为六个主要入口占全部直播观看的比例，共覆盖94.8%；右图为各入口发生正向互动的观看比例。正向互动包括点赞、评论、分享、赠礼或关注，以这五个计数字段完整的观看作为分母。来源与用户意愿相关，结合关注关系进一步查看。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piM">
+    <style>
+      <fill id="fiM">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bTj">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bTc">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>同一起点下，7天后续直播观看比例为3.99%</p>
+        </content>
+      </shape>
+      <chart width="840" height="318" topLeftX="60" topLeftY="132" id="bTm">
+        <chartPlotArea>
+          <chartPlot type="column">
+            <chartExtra/>
+            <chartLabels position="outside" format="0.00" fontSize="19"/>
+          </chartPlot>
+          <chartAxes>
+            <chartAxis type="x">
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+            <chartAxis type="y" position="left" max="5" min="0">
+              <chartGridLine color="rgb(235, 239, 244)"/>
+              <chartLabel fontSize="14"/>
+            </chartAxis>
+          </chartAxes>
+        </chartPlotArea>
+        <chartData>
+          <dim1>
+            <chartField name="类别">24小时,7天<chartParsedValues>24小时</chartParsedValues><chartParsedValues>7天</chartParsedValues></chartField>
+          </dim1>
+          <dim2>
+            <chartField name="后续直播观看比例">1.73933635,3.99376056</chartField>
+          </dim2>
+        </chartData>
+        <chartStyle>
+          <chartBackground color="rgb(255, 255, 255)"/>
+          <chartBorder color="rgb(222, 224, 227)" width="0"/>
+          <chartColorTheme>
+            <color value="rgb(129, 114, 179)"/>
+          </chartColorTheme>
+        </chartStyle>
+      </chart>
+      <shape width="160" height="22" topLeftX="62" topLeftY="110" type="text" id="bTE">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>%</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bTz">
+        <content fontSize="17" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>两窗口共用6,029.9万个每日起点：24小时1.74%，7天3.99%。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bTw">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。选取2026年3月4日至24日、两窗口均可完整观察的6,029.90万个每日用户—创作者起点。24小时后续观看比例为1.74%，7天为3.99%，两窗口使用同一分母。起点为每日首次有效短视频观看结束时刻，匹配同用户对同创作者的后续首次直播观看。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="pis">
+    <style>
+      <fill id="fis">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bTX">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>7.多维分析与可视化</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bTH">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>数据质量检查与展示结果一致</p>
+        </content>
+      </shape>
+      <table id="bTD" width="864" height="300" topLeftX="48" topLeftY="136">
+        <colgroup>
+          <col span="2" width="432"/>
+        </colgroup>
+        <tr height="43">
+          <td id="bTy">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>检查项目</p>
+            </content>
+          </td>
+          <td id="bTG">
+            <fill>
+              <fillColor color="rgba(235, 240, 246, 1)"/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>结果</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bTb">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>来源加载与跨层对账</p>
+            </content>
+          </td>
+          <td id="bTJ">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>通过</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bTg">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>质量检查</p>
+            </content>
+          </td>
+          <td id="bTA">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>107项，阻断失败0项</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bTt">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>异常追踪</p>
+            </content>
+          </td>
+          <td id="bTx">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>隔离12.65万条，保留原因</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bTQ">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>元数据覆盖</p>
+            </content>
+          </td>
+          <td id="bTU">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>视频未关联1.79万条；创作者未关联93.73万条</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="43">
+          <td id="bTB">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>时间窗口边界</p>
+            </content>
+          </td>
+          <td id="bTr">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>9项检查通过</p>
+            </content>
+          </td>
+        </tr>
+        <tr height="42">
+          <td id="bTl">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>五页展示与CSV</p>
+            </content>
+          </td>
+          <td id="bTY">
+            <fill>
+              <fillColor/>
+            </fill>
+            <content fontSize="17" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+              <p>与ADS结果一致</p>
+            </content>
+          </td>
+        </tr>
+      </table>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bTd">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>质量页面集中展示异常记录与来源覆盖差异。</p>
+        </content>
+      </shape>
+    </data>
+    <note id="bTu">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。质量页面集中展示异常记录与来源覆盖差异。</p>
+      </content>
+    </note>
+  </slide>
+  <slide id="piw">
+    <style>
+      <fill id="fiw">
+        <fillColor color="rgba(255, 255, 255, 1)"/>
+      </fill>
+    </style>
+    <data>
+      <shape width="864" height="22" topLeftX="48" topLeftY="28" type="text" id="bTa">
+        <content fontSize="13" fontFamily="思源黑体" color="rgba(100, 116, 139, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>8.结语</p>
+        </content>
+      </shape>
+      <shape width="864" height="62" topLeftX="48" topLeftY="65" type="text" id="bTo">
+        <content fontSize="30" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>把运营问题落实为可靠的数据与分析</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="48" topLeftY="215" type="text" id="bTF">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(50, 116, 161, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>46张</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="48" topLeftY="312" type="text" id="bTn">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>分层数据表</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="336" topLeftY="215" type="text" id="bTL">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(217, 130, 75, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>5页</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="336" topLeftY="312" type="text" id="bTv">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>交互展示</p>
+        </content>
+      </shape>
+      <shape width="288" height="90" topLeftX="624" topLeftY="215" type="text" id="bTT">
+        <content fontSize="54" fontFamily="思源黑体" color="rgba(129, 114, 179, 1)" bold="true" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>107项</p>
+        </content>
+      </shape>
+      <shape width="288" height="40" topLeftX="624" topLeftY="312" type="text" id="bTi">
+        <content fontSize="22" fontFamily="思源黑体" color="rgba(36, 52, 71, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="center" autoFit="normal-auto-fit">
+          <p>质量检查</p>
+        </content>
+      </shape>
+      <shape width="864" height="43" topLeftX="48" topLeftY="477" type="text" id="bTN">
+        <content fontSize="18" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" bold="false" lineSpacing="multiple:1.2" textAlign="left" autoFit="normal-auto-fit">
+          <p>掌握粒度、共享维度、时间窗口和质量检查，为后续跨域项目复用。</p>
+        </content>
+      </shape>
+      <shape width="864" height="42" topLeftX="48" topLeftY="418" type="text" id="bTq">
+        <content fontSize="15" fontFamily="思源黑体" color="rgba(83, 97, 113, 1)" lineSpacing="multiple:1.2" autoFit="normal-auto-fit">
+          <p><a href="https://ir.kuaishou.com/zh-hans/events/event-details/kuaishoukeji2025niandierjidujizhongqiyejidianhuahuiyi">快手业绩材料</a> <a href="https://support.google.com/youtube/answer/12220281">YouTube内容分析</a> <a href="https://arxiv.org/html/2607.24862v1">M3论文</a></p>
+        </content>
+      </shape>
+    </data>
+    <note id="bTK">
+      <content>
+        <p>数据来源：KuaiLive-M3公开样本。用户、创作者、内容和时间关联可供后续跨域项目复用。</p>
+      </content>
+    </note>
+  </slide>
+</presentation>
